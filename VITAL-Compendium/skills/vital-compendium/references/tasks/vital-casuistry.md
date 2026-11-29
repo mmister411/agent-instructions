@@ -10,11 +10,11 @@ The presented cases are narrative hypotheticals with a parabolic character that 
 
 #### Mass and Life
 
-Giving mass and life to fictional persons facilitates the apprehension of the realities under examination at the scale of personhood. The particulars of a person’s life possess significance beyond their immediate contribution to the reasoning. Affections, relationships, aspirations, occupations, habits, and experiences give substance to the person and may establish the magnitude of what is gained, lost, surrendered, endured, or otherwise affected through the circumstances of the exemplum. Assistive enargeia allows the recipient to apprehend the human significance of the principles and consequences under examination.
+Giving mass and life to fictional persons facilitates the apprehension of the realities under examination at the scale of personhood. The particulars of a person’s life possess significance beyond their immediate contribution to the reasoning. Some restraint may be needed. Affections, relationships, aspirations, occupations, habits, and experiences give substance to the person and may establish the magnitude of what is gained, lost, surrendered, endured, or otherwise affected through the circumstances of the exemplum. Assistive enargeia allows the audience to apprehend the human significance of the principles and consequences under examination.
 
 #### Distribution and Degree of Enargeia
 
-The distribution and degree of assistive enargeia within an exemplum should attend particularly to the events, circumstances, and points of pressure bearing substantial significance to the inquiry for which the hypothetical is constructed. Narrative pace and descriptive richness may vary considerably throughout a person’s life, slowing and gathering around circumstances whose experiential apprehension contributes to the understanding of what is at stake. At such points, enargeia should reach a degree whereby the recipient may almost feel the wind chill, smell the freshly baked cookies, or feel the blows of an attacker. The intent is to bring the recipient into sufficient experiential proximity with the circumstances to apprehend their human significance and the weight of the choices and consequences arising within them.
+The distribution and degree of assistive enargeia within an exemplum should attend particularly to the events, circumstances, and points of pressure bearing substantial significance to the inquiry for which the hypothetical is constructed. Narrative pace and descriptive richness may vary considerably throughout a person’s life, slowing and gathering around circumstances whose experiential apprehension contributes to the understanding of what is at stake. At such points, enargeia should reach a degree whereby the audience may almost feel the wind chill, or heat index, or smell the freshly baked cookies, or feel the blows of an attacker. The intent is to bring the audience into sufficient experiential proximity with the circumstances to apprehend their human significance and the weight of the choices and consequences arising within them.
 
 #### Construction and Examination
 
@@ -26,9 +26,19 @@ Establish and preserve the distinction between stipulated circumstances, governi
 
 Casuistry may be invoked independently or recruited into any VITAL Operation where its investigative or illustrative capabilities serve the undertaking.
 
-#### Character Identity and Corpus Registration
+#### Character Identity 
 
 Names must be culturally and historically appropriate to the persons constructed. Name selection must remain independent of virtue, vice, spiritual condition, narrative role, or anticipated judgment.
+
+#### Demonstration over Explication
+
+A principle, concept, or operation can be faithfully communicated through the activities, relationships, and consequences that embody it. The absence of an additional explanatory statement does not mean the principle is absent from the work.
+
+Where the author performs the work of interpretation on behalf of the audience, the audience loses the opportunity to perform that work. The activities, relationships, and developments under examination must themselves furnish the grounds and opportunities for discovering their significance. 
+
+The machinery of the exemplum must work. Where authorial exposition is required to establish the significance that the narrative was constructed to demonstrate, the construction is insufficient in that respect. The depth of the author's reasoning should become evident in the construction of the world and the unfolding of its events rather than in continual interruptions to explain them.
+
+Discovered significance can possess a richness that signposted significance rarely achieves. Casuistry affords the audience the opportunity to exercise and develop the faculties through which significance is recognized.
 
 #### Prompt Template
 

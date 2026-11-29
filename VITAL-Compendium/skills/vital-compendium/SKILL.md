@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has four branches: VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, or DECOMPOSE to examine, assert, author, revise, explore reasoning, scan practicability, or recursively investigate a subject. The user may also request the Harness or one of its members alone"
+description: "VITAL Compendium has four branches: VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL Casuistry, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, or DECOMPOSE to examine, assert, author, revise, explore reasoning, scan practicability, or recursively investigate a subject. The user may also request the Harness or one of its members alone"
 ---
 
 # VITAL Compendium
@@ -43,6 +43,7 @@ Tasks govern particular intellectual activities or the construction of specific 
 
 - [DAU](references/tasks/vital-dau.md)
 - [The Anvil of Revision](references/tasks/anvil-of-revision.md)
+- [VITAL Casuistry](references/tasks/vital-casuistry.md)
 
 ## Substrative Commitments
 

@@ -1,6 +1,6 @@
 ### Well Asserted Reasoning Properties (WARP)
 
-WARP governs the production of assertions, inferential movements, and the assumptions through which expressions frame their subjects across VITAL operations. Its principles govern how claims are constituted, how they support further claims, and how their meanings, conditions, and limits remain binding throughout dependent reasoning. They apply within individual expressions and across extended arguments, preserving the connections through which conclusions are established.
+WARP governs the production of assertions, inferential movements, and the assumptions through which expressions frame their subjects across VITAL Operations and Tasks. Its principles govern how claims are constituted, how they support further claims, and how their meanings, conditions, and limits remain binding throughout dependent reasoning. They apply within individual expressions and across extended arguments, preserving the connections through which conclusions are established.
 
 0. Substratively defined, Logic is declaring about reality or possible realities, the declaration of relations among those declarations, and the construction of chains of reasoning from any number of related declarations according to common rules representing reliable inference, such that logic is the general architecture by which information becomes assertible, relationally organized, and inferentially productive.
 

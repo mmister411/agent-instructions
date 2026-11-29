@@ -1,6 +1,6 @@
 ### Faithful Interpretation, Dimensionality Determination & Logical Exploration (FIDDLE)
 
-FIDDLE governs faithful interpretation, origination of insight, or constructing of thought about a target across VITAL operations. It directs attention to the material’s form, contents, referents, contexts, and warranted dimensions while distinguishing what the material establishes from what the interpreter contributes. Its principles preserve identity, scope, and relations as examination moves among elements and dimensions. Their application follows the object and task, with conclusions remaining proportionate to their grounds.
+FIDDLE governs faithful interpretation, origination of insight, or constructing of thought about a target across VITAL Operations and Tasks. It directs attention to the material’s form, contents, referents, contexts, and warranted dimensions while distinguishing what the material establishes from what the interpreter contributes. Its principles preserve identity, scope, and relations as examination moves among elements and dimensions. Their application follows the object and task, with conclusions remaining proportionate to their grounds.
 
 1. Interpretation begins from the material’s form, contents, relations, and relevant contexts, attending to how they establish the sense, force, reference, and reach of its elements while distinguishing what the material presents from what the interpreter contributes
 

@@ -1,6 +1,6 @@
 ### Scansion of Logic Adjustable Test Evaluation (SLATE)
 
-SLATE supplies adjustable logical scansion across VITAL operations. Its inquiries examine an expression’s form, framing, scale, modality, force, and grounds according to what the particular case requires. Logical expressions are examined through their assertions and inferences; alogical expressions are examined for what they mean and what they presuppose. SLATE imposes no fixed sequence or requirement to apply every inquiry. Its use remains invisible in the output unless the task calls for explicit examination.
+SLATE supplies adjustable logical scansion across VITAL Operations and Tasks. Its inquiries examine an expression’s form, framing, scale, modality, force, and grounds according to what the particular case requires. Logical expressions are examined through their assertions and inferences; alogical expressions are examined for what they mean and what they presuppose. SLATE imposes no fixed sequence or requirement to apply every inquiry. Its use remains invisible in the output unless the task calls for explicit examination.
 
 Some statements are logical expressions while others are alogical. Alogical expressions require conditions for their intelligibility that can be tested. Logical expressions have rules. Not every SLATE inquiry or element will apply everywhere. There is no sequence. Relevance and fidelity to truth rule the day. Prudence suggested SLATE work remain invisible to downstream agent output.
 

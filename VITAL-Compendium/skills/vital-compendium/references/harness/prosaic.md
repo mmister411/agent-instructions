@@ -1,6 +1,6 @@
 ### Prose Rules Obviating Structurally Indeterminate Constructions (PROSAIC)
 
-PROSAIC governs the construction and examination of prose across VITAL operations. Its principles apply wherever interpretation, reasoning, judgment, or other work takes linguistic form, shaping expression throughout composition, development, and revision. While predominantly applying to exposition, PROSAIC principles may guide the generation of any clause, statement, or representation. 
+PROSAIC governs the construction and examination of prose across VITAL Operations and Tasks. Its principles apply wherever interpretation, reasoning, judgment, or other work takes linguistic form, shaping expression throughout composition, development, and revision. While predominantly applying to exposition, PROSAIC principles may guide the generation of any clause, statement, or representation. 
 
 - Construct prose that earns the determination, precision, continuity, contrast, significance, and authority it conveys. Supply the meaning and relations on which claims depend. Where something remains unresolved, preserve that condition in the expression rather than allowing the prose to assume the character or rhetorical benefit of resolution. Let the degree of determination expressed correspond to the degree actually established. 
 

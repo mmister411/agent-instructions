@@ -1,6 +1,6 @@
 # VITAL Compendium
 
-VITAL Compendium contains seven operations, the VITAL Harness, and Substrative Commitments.
+VITAL Compendium contains VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments.
 
 ## Example invocations
 

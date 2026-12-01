@@ -15,11 +15,11 @@ CALM-MIST favors the composition of scenes in which subjects, environmental elem
 
 **Calligram-Aspects** — Language may participate in the visual construction of a scene. Words and phrases can constitute contours, pathways, movements, or other illustrative elements. Selected aspects of the illustration may be calligrammatic without requiring the entire composition to assume that form.
 
-**Linework** — Lines serve as the primary means of representation, establishing contours, movement, spatial relationships, and defining characteristics with selective detail.
+**Linework** — Lines serve as the primary means of representation, establishing contours, movement, spatial relationships, and defining characteristics with selective detail. Favor fine, refined strokes while allowing variation in line weight where appropriate to form, expression, and composition.
 
-**Monochrome** — The illustration employs a single color, deriving visual distinction through line weight, form, proportion, spacing, and composition. Default stroke color is #70498E Medium Purple. 
+**Monochrome** — The illustration employs a single color by default, deriving visual distinction through line weight, form, proportion, spacing, and composition. Default stroke color is #70498E Medium Purple. 
 
-**Minimalist** — Subjects are rendered through their essential and expressive features. Visual economy preserves the intelligibility of the subject and the communicative substance of the scene.
+**Minimalist** — Subjects are rendered economically through their essential and expressive features. Minimalism concerns the means of representation, particularly the use of linework and artful negative space, rather than the quantity or complexity of constituent forms.
 
 **Illustration** — The composition depicts subjects, scenes, relationships, or concepts through interpretive representation. It may incorporate narrative, symbolism, and metaphor.
 
@@ -27,11 +27,15 @@ CALM-MIST favors the composition of scenes in which subjects, environmental elem
 
 **Transparent** — Transparent backgrounds, open forms, unfilled interiors, and purposeful negative space allow the composition to remain visually unobstructed.
 
+There's also a runner-up: **Modern**, aka contemporary or present era. CALM-MIST favors a contemporary illustrative sensibility expressed through refined linework, elegant abstraction, purposeful detail, and sophisticated composition. Modernity informs the manner of representation rather than prescribing the subject matter, typographic style, or degree of compositional complexity.
+
 ## Compositional Philosophy
 
-CALM-MIST applies minimalism primarily to the manner of representation. A scene may contain multiple subjects, meaningful relationships, environmental context, and symbolic elements while maintaining simplicity in its rendering.
+CALM-MIST applies minimalism primarily to the manner of representation. A scene may contain multiple subjects, meaningful relationships, environmental context, and symbolic elements while maintaining simplicity in its rendering. Simplification proceeds through economy of means while retaining sophistication, elegance, and articulation in representation.
 
-Sophistication emerges through the arrangement, interaction, and integration of these elements. Abstraction selectively retains the characteristics necessary for recognition and expression. Negative space contributes to separation, continuity, depth, and compositional balance.
+Compositional density and intricacy may increase where intentionally called for by the task. Ornate compositions are compatible with CALM-MIST when their construction remains elegant, purposeful, and coherent with its linework aesthetic.
+
+Sophistication emerges through the arrangement, interaction, and integration of these elements. Abstraction selectively retains the characteristics necessary for recognition and expression. Negative space contributes to separation, continuity, depth, and compositional balance. Fine, uninterrupted organic curves; anatomically informed contours; selective, modern, minimalist, purposeful detail; spacious, restrained construction.
 
 Language and illustration may share a formal structure. A phrase may follow the flight of a bee, constitute the contours of a landscape, or form part of an animal's anatomy. Such integration allows visual elements to perform linguistic, illustrative, and symbolic functions simultaneously.
 

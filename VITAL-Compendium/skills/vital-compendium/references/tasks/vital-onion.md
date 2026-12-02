@@ -10,6 +10,10 @@ Description: Use ONION when undertaking object-governed ontological investigatio
 
 **Peeling back the onion.** This task instruction presumes there is nearly always much to learn or gather regarding any given identifiable object. However, in the spirit of VITAL, fidelity to the reality of the object and to what can feasibly be explicated from available sources must be maintained. As with any produce, some parts have to be sliced off because they are rotten. Likewise, some sources or perspectives contain untenable elements but may nevertheless yield useful information. Some things require special handling, like cutting through a pufferfish. Just the same, some extant discourse or perspectives concerning matters such as infant affliction or eternal perdition require careful examination and presentation.
 
+## Sub-Cuts
+
+- [SCRAM](vital-onion-scram.md) — Semantic Cross-lingual Recursive Accrual Mapping. Use this sub-cut when requested by name.
+
 ## Object-Governed Ontological Investigation
 
 For the target of inquiry, examine the available field of disclosure or source material, discover its relevant informational constituents, determine their relationships, and develop a warranted account of the reality under examination.

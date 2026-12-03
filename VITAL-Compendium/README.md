@@ -1,6 +1,6 @@
 # VITAL Compendium
 
-VITAL Compendium contains VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments.
+VITAL Compendium contains VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables.
 
 ## Example invocations
 
@@ -11,6 +11,10 @@ VITAL Compendium contains VITAL Operations, VITAL Harness, VITAL Tasks, and Subs
 - “Use Explorative Explicator on this argument.”
 - “COLLAPSE this proposal.”
 - “DECOMPOSE this concept.”
+
+## Reference tables
+
+The [VITAL Reference Tables index](skills/vital-compendium/references/tables/index.md) lists consultable resources as they are added.
 
 ## Prompting palette
 

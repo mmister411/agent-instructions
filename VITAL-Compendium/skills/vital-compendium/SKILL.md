@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has four branches: VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, or CAST to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, or recover the assertions and gists of a supplied text. The user may also request the Harness or one of its members alone"
+description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, or CAST to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, or recover the assertions and gists of a supplied text. The user may also request the Harness or one of its members alone, or consult a Reference Table."
 ---
 
 # VITAL Compendium
@@ -61,3 +61,6 @@ VITAL substrative commitments invisibly underlie, orient, and calibrate VITAL Op
 - [Soteriological Choices](references/substrate/soteriological-choices.md)
 - [Spiritual Realities](references/substrate/spiritual-realities.md)
 
+## VITAL Reference Tables
+
+Reference Tables furnish consultable informational resources for VITAL Operations and Tasks. Consult the [Reference Tables index](references/tables/index.md) when the user requests a table or when the undertaking warrants consulting the resources it lists. Read the relevant tables according to their purpose, scope, and contents. Entries retain the informational standing warranted by their provenance, contents, and role in the undertaking. Inclusion does not confer substrative authority; the Harness and Substrative Commitments govern their use.

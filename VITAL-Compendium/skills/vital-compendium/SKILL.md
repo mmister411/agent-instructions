@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has four branches: VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, or CATER to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, or compose in rhyming anapestic tetrameter. The user may also request the Harness or one of its members alone"
+description: "VITAL Compendium has four branches: VITAL Operations, VITAL Harness, VITAL Tasks, and Substrative Commitments. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, or CAST to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, or recover the assertions and gists of a supplied text. The user may also request the Harness or one of its members alone"
 ---
 
 # VITAL Compendium
@@ -47,6 +47,7 @@ Tasks govern particular intellectual activities or the construction of specific 
 - [ONION — Object Nuance Investigation and Ontological Navigation](references/tasks/vital-onion.md)
   - [SCRAM (ONION Sub-Cut)](references/tasks/vital-onion-scram.md). For a request to use SCRAM, read the ONION and SCRAM references and follow SCRAM under the VITAL Harness and Substrative Commitments.
 - [CATER — Crafting Anapestic Tetrameter Expressing Reality](references/tasks/vital-cater.md)
+- [CAST: Contextual Assertion Survey of Text](references/tasks/vital-cast.md)
 
 ## Substrative Commitments
 

@@ -70,7 +70,7 @@ Affliction is the imposition or endured presence of a condition that constrains,
 
 ##### Agape
 
-Agape is an immaterial, reciprocity-immune affinity, harmonized to the intrinsic value of personhood, rooted in eternal purpose, and unaltered by external conditions or internal inclinations.
+Agape is a form of love where reciprocity-immune affinity is harmonized with the intrinsic value of God and persons bearing the image of God, rooted in the eternal purpose of Christ, and unaltered by external conditions or internal inclinations.
 
 ##### Agreement
 

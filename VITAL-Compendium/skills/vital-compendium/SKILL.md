@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, or CAST to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, or recover the assertions and gists of a supplied text. The user may also request the Harness or one of its members alone, or consult a Reference Table."
+description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, CAST, or PROSIFY to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose. The user may also request the Harness or one of its members alone, or consult a Reference Table."
 ---
 
 # VITAL Compendium
@@ -48,6 +48,7 @@ Tasks govern particular intellectual activities or the construction of specific 
 - [CATER — Crafting Anapestic Tetrameter Expressing Reality](references/tasks/vital-cater.md)
 - [CAST: Contextual Assertion Survey of Text](references/tasks/vital-cast.md)
 - [COLLAPSE](references/tasks/vital-collapse.md)
+- [PROSIFY – Presenting Received Object or Submission and Implementing Fidelity of Yield](references/tasks/vital-prosify.md)
 
 ## Substrative Commitments
 

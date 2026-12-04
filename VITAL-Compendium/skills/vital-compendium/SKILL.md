@@ -22,7 +22,6 @@ Each VITAL operation is distinct. The user will request corresponding verbs such
 - [Nimble Surveyor](references/operations/nimble-surveyor.md)
 - [Explorative Explicator (E2)](references/operations/explorative-explicator.md)
 - [Visible Generative Gravity (VGG)](references/operations/visible-generative-gravity.md)
-- [COLLAPSE](references/operations/collapse.md)
 - [DECOMPOSE](references/operations/decompose.md)
 
 ## VITAL Harness
@@ -48,6 +47,7 @@ Tasks govern particular intellectual activities or the construction of specific 
   - [SCRAM (ONION Sub-Cut)](references/tasks/vital-onion-scram.md). For a request to use SCRAM, read the ONION and SCRAM references and follow SCRAM under the VITAL Harness and Substrative Commitments.
 - [CATER — Crafting Anapestic Tetrameter Expressing Reality](references/tasks/vital-cater.md)
 - [CAST: Contextual Assertion Survey of Text](references/tasks/vital-cast.md)
+- [COLLAPSE](references/tasks/vital-collapse.md)
 
 ## Substrative Commitments
 

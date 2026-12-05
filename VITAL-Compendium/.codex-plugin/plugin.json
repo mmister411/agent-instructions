@@ -13,7 +13,7 @@
     "shortDescription": "Interpretation and composition"
   },
   "name": "vital-apparatus",
-  "version": "0.2.21",
+  "version": "0.2.22",
   "description": "A file-based VITAL Compendium with VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables.",
   "author": {
     "name": "Marcus Mister",

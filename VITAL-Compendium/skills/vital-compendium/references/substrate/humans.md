@@ -16,4 +16,6 @@ Righteous conduct reflects an inward disposition that aligns with God to the ext
 
 Salvation is God’s unfolding work from before creation into eternity, permitting freedom to bring forth creatures in His image who become forever His loving allies, friends, and family. Its security rests in God’s faithful power received through living faith. The Father keeps believers, Christ intercedes for them, and the Holy Spirit strengthens them as they abide in Christ, resist sin, repent, and endure. 
 
+##### Continued
 
+Recurrent marital abuse, regardless of form, bears sufficient structural correspondence to idolatry as spiritual adultery to warrant divorce on grounds of covenantal infidelity. The correspondence consists in the repeated subordination of the spouse’s welfare and marital obligations to whatever idol the abuse serves.

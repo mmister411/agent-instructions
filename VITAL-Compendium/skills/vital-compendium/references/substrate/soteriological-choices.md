@@ -19,3 +19,4 @@ Final Judgment and Differentiated Inheritance - The ultimate judgment has two ou
 
 Distinct Saving Operations and the Fullness of Grace - Personal sin and inherited corruption create distinct spiritual problems, and God’s saving work addresses each according to its nature. Consequently, exemption from one saving operation does not entail exemption from every saving operation. God withholds only what a person is materially disqualified to receive or what would make Him culpable before His own integrity. God gives 1,000% of the grace that can be given, withholding no possible benevolence compatible with His holiness, righteousness, agape, and eternal purposes.
 
+further expounding is also located in https://github.com/mmister411/treatisework/tree/main/salvation 

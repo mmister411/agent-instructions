@@ -1,0 +1,1339 @@
+﻿System,Root,Trunk ,Rise,Branch_Name,Major_Form_General_Cat,Minor_Specific_Def_Form,Symbolic_Misc_EG,Topic_Subject_Target_Objective,SQOPE Statement Question Objection Position Expectation,ROCK Rebuke of an Objection Cricism Kick-Against
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Ambiguity Fallacy,Accent, the emphasis on a word or phrase suggests a meaning contrary to what the sentence actually says,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Accent,Accent,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Accent ,Accent ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Accident, a generalization is applied when circumstances suggest that there should be an exception,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalizaton,Ad Hoc Rescue,Ad Hoc Rescue,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Ad Hoc Rescue,Euphemism,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Ad Hoc Rescue,Infinite Regress,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Ad Hoc Rescue,"Moving The Goalposts (Raising The Bar, Argument By Demanding Impossible Perfection)",FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Ad Hoc Rescue,Sacred Cow,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Ad Hoc Rescue,Subjectivist Fallacy,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Ad Hoc Rescue,Unintended Self-Inclusion,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Circumstantial (Appeal to motive Bulverism) ,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Guilt by Association,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Personal Attack,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Poisoning the well ,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Tone policing ,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Tu quoque,"The fallacy of attempting to refute an argument by attacking the opposition’s personal character or reputation, using a corrupted negative argument from ethos. E.g., ""He's so evil that you can't believe anything he says."" See also ""Guilt by Association."" The opposite of this is the ""Star Power"" fallacy. Also applies to cases where valid opposing evidence and arguments are brushed aside without comment or consideration, as simply not worth arguing about, solely because of the lack of power, status or proper background of the person making the argument, or because the opponent is not a member of an ""in-group,"" i.e., ""You'd understand me if you were Burmese but since you're not there's no way I can explain it to you,"" or ""Nobody but a nurse can know what a nurse has to go through.""",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Association (Reductio ad Hitlerum) ,,((∃x)(∃y)(∃z)(((  (y → ¬z) ∧ (Q{x} ∩ Q(y)) ) → (x → ¬z))∴¬z),,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,Abusive ,,(∀x(Px→Mx)∧∀x(Sx→Mx))∴∀x(Sx→Px),,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,the person's character is attacked,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,the person's circumstances are noted,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Ad Hominem,the person does not practise what is preached,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Non Sequitur,Affirming a Disjunct,Affirming a Disjunct,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Non Sequitur,Affirming the Consequent,Affirming the Consequent,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Amazing Familiarity,Amazing Familiarity,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity ,Ambiguous Assertion,Ambiguous Assertion,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Amphibology ,Amphibology ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Ambiguity Fallacy,Amphiboly, the structure of a sentence allows two different interpretations,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Amphiboly,Amphiboly,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Anecdotal Evidence,Anecdotal Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Animistic (Furtive) ,Animistic (Furtive) ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Anger ,Appeal to Anger ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Consequences,Negative,"If not x then y, and y is (un)desirably labeld as z.  Therefore X is necessarily true.  ",((¬p → q) ∧ (q ≔ r)) ∴x,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Consequences,Positive,"If not x then y, and y is desirably labeld as z.  Therefore X is necessarily true.  ",((p → q) ∧ (q ≔ r)) ∴x,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Consequences,The Appeal to Closure: ,"The contemporary fallacy that an argument, standpoint, action or conclusion no matter how questionable must be accepted as final or else the point will remain unsettled, which is unthinkable because those affected will be denied ""closure."" This fallacy falsely reifies a specialized term from Gestalt Psychology (closure) while refusing to recognize the undeniable truth that some points will indeed remain unsettled, perhaps forever. E.g., ""Society would be protected, crime would be deterred and justice served if we sentence you to life without parole, but we need to execute you in order to provide some closure."" See also, Argument from Ignorance, and Argument from Consequences. The opposite of this fallacy is the Paralysis of Analysis. ",,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Faith,Appeal to Faith,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Appeal to False Faith,Appeal to False Faith,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Fear ,Appeal to Fear ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Flattery,Brown Nosing ,,,,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of disjunction,," P Q. 
+Q . 
+  .", ¬(¬p ∧ ¬q) ↔ (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of equivalence,," P Q. 
+Q . 
+  .", ((¬p ∧ ¬q) ∨ (p ∧ q)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of implication,," P Q. 
+Q . 
+  .", (¬p ∨ q) ↔ (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",((p ∨ q) → r) → (p → r),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",((p → (q ∨ r)) ∧ (s → ¬r)) → ((p ∧ s) → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",((p → q) ∧ (r → s)) → ((p ∧ r) → (q ∧ s)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",((p → q) ∨ (r → s)) → ((p ∨ r) → (q ∨ s)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",((p ↔ (q ∧ r)) ∧ p) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",(p ∧ q) → (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",(p ∧ q) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",(p → (q ∧ r)) → (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",(p → q) → ((p ∧ r) → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",(p → q) → (p → (q ∨ r)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",p → (¬p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",p → (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
+Q . 
+  .",q → (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Commutativity of And,," P Q. 
+Q . 
+  .", (p ∧ q) ↔ (q ∧ p),,,
+Philosophy of Logic,Formal Logic,Deduction,,Definition of F,," P Q. 
+Q . 
+  .", ((p ∨ F) ↔ p) ∧ ((p ∧ F) ↔ F),,,
+Philosophy of Logic,Formal Logic,Deduction,,Definition of T,," P Q. 
+Q . 
+  .", ((p ∨ T) ↔ T) ∧ ((p ∧ T) ↔ p),,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,," P or  Q
+ (not) P. 
+Therefore Q.",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,," P or  Q
+ (not) Q. 
+Therefore P.",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,,"Either  P or  Q
+ P. 
+Therefore (not) Q.",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,,"Either  P or  Q
+ Q. 
+Therefore (not) P.",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,,"IF P Is true then Q is true. 
+Q is true, then R Is True.. 
+Therefore If P is true then R is true..",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,,"IF P Is true then Q is true. 
+Q is true, then R Is True.. 
+Therefore If P is true then R is true..",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Mixed,,"IF P Is true then R is false. 
+If R is false then Q is false. 
+Therefore If P is true then Q is false..",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Pure,,"If it is the case that  P then it follows that  Q. 
+IF it is true that  Q then it folows that  R Is True.. 
+Therefore If P is true then R is true..",(P→Q)∧(Q→R)→(P→R),,,
+Philosophy of Logic,Formal Logic,Deduction,,Predicate,,,,,,
+Philosophy of Logic,Formal Logic,Deduction,,Propositional,,,,,,
+Philosophy of Logic,Formal Logic,Deduction,,Truth,," P Q. 
+Q . 
+  .", T ↔ ¬F,,,
+Philosophy of Logic,Formal Logic,Deduction,,,,"IF P Is true then Q is true. 
+P is true, then. 
+Therefore Q  is true..",((P→Q)∧P)→Q,,,
+Philosophy of Logic,Formal Logic,Deduction,,,,"IF P Is true then Q is true. 
+Q is false . 
+Therefore P  is false..",((P→Q)∧¬Q)→(¬P),,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Flattery,Snobbery ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Consequence,Appeal to Force,Vehemence ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Consequence,Appeal to Force,Volume,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Appeal to Heaven,Appeal to Will of God,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Ignorance,Appeal To Complexity,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Ignorance,Appeal to Ignorance,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Intuition,Appeal to Intuition,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Irrelevant Accomplishment,Appeal to Irrelevant Accomplishment,,((¬p → q) ∧ (q ≔ r)) ∴p,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Mockery,Appeal to Mockery,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Mystery,Appeal to Mystery,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Nature,Appeal to Nature,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Appeal to nature,Appeal to nature,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to novelty,Appeal to novelty,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Pity,Appeal to Pity,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Appeal to Possibility,Appeal to Possibility,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Appeal to Poverty,Appeal to Poverty,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Interpretive,Appeal to the Moon,Analogy of Probability,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to the Unknown,Appeal to the Unknown,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Appeal to Tradition,Appeal to Tradition,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Worldview,Appeal to Worldview,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Consequence,Appeal to worse problems ,Appeal to worse problems ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Apriorism,Apriorism,"A corrupt argument from logos, starting with a given, pre-set belief, dogma, doctrine, scripture verse, ""fact"" or conclusion and then searching for any reasonable or reasonable-sounding argument to rationalize, defend or justify it. Certain ideologues and religious fundamentalists are proud to use this fallacy as their primary method of ""reasoning"" and some are even honest enough to say so. The opposite of this fallacy is the Taboo. See also ""Two Truths.""",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Apriorism,Amazing Familiarity,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Argument By Emotive Language,Argument By Emotive Language,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Argument By Emotive Language (Appeal To The People),Appeal To The People,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument By Generalization,Argument By Generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument by Gibberish,Argument By Fast Talking,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument by Gibberish,Argument By Poetic Language,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument by Gibberish,Argument By Prestigious Jargon,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument by Gibberish,Argument by Gibberish,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Presumption Fallacy,Argument by Hearsay,Argument by Hearsay,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument by Imagination,Argument by Imagination,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument by Lack of Imagination,Argument by Lack of Imagination,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument by Laziness,Argument By Uninformed Opinion,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument by Laziness,Argument by Laziness,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument by Personal Charm ,Argument by Personal Charm ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Argument By Pigheadedness (Doggedness),Argument By Pigheadedness (Doggedness),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument By Question,Argument by Rhetorical Question,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument By Question,Argument By Question,TRUE,,,,
+Philosophy of Logic,Informal Logic,Grammatical Analogy Fallacy,,,,TRUE,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Analogy,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Authority,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Causal,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Generalization,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Prediction,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Sign,,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument By Repetition (Argument Ad Nauseam),Argument By Repetition (Argument Ad Nauseam),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Argument By Scenario,Just in Case,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Argument By Scenario,Argument By Scenario,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument By Selective Observation,Argument By Selective Observation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument By Selective Reading,Argument By Selective Reading,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument By Slogan,Argument By Slogan,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Consequence Fallacy,Argument By Vehemence,Argument By Vehemence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Argument From Adverse Consequences (Appeal To Fear, Scare Tactics)","Argument From Adverse Consequences (Appeal To Fear, Scare Tactics)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Argument from age,Argument from age,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Argument From Age (Wisdom of the Ancients),Argument From Age (Wisdom of the Ancients),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument from Design,Argument from Design,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Argument from Fallacy,Argument from Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument from ignorance,Argument from ignorance,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Argument From Personal Astonishment,Argument From Personal Astonishment,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Per Fallacy,Argument from Personal Astonishment,Argument from Personal Astonishment,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument from repetition,Argument from repetition,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Argument from Respect,Argument from Respect,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Argument from Silence,Argument from Silence,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument from silence,Argument from silence,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument From Small Numbers,Argument From Small Numbers,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Argument From Small Numbers,Argument From Small Numbers,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Argument From Spurious Similarity,Argument From Spurious Similarity,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Fallacy Of The Beard,X and Y are,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Bald Man Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Continuum Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Heap Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Heap Paradox Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Line Drawing Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Sorites Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Argument of the Beard,Argument of the Beard,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Argument Of The Beard,Argument Of The Beard,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Argument to Moderation ,Argument to Moderation ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Argument To The Future,Argument To The Future,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argumentum ad Imaginibus,Argumentum ad Imaginibus,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Consequence Fallacy,Argumentum Ad Lapidem,Argumentum Ad Lapidem,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Assuming Facts Not In Evidence,Assuming Facts Not In Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Assumption Correction Assumption,Assumption Correction Assumption,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Argument From Authority,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Argument From False Authority,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,the authority in question is not named,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Appeal to Anonymous Authority/Sources ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Anonymous Authority,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Appeal To False Authority,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Argument From Authority,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Argument From False Authority,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Ipse Dixit,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Testimonials [Form Of],,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,the authority is not an expert in the field,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,experts in the field disagree,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,"the authority was joking, drunk, or in some other way not being serious",,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Accomplishment ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Authority ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Confirmation bias,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Counterinduction,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Faulty generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Hasty generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola fori,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola specus,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola tribus,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,McNamara fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Misleading vividness,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Motivated reasoning,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Avoiding the Issue,Avoiding the Issue,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Interpretive,Bad Analogy,Bad Analogy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Relevance,Bad Reasons Fallacy,Fallacy Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Bandwagon Fallacy,Appeal To Widespread Belief ,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Bandwagon Fallacy,Many of y that are now in set z define x as true.  Therefore x is true.,(∃y( (y ⊂ Z) | x ≔⊤)) ∴x,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Bandwagon Argument ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Peer Pressure,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Appeal To Common Practice,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,,"Begging The Question (Assuming The Answer, Tautology)","Begging The Question (Assuming The Answer, Tautology)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Beside the point,Beside the point,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Biased Sample,Biased Sample,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Bizarre Hypothesis,Bizarre Hypothesis,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Black-or-White Fallacy,Black-or-White Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,Appeal To/Argument From Blind Authority),,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,Blind Obedience,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,Divine Authority [Form Of],,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,Nuremberg Defense,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,"The ""Team Player"" Appeal",,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Broken Window,Broken Window,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Burden Of Proof,Burden Of Proof,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Canceling Hypotheses,Canceling Hypotheses,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Capturing the Naive,Capturing the Naive,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Causal Reductionism (Complex Cause),Causal Reductionism (Complex Cause),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Chance, Luck, or Coincidence ","Chance, Luck, or Coincidence ",,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Changing the subject,Changing the subject,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,"Changing The Subject (Digression, Red Herring, Misdirection, False Emphasis)","Changing The Subject (Digression, Red Herring, Misdirection, False Emphasis)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Cherishing the Zombie,Cherishing the Zombie," Touting the existence or effectiveness of an idea that has been dead for 
+a long time.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Cherry Picking,Cherry Picking,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Circular Definition ,(The definition includes the term being defined as a part of the definition),,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Loaded Words,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Question-Begging Analogy,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Circular Reasoning ,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Compound question,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Leading question ,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Loaded language ,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Complex Question,,,,,
+Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Complex Question (Tying),FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Cliché ,Cliché ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Cliche Thinking,Cliche Thinking,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Clouding the issue,Clouding the issue,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Common Sense,Common Sense,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Non Sequitur,Commutation of Conditionals,Commutation of Conditionals,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Complex Cause, the cause identified is only a part of the entire cause of the effect,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Category Errors Fallacy,Composition," because the attributes of the parts of a whole have a certain property, it is argued that the whole has that property",,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Composition,Composition,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Confirmation Bias,Confirmation Bias,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Conflicting Conditions ,(The definition is self-contradictory),,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Confusing Correlation And Causation,Confusing Correlation And Causation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Consensus ,Consensus ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Context Imposition,Context Imposition,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Continuum fallacy ,Continuum fallacy ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Contrarian Argument,Contrarian Argument,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Converse Accident , an exception is applied in circumstances where a generalization should apply,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Crucial Experiment,Crucial Experiment,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Cum Hoc, Ergo Propter Hoc","Cum Hoc, Ergo Propter Hoc",,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Declaring Victory,Declaring Victory,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Circular Definition ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Incongruity,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Mutual exclusivity,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Obscurity,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Self-contradictory requirements,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Denying a Conjunct,Denying a Conjunct,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Non Sequitur Fallacy,Denying the Antecedent, any argument of the form,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Denying the Antecedent,Denying the Antecedent,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Dismissing All Personal Testimony,Dismissing All Personal Testimony,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Disproof By Fallacy,Disproof By Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Distorted Evidence,Distorted Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Division,Division,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Category Errors Fallacy,Division," because the whole has a certain property, it is argued that the parts have that property",,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,EEE-1,"No M are P. 
+No S are M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,OIO-3,"Some M are not P. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,IOO-3,"Some M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-3,"Some M are P. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-1,"Some M are P. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,IOO-4,"Some P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-4,"Some P are M. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,OIO-4,"Some P are not M. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-3,"No M are P. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-1,"No M are P. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-4,"No P are M. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-2,"No P are M. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Equivocation,Equivocation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Ambiguity Fallacy,Equivocation, the same term is used with two different meanings,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Equivocation,Equivocation,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Error in Observation,Error in Observation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Error Of Fact,Error Of Fact,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-3,"Some M are not P. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-1,"Some M are not P. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IAA-3,"Some M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan," P Q. 
+Q . 
+  ."," P Q. 
+Q . 
+  .", ¬(p ∧ q) ↔ (¬p ∨ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan," P Q. 
+Q . 
+  ."," P Q. 
+Q . 
+  .", ¬(p ∨ q) ↔ (¬p ∧ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption," P Q. 
+Q . 
+  ."," P Q. 
+Q . 
+  .", (p ∧ (p ∨ q)) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption," P Q. 
+Q . 
+  ."," P Q. 
+Q . 
+  .", (p ∨ (p ∧ q)) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of And,," P Q. 
+Q . 
+  .", (p ∧ (q ∧ r)) ↔ ((p ∧ q) ∧ r),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of Or,," P Q. 
+Q . 
+  .", (p ∨ (q ∨ r)) ↔ ((p ∨ q) ∨ r),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Categorical,,,,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Iff,," P Q. 
+Q . 
+  .", (p ↔ q) ↔ (q ↔ p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Or,," P Q. 
+Q . 
+  .", (p ∨ q) ↔ (q ∨ p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Consistency,," P Q. 
+Q . 
+  .", (p ∧ ¬p) ↔ F,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Contrapositive,," P Q. 
+Q . 
+  .", (p → q) ↔ (¬q → ¬p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,," P Q. 
+Q . 
+  .", p ∧ (q ∨ r) ↔ ((p ∧ q) ∨ (p ∧ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,," P Q. 
+Q . 
+  .", p ∨ (q ∧ r) ↔ ((p ∨ q) ∧ (p ∨ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Double Negative,," P Q. 
+Q . 
+  .", (¬¬p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,," P Q. 
+Q . 
+  .", (p ∧ p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,," P Q. 
+Q . 
+  .", (p ∨ p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,If-and-only-if-rule,," P Q. 
+Q . 
+  .", ((p → q) ∧ (¬p → ¬q)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Law of Excluded Middle,," P Q. 
+Q . 
+  .", (p ∨ ¬p) ↔ T,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
+Q . 
+  .",((p ∧ q) → r) ↔ ((p ∧ ¬r) → ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
+Q . 
+  .",((p ∧ q) → r) ↔ (p → (q → r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
+Q . 
+  .",((p → q) ∧ (q → p)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
+Q . 
+  .",(p → (q → r)) ↔ (p → (¬r → ¬q)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
+Q . 
+  .",(p → (q ↔ r)) ↔ ((p ∧ q) ↔ (p ∧ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,," P Q. 
+Q . 
+  .",(p ∧ q) ∨ ¬p ∨ ¬q,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,," P Q. 
+Q . 
+  .",p ∨ (p → q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,,"It is true that P If and only if it is true that Q. 
+Or it is true that P if and only if it is false that Q. 
+  .",(p ↔ q) ∨ (p ↔ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
+Q . 
+  .",((p ∨ q) ∧ (p → r) ∧ (q → r)) → r,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
+Q . 
+  .",(¬q ∧ (p → q)) → ¬p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
+Q . 
+  .",(p ∧ (p → q)) → q,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IEE-3,"Some M are P. 
+No M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IAA-4,"Some P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IEE-4,"Some P are M. 
+No M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-4,"Some P are not M. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Evidence Surrogate,Evidence Surrogate,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Exception That Proves The Rule,Exception That Proves The Rule,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,"Excluded Middle (False Dichotomy, Faulty Dilemma, Bifurcation)","Excluded Middle (False Dichotomy, Faulty Dilemma, Bifurcation)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-3,"No M are P. 
+No M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-3,"No M are P. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-3,"No M are P. 
+No M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-1,"No M are P. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-1,"No M are P. 
+No S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-3,"No M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-3,"No M are P. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-3,"No M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-3,"No M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-1,"No M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-1,"No M are P. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-1,"No M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-1,"No M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-4,"No P are M. 
+No M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-4,"No P are M. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-4,"No P are M. 
+No M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-2,"No P are M. 
+No S are M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-2,"No P are M. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-2,"No P are M. 
+No S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-4,"No P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-4,"No P are M. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-4,"No P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-4,"No P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-2,"No P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-2,"No P are M. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-2,"No P are M. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-2,"No P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-3,"Some M are not P. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-3,"Some M are not P. 
+No M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-3,"Some M are not P. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-3,"Some M are not P. 
+No M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-1,"Some M are not P. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-1,"Some M are not P. 
+No S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-1,"Some M are not P. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-1,"Some M are not P. 
+No S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-3,"Some M are not P. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-3,"Some M are not P. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Dictionary Definition,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,Equivocation ,TRUE,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,False attribution ,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,Loki's Wager ,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,No true Scotsman ,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,Quoting out of context ,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,Reification,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,False Dichotomy ,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Leading Questions,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Options,Lose-Lose,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Proof by Assumption,Proof by Assumption,TRUE,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Proof by Theoretical Stories,Proof by Theoretical Stories,TRUE,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Quoting out of Context,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,Argument By Dismissal,FALSE,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,Argument By Half Truth,FALSE,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Fake Precision,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Slippery Slope,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,,Cherry picking,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-3,"Some M are not P. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-3,"Some M are not P. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-1,"Some M are not P. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-1,"Some M are not P. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-1,"Some M are not P. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-1,"Some M are not P. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-4,"Some P are not M. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-4,"Some P are not M. 
+No M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-4,"Some P are not M. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-4,"Some P are not M. 
+No M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-2,"Some P are not M. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-2,"Some P are not M. 
+No S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-2,"Some P are not M. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-2,"Some P are not M. 
+No S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-4,"Some P are not M. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-4,"Some P are not M. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-4,"Some P are not M. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-4,"Some P are not M. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-2,"Some P are not M. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-2,"Some P are not M. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-2,"Some P are not M. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-2,"Some P are not M. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Existential Fallacy,Existential Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-3,"Some M are not P. 
+Some M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-1,"Some M are not P. 
+Some S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-3,"Some M are P. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-3,"Some M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-1,"Some M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-4,"Some P are M. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-4,"Some P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-4,"Some P are not M. 
+Some M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Existential Fallacy, a particular conclusion is drawn from universal premises,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Experimenter Bias,Experimenter Bias,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Extended Analogy,Extended Analogy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Extravagant Hypothesis,Extravagant Hypothesis,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Failure to Elucidate ,(The definition is more difficult to understand than the word or concept being defined),,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Failure To State,Failure To State,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Fake Hope,Fake Hope,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Fallacious Abstraction,Fallacious Abstraction,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy of Antecedent,Fallacy of Antecedent,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy Of Composition,Fallacy Of Composition,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy Of Division,Fallacy Of Division,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy of Drawing an Affirmative Conclusion From a Negative Premise, as the name implies,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy of Exclusion, evidence which would change the outcome of an inductive argument is excluded from consideration,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy of Exclusive Premises, a syllogism has two negative premises,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy of the Beard,Fallacy of the Beard,TRUE,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Fear ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Flattery ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,In-group favoritism ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Invented here,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Island mentality ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Not invented here ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Novelty ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Pity ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Ridicule ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Spite,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Think of the children ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Wisdom of repugnance ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,Wishful thinking,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Emotion,,,,((¬p → q) ∧ (q ≔ r)) ∴x,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy Of The Crucial Experiment,Fallacy Of The Crucial Experiment,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy Of The General Rule,Fallacy Of The General Rule,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,False Appeal to Heaven,False Appeal to Heaven,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,False Cause,False Cause,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Correlation proves causation (Cum hoc ergo propter hoc) ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Gambler's (inverse) ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Post hoc ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,False Cause,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,False Compromise,False Compromise,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,False precision ,False precision ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Fantasy Projection,Fantasy Projection,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Faulty Generalization,Faulty Generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Faulty Predictor,Faulty Predictor,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Four-Term Fallacy,Four-Term Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Gambler's Fallacy ,Gambler's Fallacy ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,"Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)","Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Grasping at Straws,Grasping at Straws,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Group Think,Group Think,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Conclusion [Form Of],Hasty Conclusion [Form Of],,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Availability heuristic,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Hasty Generalization ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,"Having Your Cake (Failure To Assert, or Diminished Claim)","Having Your Cake (Failure To Assert, or Diminished Claim)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Hearsay,Hearsay,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Hedging,Hedging,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Hindsight Bias,Hindsight Bias,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,hsc,hsc,AAE-2,"ALL P are M. 
+ALL S are M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Hypothesis Contrary To Fact,Hypothesis Contrary To Fact,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Hysteron Proteron,Hysteron Proteron,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-3,"ALL M are P. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-3,"ALL M are P. 
+ALL M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-1,"ALL M are P. 
+ALL S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-1,"ALL M are P. 
+ALL S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-3,"ALL M are P. 
+Some M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-3,"ALL M are P. 
+Some M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-1,"ALL M are P. 
+Some S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-1,"ALL M are P. 
+Some S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-4,"ALL P are M. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-4,"ALL P are M. 
+ALL M are S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Etymological,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Nature Tradition,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Novelty (Chronological snobbery),,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Poverty,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Romantic Fallacy,,"A fallacy of Pathos, that one's emotions, urges or ""feelings"" are in every case self-validating, autonomous, and above any human intent or act of will (one's own or others'), and are thus beyond challenge or critique. In this fallacy one argues, ""My feelings are valid, so therefore you have no right to criticize what I say or do, or how I say it or do it.""  This latter is also a fallacy of stasis, confusing reasoned response or refutation with personal devaluation, disrespect, prejudice, bigotry, sexism, homophobia or hostility. A grossly sexist form of the Affective Fallacy is the well-known crude fallacy that a phallus ""Has No Conscience,"" i.e., since (particularly male) sexuality is self-validating and beyond voluntary control what one does with it cannot be controlled and is not open to criticism, an assertion eagerly embraced and extended beyond the male gender in certain reifications of ""Desire"" in contemporary academic theory. See also, Playing on Emotion. Opposite to this fallacy is the Chosen Emotion Fallacy (thanks to scholar Marc Lawson for identifying this fallacy), in which one falsely claims reliable prior voluntary control over one's own ""gut level"" internal affective reactions. Related to this last is the ancient fallacy of Angelism, falsely claiming that one is capable of ""objective"" reasoning without emotion, or pretending to place oneself above all emotion.",,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Unqualified Authority,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Unqualified Authority,Amazing Familiarity,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Unrelated Authority,Appeal to Celebrity ,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Unrelated Authority,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Genetic,Wealth,,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-2,"ALL P are M. 
+ALL S are M. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-4,"ALL P are M. 
+Some M are S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-4,"ALL P are M. 
+Some M are S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Informal Logic,Relevance,Presumption ,I'm entitled to my opinion,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Presumption ,Invincible ignorance ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Presumption ,Proof by assertion ,,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-2,"ALL P are M. 
+Some S are M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-2,"ALL P are M. 
+Some S are M. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-3,"Some M are P. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-3,"Some M are P. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-1,"Some M are P. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-1,"Some M are P. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-3,"Some M are P. 
+Some M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-3,"Some M are P. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-1,"Some M are P. 
+Some S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-1,"Some M are P. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-4,"Some P are M. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-4,"Some P are M. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-2,"Some P are M. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-2,"Some P are M. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-4,"Some P are M. 
+Some M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-4,"Some P are M. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-2,"Some P are M. 
+Some S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-2,"Some P are M. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Illicit Contraposition,Illicit Contraposition,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Illicit Conversion,Illicit Conversion,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AEE-1,"ALL M are P. 
+No S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AEO-1,"ALL M are P. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AOE-1,"ALL M are P. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AOO-1,"ALL M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IEE-1,"Some M are P. 
+No S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IEO-1,"Some M are P. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IOE-1,"Some M are P. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IOO-1,"Some M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AAA-3,"ALL M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AEE-3,"ALL M are P. 
+No M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AAA-4,"ALL P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,EAE-3,"No M are P. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,False emphasis,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Fast Talking,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Ignorance of refutation,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Irrelevant conclusion,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Irrelevant thesis,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Judgmental language [form of],,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Misdirection [form of],,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Moralistic,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Naturalistic ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Proof by Repeated Assertion,Proof by Repeated Assertion,TRUE,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Rationalization ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Smokescreen,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Special pleading ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Straw Man,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Straw man ,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,The chewbacca defense,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Two Wrongs Make a Right,,,,,,
+Philosophy of Logic,Informal Logic,Relevance,Red Herring,Two wrongs make a right ,,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit minor,EAE-4,"No P are M. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-3,"ALL M are P. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-3,"ALL M are P. 
+No M are S. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-1,"ALL M are P. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-1,"ALL M are P. 
+No S are M. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-3,"ALL M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-3,"ALL M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-1,"ALL M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-1,"ALL M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-4,"ALL P are M. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-4,"ALL P are M. 
+No M are S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-2,"ALL P are M. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-4,"ALL P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-4,"ALL P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-2,"ALL P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-3,"No M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-3,"No M are P. 
+ALL M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-1,"No M are P. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-1,"No M are P. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-3,"No M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-3,"No M are P. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-1,"No M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-1,"No M are P. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-4,"No P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-4,"No P are M. 
+ALL M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-2,"No P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-4,"No P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-4,"No P are M. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-2,"No P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-3,"Some M are not P. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-3,"Some M are not P. 
+ALL M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-1,"Some M are not P. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-1,"Some M are not P. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-3,"Some M are not P. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-3,"Some M are not P. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-1,"Some M are not P. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-1,"Some M are not P. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-3,"Some M are P. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-3,"Some M are P. 
+No M are S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-1,"Some M are P. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-1,"Some M are P. 
+No S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-3,"Some M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-3,"Some M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-1,"Some M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-1,"Some M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-4,"Some P are M. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-4,"Some P are M. 
+No M are S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-2,"Some P are M. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-4,"Some P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-4,"Some P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-2,"Some P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-4,"Some P are not M. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-4,"Some P are not M. 
+ALL M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-2,"Some P are not M. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-4,"Some P are not M. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-4,"Some P are not M. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-2,"Some P are not M. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Imaginary Evidence,Imaginary Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Improper Transposition,Improper Transposition,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Inaccurate Models,Inaccurate Models,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Inconsistency,Inconsistency,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Non Sequitur Fallacy,Inconsistency, asserting that contrary or contradictory statements are both true,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Inductive Generalization,Inductive Generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Inflation Of Conflict,Inflation Of Conflict,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Inflation of Conflict,Inflation of Conflict,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Insignificant," one thing is held to cause another, and it does, but it is insignificant compared to other causes of the effect",,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Sample,Insufficient Sample,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Statistics,Insufficient Statistics,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Internal Contradiction,Internal Contradiction,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,AOO-4,"ALL P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,AII-4,"ALL P are M. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,OAO-1,"Some M are not P. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,IEO-3,"Some M are P. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,IEO-4,"Some P are M. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Independence,Invalid,Invalid,OAO-4,"Some P are not M. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Invalid Correlation ,Invalid Correlation ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Missing the Point Fallacy,Irrelevant Conclusion, an argument in defense of one conclusion instead proves a different conclusion,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Joint effect, one thing is held to cause another when in fact they are both the joint effects of an underlying cause,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Amazing Familiarity,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Because I Said So,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Ipse dixit ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Mother Knows Best Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Trust Me,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,You’ll See,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Least Plausible Hypothesis,Least Plausible Hypothesis,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Lies,Lies,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Limited Depth ,(The theory which explains does not appeal to underlying causes),,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Limited Scope,Limited Scope,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Limited Scope ,(The theory which explains can only explain one thing),,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Lonely Fact Fallacy,Lonely Fact Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Masked Man Fallacy,Masked Man Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Meaningless Question,Meaningless Question,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Mind Reading,Mind Reading,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Misrepresenting the Facts,Misrepresenting the Facts,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Misunderstanding The Nature Of Statistics (Innumeracy),Misunderstanding The Nature Of Statistics (Innumeracy),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Modal.Fllcy,Modal Scope Fallacy,Modal Scope Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Monopolizing the Question,Monopolizing the Question,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Needling,Needling,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,No true Scotsman,No true Scotsman,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Non Sequitur,Non Sequitur,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Non-support ,(Evidence for the phenomenon being explained is biased),,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Not Invented Here,Not Invented Here,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,One-Sidedness,One-Sidedness,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Outdated Information,Outdated Information,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Outdated Information,Outdated Information,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Over Generality,Over Generality,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Over Generalization,Over Generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Oversimplification ,Oversimplification ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Perfectionist Fallacy,Perfectionist Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Personal Incredulity,Personal Incredulity,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Personification,Personification,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Pious Fraud,Pious Fraud,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Poisoning The Wells,Poisoning The Wells,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,"Politician's ""We""","Politician's ""We""",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Post Hoc Ergo Propter Hoc,Post Hoc Ergo Propter Hoc,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Pragmatism,Pragmatism,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Pretentious Antecedent,Pretentious Antecedent,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Pretentious Premise  ,Pretentious Premise  ,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Privileging the Hypothesis,Privileging the Hypothesis,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Probability Fallacies,Appeal To Coincidence,FALSE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Proof by Model,Proof by Model,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Proving Non-Existence,Proving Non-Existence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Psychogenetic Fallacy,Psychogenetic Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Psychologist's Fallacy,Psychologist's Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Quantification Fallacy,Quantifier Shift,Quantifier Shift,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Quantum Physics Fallacy,Quantum Physics Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Questionable Criteria,Questionable Criteria,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Quoting Out of Context,Quoting Out of Context,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Reductio Ad Absurdum,Reductio Ad Absurdum,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Reductionism,Reductionism,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Reductive Fallacy (Oversimplification),Reductive Fallacy (Oversimplification),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Regression ,Regression ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Reification,Reification,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Rewriting History,Rewriting History,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Self contradiction ,Self contradiction ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Self-Exclusion,Self-Exclusion,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Shoehorning,Shoehorning,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Short Term Versus Long Term,Short Term Versus Long Term,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Single cause ,Single cause ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Slippery Slope,Slippery Slope,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Slippery slope,Slippery slope,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Slippery slope ,Slippery slope ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Slothful Induction, the conclusion of a strong inductive argument is denied despite the evidence to the contrary,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Quantification Fallacy,Some Are/Some Are Not,Some Are/Some Are Not,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Sorites paradox ,Sorites paradox ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Special Pleading (Stacking The Deck),Special Pleading (Stacking The Deck),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Statement Of Conversion,Statement Of Conversion,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Statistics Of Small Numbers,Statistics Of Small Numbers,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Stolen Concept,Stolen Concept,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Straw Man (Fallacy Of Extension),Straw Man (Fallacy Of Extension),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Changing the Subject Fallacy,Style Over Substance, the manner in which an argument ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Subverted Support ,(The phenomenon being explained doesn't exist),,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Summary Dismissal,Summary Dismissal,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Superstitious Thinking,Superstitious Thinking,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Sweeping Generalization,Accident,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Texas sharpshooter ,Texas sharpshooter ,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Base Rate Fallacy,The Base Rate Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Conjunction Fallacy,The Conjunction Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Gambler's Fallacy,The Gambler's Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Hot Hand Fallacy,The Hot Hand Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Probability Fallacy,The Multiple Comparisons Fallacy,The Multiple Comparisons Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,The Regression Fallacy,The Regression Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Third-cause ,Third-cause ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Thought-Terminating Cliche,Thought-Terminating Cliche,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too Broad ,(The definition includes items which should not be included),,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too Narrow ,(The definition does not include all the items which shouls be included),,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Truism,Truism,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,"Two Wrongs Make A Right (Tu Quoque, You Too)","Two Wrongs Make A Right (Tu Quoque, You Too)",TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AOE-3,"ALL M are P. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-3,"ALL M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-1,"ALL M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AOE-4,"ALL P are M. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-4,"ALL P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-3,"No M are P. 
+Some M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-1,"No M are P. 
+Some S are M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-4,"No P are M. 
+Some M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Understatement,Understatement,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOO-3,"ALL M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AAA-2,"ALL P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AAI-2,"ALL P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AEI-2,"ALL P are M. 
+No S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AIA-2,"ALL P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AII-2,"ALL P are M. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOE-2,"ALL P are M. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOI-2,"ALL P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EAI-2,"No P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EIE-2,"No P are M. 
+Some S are M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EII-2,"No P are M. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIO-1,"Some M are not P. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAA-1,"Some M are P. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAI-1,"Some M are P. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAA-2,"Some P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAI-2,"Some P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEE-2,"Some P are M. 
+No S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEO-2,"Some P are M. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEI-2,"Some P are M. 
+No S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IIA-2,"Some P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,III-2,"Some P are M. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOE-2,"Some P are M. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOO-2,"Some P are M. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOI-2,"Some P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAE-2,"Some P are not M. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAO-2,"Some P are not M. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAI-2,"Some P are not M. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIE-2,"Some P are not M. 
+Some S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIO-2,"Some P are not M. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OII-2,"Some P are not M. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Unrepresentative Sample [Form Of],Unrepresentative Sample [Form Of],,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Unsubstantiated Inference,Unsubstantiated Inference,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Untestability,Untestability,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Untestability ,(The theory which explains cannot be tested),,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Unverified Evidence,Unverified Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Unwarranted Extrapolation,Unwarranted Extrapolation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UUE,UUE,AEO-3,"ALL M are P. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Variant Imagization,Variant Imagization,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Question-Begging Analogy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Unrepresentative Sample,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Weak Inference,Weak Inference,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Weasel Wording,Weasel Wording,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Wishful Thinking,Wishful Thinking,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Worst Case Scenario Fallacy,Worst Case Scenario Fallacy,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Wrong Direction, the direction between cause and effect is reversed,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Wrong direction,Wrong direction,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,,Overwhelming exception,,,,,

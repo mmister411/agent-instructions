@@ -10,6 +10,7 @@
 | [Gospel and Acts Locations](gospelactslocations.csv) | 73 places and regions with passage references, historical and cultural notes, and geometry where supplied. Read the identification notes when using coordinates. |
 | [Verse Order and Paragraph Markers](rownum.csv) | 31,102 verse references in canonical order, with sequential row numbers and paragraph markers from Green’s Literal. Use for verse lookup, ordering, and edition-specific paragraph grouping. |
 | [Philosophy of Logic](logical_stuff.csv) | 749 rows across logical fallacies, formal logic, and informal logic. Use the categories, definitions, and examples as a reference when applying SLATE. The source does not define the meaning of the TRUE and FALSE values in the minor-form field. |
+| [Gospel Harmony](GospelHarmony-1.csv) | 125 event and scene rows across seven Incarnation arcs, plus 10 era headings for the broader harmony. Use it to find the passages the table associates with a narrative event or scene. |
 
 ## Using the Research Communities registry
 
@@ -21,8 +22,19 @@ Keep the directory limited to sources that yield readable public material. Prese
 
 Testimonies may be spontaneous (personally initiated), elicited (developed through questioning), curated (selected or edited for publication), reconstructed (represented through dramatization or historical narration), or investigated (examined against supplementary evidence). These properties can coexist. Distinguish what the witness reports, what an editor or narrator presents, what supplementary evidence establishes, and what interpretation follows. Protect sensitive personal details.
 
+
+## Using the Gospel Harmony
+
+Read Era, Arc, Event, and Scene in that order. A repeated event can contain several distinct scenes. In those rows, the individual Gospel columns can identify a scene while Gospel Verses gives the wider event references. In many event rows, Gospel Verses is the only reference field. It can also contain references outside the four Gospels, including Acts and 1 Corinthians. Keep each reference attached to the scope the row gives it.
+
+Preserve overlapping passages and the order of the source. A shared row records how the harmony groups passages and leaves the exact relationship between accounts to examination. Read the individual and combined Old Testament fields as recorded associations. Check the passage before classifying an association as quotation, prophecy, or thematic overlap.
+
+The event titled “The Ascension to Heaven on a Mountain in Galilee” gives “Mount of Olives, near Bethany” as its location. The title and location conflict. Check the cited passages when using that row to discuss the setting.
+
 ## Workbook provenance
 
 Heresies, Levels of Heresy, and the Bible Books Table were extracted from `MyDoctrine2025 copy.xlsx` in Believer Tools/BibleData. In Heresies, `Other` preserves earlier wording for selected revised descriptions, and `Page-Source` records source details where supplied. Perseverance of the Saints and Once Saved Always Saved have separate entries and both carry Level 2. Preserve the assigned levels and recorded descriptions when consulting the tables. Flag discrepancies for review.
 
 The parables, locations, verse order, and philosophy of logic tables come from the CSVs in Believer Tools/BibleData.
+
+The Gospel Harmony comes from `GospelHarmony-1.csv` in Believer Tools/Misc. Five Luke references were moved from Matthew to Luke, retaining the existing Luke entry where the same reference appeared twice.

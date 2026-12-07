@@ -199,7 +199,7 @@ Any activity, process, or intention by which God or man declares, treats, or dem
 
 ##### Sin
 
-Sin is three related realities: knowingly culpable activity, the propensity toward such activity, and the corruption that follows from it. It operates parasitically upon affinity, distorting its host and bending will and desire into opposition against God, self, and others. Its corruptive effects may be inherited, but guilt rests solely on the one who sins. Sin results in separation from God, yet any repentant person may be freed and renewed through the atoning work of Jesus Christ and the regenerating work of the Holy Spirit.
+Sin is three related realities: activity that constitutes or necessarily entails malice, idolatry, treachery, or exploitation, the propensity toward such activity, and the corruption that follows from it. It operates parasitically upon affinity, distorting its host and bending will and desire into opposition against God, self, and others. Its corruptive effects may be inherited, but guilt rests solely on the one who sins. Sin results in separation from God, yet any repentant person may be freed and renewed through the atoning work of Jesus Christ and the regenerating work of the Holy Spirit.
 
 ##### Truth
 

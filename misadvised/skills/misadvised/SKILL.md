@@ -5,17 +5,17 @@ description: MISADVISED is a broad and general image generation style system. Th
 
 # MISADVISED
 
-Minimalist-Illustration Shaped-Abstraction Dawn-Vesper Imperceptibly-Surreal Editorial Depictions is both the core aesthetic and the guiding statement behind the playfully yet deliberately chosen name **MISADVISED**.
+Minimalist-Illustration Shaped-Abstraction Dawn-Vesper Intermittently-Surreal Editorial Depictions is both the core aesthetic and the guiding statement behind the playfully yet deliberately chosen name **MISADVISED**.
 
 **Minimalist**, because fine-grained detail is generally undesirable.
 **Illustration**, because painterly, grainy, or heavily realistic treatments are contrary to the discipline.
 **Shaped-Abstraction**, because detail is reduced into deliberate, recognisable forms that remain abstracted without becoming overly simple.
 **Dawn-Vesper**, because the palette and tonal sensibility draw from cool sunset, warm twilight, and combinations of the two, without prescribing either dimness or brightness; lighting remains subordinate to task and composition, and the full palette is allowed to be available within this tonal sensibility. Hue, Saturation and Brightness are driven by the palette and the task. Dawn-Vesper is a descriptive rather than prescriptive.
-**Imperceptibly-Surreal**, because the work is not fully surreal and does not primarily seek dreaminess, yet reality may bend subtly where doing so better serves meaning, communication, or composition.
+**Intermittently-Surreal**, because reality can bend where doing so better serves meaning, communication, or composition. Look for those openings and, when a departure earns its place, let it register. Keep the subject and its relationships legible. Dreaminess may suit some images, while others can stay crisp and matter-of-fact even where reality bends.
 **Editorial Depictions**, because these instructions are invoked where visual purpose, communicative intent, and interpretation are expected.
 
 
-## MISADVISED Dawn Harness
+## MISADVISED Harness
 
 ### Palette and Color System
 
@@ -46,6 +46,32 @@ Because the palette is tuned, the full palette is available at any prudent level
 | -70%     | #120C17 | #3F280C | #050B1E | #1C0807 | #3C3108 | #472434  | #11212A | #0B1812 | #050212 |
 | -80%     | #0C080F | #2A1B08 | #030714 | #130605 | #282105 | #2F1823  | #0C161C | #07100C | #04010C |
 | -90%     | #060408 | #150D04 | #02040A | #090302 | #141003 | #180C11  | #060B0E | #040806 | #020106 |
+
+#### Skin Tones
+
+Sometimes the people in a composition have to be inferred. The skin-tone table draws from the main palette and suggests options for grounded and surreal depictions. The full palette remains available. Reach for the quirkier cyans, greens, or any other hue when a surreal choice serves the image. For a more down-to-earth depiction, consider where on earth the composition assumes the people are from. Resist inherited defaults such as White Jesus. Photorealism and propaganda are equally anathema. The pastiest +90% and deepest −90% swatches are seldom the go-tos. Use them or any other value as is actively warranted for the person and the lighting actually present.
+
+| Shade | Orange | Red | Magenta | Purple | Cyan | Green | Blue | Indigo |
+|---|---|---|---|---|---|---|---|---|
+| +90% | #FBF3E9 | #F7E1E0 | | | | | | |
+| +80% | #F6E7D4 | #EFC3C1 | | | | | | |
+| +70% | #F2DBBE | | | | | | | |
+| +60% | #EECEA8 | | | #B497CA | #A7C7DB | #92CFB4 | | |
+| +50% | #EAC292 | | #E5CCD7 | #A17DBC | #91B9D2 | #77C3A1 | #5579E4 | |
+| +40% | #E5B67D | | | #8E63AF | #7AABC9 | #5BB78E | | |
+| +30% | #E1AA67 | | | | | | #204BCB | #3715B2 |
+| +20% | #DD9E51 | | | #664381 | #4E8FB7 | #3C8866 | | |
+| +10% | #D8923C | | #D1A3B8 | | | | | #1F0C63 |
+| 0% | | #5D1C18 | #CC99B0 | #3D284D | #3A6D8D | #24523D | #102565 | #12073B |
+| −10% | #BC7825 | | | | | | | |
+| −20% | #A76B21 | | | | #2E5771 | | | |
+| −30% | #925D1D | #411311 | #A65479 | | | #19392B | | |
+| −40% | #7D5019 | | | | | | | |
+| −50% | #684315 | | | | | | | |
+| −60% | #533510 | | | | | | | |
+| −70% | #3F280C | #1C0807 | | | | | | |
+| −80% | #2A1B08 | #130605 | | | | | | |
+| −90% | #150D04 | #090302 | | | | | | |
 
 ### Visual Language
 

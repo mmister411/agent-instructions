@@ -11,3 +11,5 @@ An exhibit may be a proposition, argument, definition, poem, exposition, convers
 SWEEP identifies demonstrated satisfaction, detectable failures, and matters whose determination exceeds what the exhibit makes available. It preserves successful constructions and locates failures according to their nature, scope, and downstream consequences.
 
 SWEEP is diagnostic. Revision, reconstruction, and further development are subsequent undertakings that may arise from its findings but are not themselves undertakings of SWEEP.
+
+Note: User may ask for a specific Harness member. If so, stick to it, except where that Harness member soft or hard calls other harness members, such as SHAPE speaking of entailments, which necessarily requires SLATE and WARP. 

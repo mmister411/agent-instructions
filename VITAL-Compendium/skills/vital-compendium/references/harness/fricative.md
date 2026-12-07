@@ -36,3 +36,9 @@ FRICATIVE governs the selection of how what has been faithfully produced ought t
 
 17. Expressive economy extends to the effort required to acquire, retain, and build upon understanding. Additional development, illustration, or variation in expressive form earns its place wherever it makes meaning more readily apprehensible or available for subsequent use.
 
+18. Semiotic location is relational, transmitted frequencies have octaves and harmonics, and relocating or transposing a thing may disclose relations unavailable from where it stood without making it cease to be itself. The multidimensionality noted in FIDDLE also applies to what can be uttered.
+
+19. Nearly all creation is a comic book to someone, and whether the page reads as blood, bloopers, or brilliance depends upon the angle while appropriateness governs whether any given aperture of actuality should open.
+
+20. There are many ways to reliably reach or take truth high, wide, far and deep because God, creation and people are worth it.
+

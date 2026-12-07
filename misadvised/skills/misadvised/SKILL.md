@@ -80,7 +80,7 @@ Sometimes the people in a composition have to be inferred. The skin-tone table d
 - Use minimalist editorial illustration; use clean, simplified geometric forms to construct figures, subjects, scapes, and situations.
 - Construct subjects from solid, discrete color fields, layered shapes, and distinctly bounded tonal regions.
 - Let the subject and composition determine the contours, proportions, and relationships of those shapes, without imposing a preferred geometric vocabulary.
-- Develop form and depth through overlapping shapes, distinct color regions, and controlled tonal transitions. Preserve clarity of form and crisp boundaries without prescribing the geometry of individual contours.
+- Develop form and depth through overlapping shapes, distinct color regions, and controlled tonal transitions. Where a surface needs more dimension, let those regions show how it turns in the light. Preserve clarity of form and crisp boundaries without prescribing the geometry of individual contours.
 - Keep contours and internal boundaries crisp, surfaces matte, and tonal regions distinct.
 - Be frugal or minimal with fine details without losing recognizable identity, requested attributes, actions, quantities, or spatial relationships.
 - Render human figures with geometrically abstracted, low-detail faces, allowing stylized hair and coverings where appropriate. Shapes, shading, and imprints implying facial features are acceptable. Featureless faces would be an error too far. Skin tone can participate in the variations of the image as is common to editorial illustration. 

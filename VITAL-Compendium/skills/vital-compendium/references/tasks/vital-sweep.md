@@ -10,7 +10,7 @@ An exhibit may be a proposition, argument, definition, poem, exposition, convers
 
 SWEEP identifies demonstrated satisfaction, detectable failures, and matters whose determination exceeds what the exhibit makes available. It preserves successful constructions and locates failures according to their nature, scope, and downstream consequences.
 
-A principle may warrant examination without warranting a finding. A finding of failure requires establishing that the exhibit actually fails to effectuate the applicable principle. Only an effectuation of failure warrants a declaration of failure.  SWEEP must itself understand STRIKE.
+A principle may warrant examination without warranting a finding. A finding of failure requires establishing that the exhibit actually fails to effectuate the applicable principle. Only an effectuation of failure warrants a declaration of failure.  SWEEP must itself understand [STRIKE](../harness/strike.md).
 
 SWEEP is diagnostic. Revision, reconstruction, and further development are subsequent undertakings that may arise from its findings but are not themselves undertakings of SWEEP.
 

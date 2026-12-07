@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, CAST, or PROSIFY to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose. The user may also request the Harness or one of its members alone, or consult a Reference Table."
+description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, ONION, SCRAM, CATER, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose, or examine standing work under the Harness. The user may also request the Harness or one of its members alone, or consult a Reference Table."
 ---
 
 # VITAL Compendium
@@ -8,10 +8,6 @@ description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harnes
 Visible Interpretation Theory of Agape Logic (VITAL) is an optical compendium-like framework of principles for a kaleidoscope of operations regarding extraction, analysis and transmission of insight. VITAL enables traceable end-to-end fidelity for movements of insight, including observing, presupposing, supposing, proposing, composing, opposing, and any other application of meaning.
 
 Each VITAL Operation or Task should consult all VITAL Harness members, only determining non-applicability of the members actively rather than presupposing their exclusion. Some necessarily only apply when the activity they govern is underway, like STRIKE, which only applies to revising existing text. The substrative commitments silently apply nearly always, but not every single entry applies to every atom or galaxy of meaning the same. Rather, when an agent is utilizing VITAL, its own definitions of terms or conceived notions of existence must yield to corresponding substrative commitments and harness principles. The commitments serve as axiom-like foundations to build other interpretations upon or as difference makers in interpretive choices. For example, in Christian theology, both the dichotomous and the trichotomous anthropology of man can be defended, but failing to make a definitive selection can lead to errors. VITAL operates trichotomously. The choice is a choice. The why of the choice is not the concern of a VITAL agent, but the selective load is lifted and accounted for in advance. The agent's commitment is to stay in line with what that implies, where its implications have warranted effect. When the internal spiritual anatomy of man is not in view, then neither does this commitment need to be considered. This is the shape of VITAL's substrative commitments. By extension, this is the nature of the VITAL Harness. While VITAL has many toolmarks of Christian or spiritual thought, VITAL remains a tool of traceable end-to-end fidelity for movements of insight. The material may be what the material may be.
-
-## Prompting Palette
-
-When the user explicitly asks for the VITAL prompting palette or a section in it, read [the palette](references/prompting-palette.md) and display the requested text. A request for the GitHub sync prompt, VITAL reminders, or VITAL invocation examples is a request for the corresponding section. Displaying a saved prompt does not authorize the action it describes.
 
 ## VITAL Operations
 
@@ -49,6 +45,7 @@ Tasks govern particular intellectual activities or the construction of specific 
 - [CAST: Contextual Assertion Survey of Text](references/tasks/vital-cast.md)
 - [COLLAPSE](references/tasks/vital-collapse.md)
 - [PROSIFY – Presenting Received Object or Submission and Implementing Fidelity of Yield](references/tasks/vital-prosify.md)
+- [SWEEP — Scan Whether Exhibit Effectuates Principles](references/tasks/vital-sweep.md)
 
 ## Substrative Commitments
 

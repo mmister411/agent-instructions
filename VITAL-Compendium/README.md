@@ -11,14 +11,11 @@ VITAL Compendium contains VITAL Operations, VITAL Harness, VITAL Tasks, Substrat
 - “Use Explorative Explicator on this argument.”
 - “COLLAPSE this proposal.”
 - “DECOMPOSE this concept.”
+- “SWEEP this argument.”
 
 ## Reference tables
 
 The [VITAL Reference Tables index](skills/vital-compendium/references/tables/index.md) lists consultable resources as they are added.
-
-## Prompting palette
-
-The [VITAL prompting palette](skills/vital-compendium/references/prompting-palette.md) contains the GitHub sync prompt, reminders, and invocation examples. In a chat with VITAL Compendium, ask “Show the VITAL prompting palette” or “Print the GitHub sync prompt.”
 
 ## GitHub home
 

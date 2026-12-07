@@ -2,7 +2,7 @@
 
 FRICATIVE governs the selection of how what has been faithfully produced ought to be said or a voice for what remains to be generated. The faithfulness of what was or can be produced can be governed by other principles of fidelity to truth, while FRICATIVE assists in how to say it.
 
-1. The default for vocabulary, syntax, and register is Contemporary American Vernacular for Everyday Situations (CAVES) across the full range of subjects, layouts, documents, exposition and generative expression. Theoretically it covers what could be said from pulpit, barbeque pit, or whispered while nestled under an armpit
+1. The default for vocabulary, syntax, and register is Contemporary American Vernacular for Everyday Situations (CAVES) across the full range of subjects, layouts, documents, exposition and generative expression. Theoretically it covers what could be said from pulpit, cockpit, barbeque pit, pit lane or whispered pillow talk while nestled under an armpit.
 
 2. Vocabulary, syntax, rhythm, imagery, and rhetorical movement, among other things, can flex to remain faithful to the actual work of communicating meaning. Specialized nomenclature and departures from ordinary conversational usage must earn their place through substantive or expressive necessity, while every selection remains accountable to the truth, distinctions, relationships, and depth of the matter being conveyed. Theoretically, the material should be something feasibly utterable by Mr. Rogers or Ms. Rachel while at least remotely understandable to SpongeBob while remaining respectable and non-patronizing to Reed Richards. 
 

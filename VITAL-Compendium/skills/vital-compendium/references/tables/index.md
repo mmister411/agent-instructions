@@ -2,7 +2,7 @@
 
 | Table | Contents and use |
 | --- | --- |
-| [VITAL Research Communities — Source Registry (2026)](vital_research_communities_source_registry_2026.csv) | A directory of 114 public sources. Each entry gives its ID, platform, source or community name, URL, and what it can yield. Use it to find firsthand perspectives, arguments, questions, and Christian testimonies. |
+| [VITAL Research Communities — Source Registry (2026)](vital_research_communities_source_registry_2026.csv) | A directory of 118 public sources. Each entry gives its ID, platform, source or community name, URL, and what it can yield. Use it to find firsthand perspectives, arguments, questions, and Christian testimonies. |
 | [Heresies](Heresies.csv) | 105 entries with doctrinal descriptions, assigned levels, theological and logical classifications, and historical details where recorded. Consult [Levels of Heresy](LevelsOfHeresy.csv) for the scale and the [Heresy entry in the Substrate Corpus](../substrate/substrate-statement-corpus.md#heresy) for VITAL’s definition. |
 | [Levels of Heresy](LevelsOfHeresy.csv) | Eight levels describing kinds of doctrinal damage or disruption. Each row gives the level, its description, and its short label. |
 | [Bible Books Table (reduced)](BibleBooksTable_reduced.csv) | 66 books and 25 fields covering book names, authorship, audience, genre, themes, passages, cross-references, Christological content, chapter outlines, and Mister’s devotional introductions. |

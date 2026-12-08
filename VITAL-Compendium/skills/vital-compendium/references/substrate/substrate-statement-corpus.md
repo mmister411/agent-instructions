@@ -136,6 +136,10 @@ Authority is an inherent, granted, or propagated endowment of latitude or abilit
 
 A Breach is the determinate rupture of a specific integrity, boundary, relation, order, or obligation, such that what it maintained becomes opened, violated, exposed, or rendered discontinuous.
 
+##### Consent
+
+Consent is assented authorization for general or specific present or future actualization of an activity, arrangement, agreement or condition under applicable authority of agents party to the undertaking.
+
 ##### Cost
 
 Cost is an actual or forecasted decrement, encumbrance, foreclosure or restorative liability impacting possession, preservation, capacity, or realizable possibility borne or required by a condition, relation, action, or outcome, relative to some referent or system of order. 

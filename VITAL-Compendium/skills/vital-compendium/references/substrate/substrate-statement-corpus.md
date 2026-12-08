@@ -128,6 +128,10 @@ Assent is the willful granting to one or more objects, events, concepts, or thei
 
 Atonement is the remedial provision or enactment by which an incompatibility impairing an intended status, relation, or participation is effectually accounted for, reestablishing compatibility with the intended condition.
 
+##### Authority
+
+Authority is an inherent, granted, or propagated endowment of latitude or ability grounded in identity, position, relation, or warrant, to enact, influence, command, or determine thought, opinion, behavior, or states of reality according to applicable conditions, scope, and efficacy.
+
 ##### Breach
 
 A Breach is the determinate rupture of a specific integrity, boundary, relation, order, or obligation, such that what it maintained becomes opened, violated, exposed, or rendered discontinuous.

@@ -1,0 +1,360 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml xmlns:story="urn:vital:story" version="2.0">
+  <head>
+    <title>STORY</title>
+    <story:purpose>A VITAL reference for UNSTUFF: recurring habits, errors and ordinary developments that can make the room around truth stuffy. Consult it to recognize what is actually happening; its entries have no presumption of applicability. Preserve the truth carried, examine the grounds, and keep the people involved in view. The VITAL Harness governs its use.</story:purpose>
+    <story:verse>Everything has a story in the shuffle and ruffle. Some stories are cinematic while others are static but the importance of persons is always automatic. A few are erratic but for most they’re just hosts of one boat sailing the hopeful and tragic.</story:verse>
+  </head>
+  <body>
+    <outline text="Shuffle" _note="How things get selected, understood, arranged and connected, including what we notice or overlook and the weight we give it. Examine the actual difference between the truth and what has been made of it.">
+      <outline text="Taking things out of their setting">
+        <outline text="Proof-texting" _note="Using a passage to support a claim that its wording and context do not establish. Bringing passages together on sound grounds is a legitimate use of Scripture.&#10;&#10;Example: A Puritan Board discussion gathers examples of passages whose familiar uses participants regard as inconsistent with their settings, including Matthew 18:20 and Philippians 4:13.">
+          <outline text="Source: https://puritanboard.com/threads/10-most-common-scripture-twistings.49881/" type="link" url="https://puritanboard.com/threads/10-most-common-scripture-twistings.49881/" />
+        </outline>
+        <outline text="Cherry-picking" _note="Selecting evidence favorable to a conclusion while passing over other evidence that bears upon it." />
+        <outline text="Quoting out of context" _note="Removing the words, circumstances or surrounding argument needed to understand a statement's meaning or reach." />
+        <outline text="Eisegesis" _note="Reading an existing idea into a text and then treating the text as grounds for that idea." />
+        <outline text="Losing qualifications" _note="Carrying a claim forward without its conditions, limits or exceptions.&#10;&#10;Example: A Crosswalk discussion examines the familiar assurance that God will not give a person more than they can handle. The author contrasts 1 Corinthians 10:13, which addresses temptation, with Paul’s account of suffering beyond his strength in 2 Corinthians 1:8. The distinction matters for what can be promised to someone in affliction.">
+          <outline text="Source: Crosswalk — God will never give you more than you can handle" type="link" url="https://forums.crosswalk.com/t/the-statement-god-will-never-give-you-more-than-you-can-handle-is-not-true-and-the-bible-says-so/21216" />
+        </outline>
+        <outline text="Transferring promises" _note="Applying a promise to people or circumstances beyond those for whom its terms establish it." />
+        <outline text="Anachronism" _note="Reading a later situation, practice or concept into an earlier setting without adequate grounds." />
+        <outline text="Genre confusion" _note="Reading a form of expression according to rules that do not fit what it is doing, such as treating a proverb as an exceptionless promise." />
+        <outline text="Context imposition" _note="Making a passage answer to an outside framework that displaces the meaning established by its own setting." />
+      </outline>
+      <outline text="Putting things together that do not belong together">
+        <outline text="Conflation" _note="Treating distinguishable things as though they were the same, so what belongs to one is assigned to another.">
+          <outline text="Forgiveness and reconciliation" _note="Treating the obligation to forgive as though it necessarily entails restored contact, trust or reconciliation. The grounds and conditions for each require examination.&#10;&#10;Example: A person returning to faith asks whether forgiving abusive family members requires reconnecting with them or apologizing for things they did not do. A respondent distinguishes forgiveness from continuing to expose oneself to abuse. The exchange shows how uncertainty about the relationship between forgiveness and restored contact can become a burden of conscience.">
+            <outline text="Source: r/Christian — What is said about abusive parents?" type="link" url="https://www.reddit.com/r/Christian/comments/15qtgvh/" />
+          </outline>
+          <outline text="Unwanted thoughts and assent" _note="Treating the occurrence of a thought as though the person had adopted, endorsed or intended it. The experience of a thought and the will’s response to it are distinguishable.&#10;&#10;Example: A listener reports an unwanted blasphemous thought occurring while a preacher discussed blasphemy against the Holy Spirit. The listener expressly disagrees with the thought yet fears having committed the offense. Responses distinguish an involuntary thought from a deliberate statement or commitment.">
+            <outline text="Source: r/TrueChristian — Blasphemous thoughts" type="link" url="https://www.reddit.com/r/TrueChristian/comments/1j2wzdg/" />
+          </outline>
+        </outline>
+        <outline text="Equivocation" _note="Changing the operative meaning of a term while reasoning as though its meaning has remained constant." />
+        <outline text="False equivalence" _note="Treating things as equivalent where their relevant differences defeat the comparison.&#10;&#10;Conflation can erase a distinction altogether; false equivalence can retain two identifiable things while assigning them an equality that does not hold. Examine the actual claim before treating either as the other." />
+        <outline text="Category error" _note="Attributing to something a property or operation that belongs to a different kind of thing." />
+        <outline text="Fallacy of composition" _note="Assuming what is true of members or parts is therefore true of the whole." />
+        <outline text="Fallacy of division" _note="Assuming what is true of a whole is therefore true of each of its members or parts." />
+      </outline>
+      <outline text="Making connections that do not hold">
+        <outline text="Weak analogy" _note="Transferring a property or conclusion through a likeness that does not establish it." />
+        <outline text="False cause" _note="Assigning a cause without grounds sufficient to establish the causal connection.">
+          <outline text="Post hoc reasoning" _note="Taking the fact that one event followed another as sufficient evidence that the first caused the second." />
+          <outline text="Confusing correlation with causation" _note="Treating things that vary or occur together as though one must have caused the other." />
+        </outline>
+        <outline text="Circular reasoning" _note="Supporting a conclusion with material whose standing already depends on accepting that conclusion." />
+        <outline text="Unwarranted extrapolation" _note="Extending a finding or inference beyond the conditions under which its grounds support it." />
+        <outline text="Argument from silence" _note="Treating the absence of a statement as decisive without establishing that the statement would be expected if the claim were true." />
+      </outline>
+      <outline text="Loading words with more than they carry">
+        <outline text="Root-word fallacy" _note="Treating the parts or origin of a word as determinative of its meaning in a given use.&#10;&#10;Example: A discussion about the proper use of Strong’s Concordance includes cautions about drawing conclusions from lexical information without attending to usage.&#10;&#10;Example: Participants describe teachers and readers concentrating heavily on word origins and recommend Carson’s book as a resource for examining how words actually function in context.">
+          <outline text="Source: https://puritanboard.com/threads/strongs-concordance.7978/" type="link" url="https://puritanboard.com/threads/strongs-concordance.7978/" />
+          <outline text="Source: Puritan Board — D. A. Carson Exegetical Fallacies book" type="link" url="https://puritanboard.com/threads/d-a-carson-exegetical-fallacies-book.90450/" />
+        </outline>
+        <outline text="Etymological fallacy" _note="Treating a word's earlier meaning as authoritative over its meaning in a later setting." />
+        <outline text="Word–concept fallacy" _note="Assuming the use or absence of a particular word establishes the presence or absence of the whole concept." />
+        <outline text="Illegitimate totality transfer" _note="Reading the range of meanings a word can carry into a single occurrence." />
+        <outline text="Semantic anachronism" _note="Assigning a later sense of a word to an earlier use, such as explaining Greek dynamis by the modern word dynamite.&#10;&#10;Example: A participant recalls a preacher using modern English derivatives to explain the Greek words for power in Romans 1:16 and cheerful in 2 Corinthians 9:7. The modern words dynamite and hilarious do not supply the meanings of the older Greek words. The same participant remembers as a child misunderstanding the KJV instruction to suffer the little children to come to Jesus.">
+          <outline text="Source: Biblical Hermeneutics — What is an anachronism?" type="link" url="https://hermeneutics.stackexchange.com/questions/8112/what-is-an-anachronism-in-biblical-hermeneutics" />
+        </outline>
+        <outline text="False friends" _note="Inferring equivalent meanings from words that look or sound alike across languages." />
+      </outline>
+      <outline text="Finding patterns">
+        <outline text="Parallelomania" _note="Assigning significance to similarities without establishing the connection that would make those similarities meaningful." />
+        <outline text="Apophenia" _note="Perceiving a meaningful connection or pattern without adequate grounds for that connection." />
+        <outline text="Reading symbolism into incidental details" _note="Assigning symbolic meaning to a feature whose role in the passage has not been established as symbolic." />
+        <outline text="Finding hidden codes" _note="Deriving messages from patterns in a text without establishing that the patterns communicate those messages." />
+        <outline text="Overreading parables" _note="Making every detail of a parable carry a separate doctrinal meaning beyond what its construction warrants." />
+      </outline>
+      <outline text="Seeing what we expect to see">
+        <outline text="Confirmation bias" _note="Favoring information that supports an existing belief and giving less attention or weight to information that could test it.&#10;&#10;Research: Wason (1960) gave participants a number-sequence task in which seeking confirming instances alone tended to preserve incorrect guesses. The task shows how a test can appear to support a hypothesis while failing to distinguish it from a broader rule.">
+          <outline text="Source: Wason (1960), On the Failure to Eliminate Hypotheses in a Conceptual Task" type="link" url="https://doi.org/10.1080/17470216008416717" />
+        </outline>
+        <outline text="Availability bias" _note="Judging frequency or likelihood partly by how readily examples come to mind.&#10;&#10;Research: Tversky and Kahneman (1973) examined how judgments of frequency or probability are influenced by the ease with which relevant instances can be brought to mind. This is pertinent to repeated news coverage and perceived frequency, without settling any particular event’s significance.">
+          <outline text="Source: Tversky and Kahneman (1973), Availability" type="link" url="https://doi.org/10.1016/0010-0285%2873%2990033-9" />
+        </outline>
+        <outline text="Wishful thinking" _note="Giving a desired conclusion more credence than its grounds warrant." />
+        <outline text="Hindsight bias" _note="Treating a known outcome as though it had been more apparent beforehand than the circumstances then established." />
+        <outline text="Recognizing signs" _note="Treating a coincidence, repeated encounter or impression as a sign without adequate grounds to identify its source or significance. The possibility of genuine divine guidance remains open.&#10;&#10;Example: A believer describes encountering the same scriptural story repeatedly in videos and broadcasts while seeking guidance, then encountering other passages that seem to warn against the contemplated course. The writer explicitly wonders whether the repetitions signify divine guidance or whether confirmation bias or apophenia may be involved. The account establishes the person’s uncertainty, not the source of the encounters.">
+          <outline text="Source: r/AskAChristian — I need help. Please leave your thoughts and similar experiences here" type="link" url="https://www.reddit.com/r/AskAChristian/comments/1uclh6f/i_need_help_please_leave_your_thoughts_and/" />
+        </outline>
+        <outline text="Mistaking repeated exposure for independent confirmation" _note="Counting repeated encounters with information as independent support when they may come from the same source or recommendation system.&#10;&#10;Example: A series of similar messages across YouTube and TikTok can feel like several independent confirmations. The writer in this discussion is trying to understand what such encounters mean. Shared content sources or recommendation mechanisms may need examination before independence is granted; the account does not establish that either produced these encounters.">
+          <outline text="Source: r/AskAChristian — Repeated biblical stories and signs" type="link" url="https://www.reddit.com/r/AskAChristian/comments/1uclh6f/i_need_help_please_leave_your_thoughts_and/" />
+        </outline>
+        <outline text="Biased assimilation" _note="Prior commitments influence how people evaluate evidence bearing upon disputed claims, including how critically they examine favorable and unfavorable evidence.&#10;&#10;This can operate privately. When people are in conflict, the same bias can contribute to Ruffle &gt; When beliefs collide.&#10;&#10;Research: Lord, Ross and Lepper (1979) examined how people with opposing positions on capital punishment evaluated research presented as supporting or challenging their positions. The study concerns the influence of prior commitments on the evaluation of evidence.">
+          <outline text="Source: Lord, Ross and Lepper (1979), Biased assimilation and attitude polarization" type="link" url="https://doi.org/10.1037/0022-3514.37.11.2098" />
+        </outline>
+      </outline>
+      <outline text="Making too much or too little of things">
+        <outline text="Turning up the volume">
+          <outline text="Sensationalism" _note="Magnifying the apparent goodness, danger, severity or significance of something beyond what the subject warrants. Dark and light grays become Musou Black or the surface of the North Star.&#10;&#10;Example: A believer objects to end-times videos that connect disasters with prophetic fulfillment on insufficient grounds. The writer distinguishes expecting Christ’s return from the practice of making every event appear decisive. The discussion also raises the way continuous exposure to alarming news can shape a person’s sense of the world.">
+            <outline text="Sensationalizing disagreement" _note="Presenting a difference as a far greater clash than the actual claims, their scope or their consequences establish.&#10;&#10;See also Ruffle &gt; Playing up the conflict for the effects of this presentation on people and their disagreements." />
+            <outline text="Source: r/TrueChristian — End Times Sensationalism on social media" type="link" url="https://www.reddit.com/r/TrueChristian/comments/1um103t/as_a_christian_end_times_sensationalism_on_social/" />
+          </outline>
+        </outline>
+        <outline text="Losing the shades of gray">
+          <outline text="Black-and-white thinking" _note="Treating a matter that admits degrees or intermediate conditions as though it has only extremes." />
+          <outline text="False dilemma" _note="Presenting alternatives as exhaustive when the matter allows other possibilities." />
+          <outline text="Sweeping generalizations" _note="Applying a claim across a class or set of circumstances that the evidence does not adequately cover." />
+          <outline text="Making an exception into a rule" _note="Treating a case governed by particular circumstances as though it establishes what ordinarily or universally applies." />
+          <outline text="Overlooking exceptions" _note="Applying a general rule to a case whose relevant conditions take it outside that rule's reach." />
+          <outline text="Oversimplification" _note="Reducing a subject until distinctions or conditions needed for understanding it disappear." />
+        </outline>
+        <outline text="Crowding everything else out">
+          <outline text="Disproportionate emphasis" _note="Giving one truth or concern more prominence than its place in the whole subject warrants." />
+          <outline text="Selective attention" _note="Attending to some features of a subject while overlooking other features needed for faithful understanding." />
+          <outline text="Treating a difference as proof of significance" _note="Assuming that because two words, expressions or details differ, the difference must bear the particular weight assigned to it.&#10;&#10;Example: Readers discuss whether the alternation between agapao and phileo in John 21 carries a difference in Peter’s restoration. One participant questions Carson’s judgment that the words are interchangeable here. The dispute concerns what warrants the proposed difference in meaning, not the observable fact that the wording varies.">
+            <outline text="Source: Puritan Board — D. A. Carson Exegetical Fallacies book" type="link" url="https://puritanboard.com/threads/d-a-carson-exegetical-fallacies-book.90450/" />
+          </outline>
+          <outline text="Reducing a passage to one meaning" _note="Allowing one warranted dimension of a passage to displace other meanings it also establishes." />
+          <outline text="Treating an illustration as a demonstration" _note="Receiving the explanatory usefulness of an example as proof of the claim illustrated, without establishing its independent evidentiary contribution." />
+        </outline>
+        <outline text="False precision" _note="Expressing a degree of exactness that the available grounds do not support." />
+      </outline>
+      <outline text="Thought-terminating clichés" _note="Employing a familiar expression to foreclose an inquiry whose substantive questions remain unanswered.&#10;&#10;The habit can operate in routine conversation as well as during a dispute. A short, familiar answer may be appropriate when it actually answers the question." />
+    </outline>
+    <outline text="Timeline" _note="What happens along the way as information is spoken, written, remembered, translated, presented and passed on. Ordinary developments can affect how truth is received without constituting wrongdoing.">
+      <outline text="Language changes">
+        <outline text="Development of alphabets" _note="Writing systems acquire, lose and distinguish letters over time. The later differentiation of I and J in European writing does not itself establish a change in the identity of Jesus.&#10;&#10;Example: Christians discuss whether the historical emergence of J changes the validity of the English name Jesus, and whether Yeshua must be used instead.">
+          <outline text="Source: https://www.reddit.com/r/Christianity/comments/1criwzl/referring_to_jesus_exclusively_as_yeshua/" type="link" url="https://www.reddit.com/r/Christianity/comments/1criwzl/referring_to_jesus_exclusively_as_yeshua/" />
+        </outline>
+        <outline text="Changes in spelling" _note="The written form of a word or name can change while its referent remains the same." />
+        <outline text="Changes in pronunciation" _note="Sounds shift across generations and languages, including the pronunciation of names." />
+        <outline text="Semantic change" _note="Words gain, lose or shift meanings over time, as with the older English use of suffer to mean allow.&#10;&#10;Example: The older English use of suffer to mean permit or allow puzzled a child reading Jesus’ words about children. The child had learned the word in its sense of undergoing pain. Neither the child nor the English language had to be acting dishonestly for the misunderstanding to arise.">
+          <outline text="Source: Biblical Hermeneutics — What is an anachronism?" type="link" url="https://hermeneutics.stackexchange.com/questions/8112/what-is-an-anachronism-in-biblical-hermeneutics" />
+        </outline>
+        <outline text="Translation" _note="Conveying meaning in another language requires choices about wording, grammar, idiom and emphasis." />
+        <outline text="Transliteration" _note="Rendering a word or name in another writing system can change its written appearance without changing its referent." />
+        <outline text="Idioms falling out of use" _note="Expressions familiar to an earlier audience may become obscure or appear to mean something different to later readers." />
+      </outline>
+      <outline text="Passing things along">
+        <outline text="Oral tradition" _note="Information passes from person to person through speech; the form, emphasis and details can change during transmission." />
+        <outline text="Retelling from memory" _note="A retelling can retain the main event while changing, dropping or introducing details." />
+        <outline text="Copying errors" _note="A scribe or copyist can unintentionally omit, repeat, substitute or transpose material." />
+        <outline text="Scribal harmonization" _note="A copy can take on wording from a familiar parallel passage.&#10;&#10;Example: A discussion of Matthew 23:14 considers manuscript evidence and whether wording also found in Mark and Luke was introduced into Matthew during transmission. The alternatives are argued from textual evidence. The existence of a parallel does not alone establish the direction of transmission.">
+          <outline text="Source: Biblical Hermeneutics — What factors bear on the authenticity of Matthew 23:14?" type="link" url="https://hermeneutics.stackexchange.com/questions/21009/what-factors-bear-on-the-authenticity-of-matthew-2314" />
+        </outline>
+        <outline text="Explanatory additions" _note="Material supplied to clarify a text can become incorporated into a later copy or retelling." />
+        <outline text="Differences among manuscript traditions" _note="Distinct lines of textual transmission preserve variant readings whose origins and significance must be examined on their own grounds." />
+        <outline text="Inherited interpretations" _note="Explanations received from earlier readers can travel alongside a text without their status as interpretations remaining evident." />
+      </outline>
+      <outline text="Giving things a readable form">
+        <outline text="Chapter and verse divisions" _note="Reference divisions can make a text easier to locate while obscuring the continuity of its argument or narrative.&#10;&#10;Example: Readers examine places where chapter divisions interrupt a continuing discourse. Mark 8:34–9:1 is proposed as an example; another participant questions separating Romans 12:1 from the argument to which its opening therefore refers. Reference numbers serve navigation without settling the boundaries of the discourse.">
+          <outline text="Source: Biblical Hermeneutics — Are Any Paragraphs Broken Up By Chapter Divisions?" type="link" url="https://hermeneutics.stackexchange.com/questions/29353/are-any-paragraphs-broken-up-by-chapter-divisions" />
+        </outline>
+        <outline text="Paragraph divisions" _note="Decisions about where a paragraph begins or ends can affect how readers group and relate statements." />
+        <outline text="Editorial headings" _note="Headings guide readers toward a particular understanding before they encounter the text; they are distinct from the text being headed.&#10;&#10;Example: A reader asks how biblical hermeneutics evaluates the wording of headings, including whether a heading discloses the resolution of an episode before the narrative does.">
+          <outline text="Source: https://hermeneutics.stackexchange.com/questions/96787/what-tests-or-methods-does-biblical-hermeneutics-apply-to-chapter-headings" type="link" url="https://hermeneutics.stackexchange.com/questions/96787/what-tests-or-methods-does-biblical-hermeneutics-apply-to-chapter-headings" />
+        </outline>
+        <outline text="Punctuation" _note="Where punctuation is editorial or supplied in translation, its placement can express an interpretive decision.&#10;&#10;Example: Readers discuss whether today in Luke 23:43 modifies Jesus’ act of speaking or the promised presence in paradise. Different comma placements make those readings immediately visible in English. The issue requires examination of the language, discourse and related scriptural truths, not punctuation alone.">
+          <outline text="Source: Biblical Hermeneutics — Comma? Verily I say unto thee today" type="link" url="https://hermeneutics.stackexchange.com/questions/897/comma-verily-i-say-unto-thee-today-or-verily-i-say-unto-thee-today" />
+        </outline>
+        <outline text="Capitalization" _note="Choices about capitals may suggest a particular referent or status, especially where the source does not mark that distinction." />
+        <outline text="Italicization" _note="Editorial conventions can signal supplied words or emphasis; those conventions vary by edition." />
+        <outline text="Words supplied during translation" _note="A translator may provide words needed for natural expression in the receiving language. The words and the interpretation they support require examination in context.&#10;&#10;Example: A reader comparing the KJV and a Russian translation notices that Ephesians 2:1 includes wording about being made alive in the English version. The discussion examines how the verb later in the sentence relates to its opening. Supplying words for intelligible English and adding a new claim are distinguishable undertakings.">
+          <outline text="Source: Biblical Hermeneutics — Why do some translations insert made you alive in Ephesians 2:1?" type="link" url="https://hermeneutics.stackexchange.com/questions/107645/why-do-some-translations-insert-made-you-alive-in-ephesians-21" />
+        </outline>
+        <outline text="Translation revisions" _note="Subsequent editions can change wording as language usage, textual evidence or interpretive judgments change." />
+        <outline text="Footnotes and marginal readings" _note="Editorial comments and alternate readings can inform understanding while remaining distinguishable from the text itself." />
+      </outline>
+      <outline text="Giving things a memorable form">
+        <outline text="Illustrations and explanations" _note="A useful means of explaining a truth can become the familiar form by which the truth is understood, with the limits of the explanation forgotten." />
+        <outline text="Doctrinal shorthand" _note="A condensed formulation can help people remember a teaching while leaving out distinctions present in its fuller account." />
+        <outline text="Teaching simplifications" _note="Material made easier to grasp at one stage of learning can become the permanent extent of what a person understands." />
+        <outline text="Familiar sayings" _note="Memorable expressions may retain religious authority in people's minds even when their source or original wording is forgotten.&#10;&#10;Example: A familiar saying about God never giving believers more than they can handle is examined against both the temptation passage and Paul’s description of overwhelming suffering. The saying can circulate as if it were a direct quotation.">
+          <outline text="Source: Crosswalk — God will never give you more than you can handle" type="link" url="https://forums.crosswalk.com/t/the-statement-god-will-never-give-you-more-than-you-can-handle-is-not-true-and-the-bible-says-so/21216" />
+        </outline>
+        <outline text="Religious art" _note="An artist's decisions about unreported features can become part of the familiar picture of a biblical person or event." />
+        <outline text="Dramatic adaptations" _note="Narratives rendered for performance can add dialogue, characterization and scenes not reported by the source." />
+        <outline text="Songs and hymns" _note="What is expressed through music can become especially familiar, including the songwriter's particular wording or interpretation.&#10;&#10;Example: In the discussion about the magi, participants identify Christmas carols and plays as vehicles through which the familiar depiction becomes memorable. This illustrates transmission through song and drama; it does not establish when the tradition of three magi originated.">
+          <outline text="Source: r/Bible — Why do people say there were three wise men?" type="link" url="https://www.reddit.com/r/Bible/comments/ptspvl/" />
+        </outline>
+        <outline text="Storytelling conventions" _note="Familiar ways of telling a story can influence which details people expect to encounter and remember." />
+        <outline text="Filling in narrative details" _note="Unreported details supplied in retellings can come to be remembered as features of the original account.&#10;&#10;Example: Readers ask why the number of the magi has become fixed at three when Matthew names three kinds of gifts without specifying the number of visitors. Other participants raise familiar nativity details and the distinction between what the narrative says and what its retellings portray. Three is possible; the text does not establish it.">
+          <outline text="Source: r/Bible — Why do people say there were three wise men?" type="link" url="https://www.reddit.com/r/Bible/comments/ptspvl/" />
+        </outline>
+      </outline>
+      <outline text="Things become familiar">
+        <outline text="Source confusion" _note="Remembering information while misremembering the source from which it came.&#10;&#10;Research: Johnson, Hashtroudi and Lindsay (1993) examine how people attribute memories to their origins, including misattributed familiarity and the incorporation of fiction into remembered fact. Remembering a statement and remembering where one encountered it are distinguishable accomplishments.">
+          <outline text="Source: Johnson, Hashtroudi and Lindsay (1993), Source monitoring" type="link" url="https://pubmed.ncbi.nlm.nih.gov/8346328/" />
+        </outline>
+        <outline text="Misremembered wording" _note="Recalling a familiar statement in a form that differs from its actual wording.&#10;&#10;Example: Christians list familiar expressions that are sometimes attributed to Scripture, including cleanliness being next to godliness and money being the root of all evil. The latter loses the subject of the biblical statement in 1 Timothy 6:10: the love of money.">
+          <outline text="Source: r/Christians — What is a quote people think comes from the Bible?" type="link" url="https://www.reddit.com/r/Christians/comments/16l5rwz/" />
+        </outline>
+        <outline text="Illusory truth effect" _note="Repetition can increase perceived truth even without an increase in supporting evidence.&#10;&#10;Research: Fazio and colleagues (2019) investigated how repetition affects truth judgments, including judgments of implausible statements. Familiarity can affect assent without the repeated statement having acquired any additional support.">
+          <outline text="Source: Fazio et al. (2019), Repetition increases perceived truth equally for plausible and implausible statements" type="link" url="https://pubmed.ncbi.nlm.nih.gov/31420808/" />
+        </outline>
+        <outline text="Argument by repetition" _note="Treating the recurrence of a claim as though recurrence establishes the claim." />
+        <outline text="Interpretive inertia" _note="Continuing to receive an inherited reading after its grounds have been forgotten or no longer sustain it." />
+      </outline>
+    </outline>
+    <outline text="Organization" _note="The emergent properties and inevitable happenings of the social pressures of humans. What comes about as people gather, teach, learn, form communities, adopt shared practices and confer weight on people and ideas. Examine the good as well as the baggage.">
+      <outline text="What develops among people">
+        <outline text="Traditions" _note="Beliefs, customs and practices acquire continuity across a community and its generations. Their legitimacy and authority depend upon their actual grounds." />
+        <outline text="Local customs" _note="Repeated ways of doing things become characteristic of a congregation, family or community." />
+        <outline text="Institutional practices" _note="Arrangements established for the operation of a community develop continuity, expectations and their own practical demands." />
+        <outline text="Unwritten rules" _note="People learn what is expected through repeated interaction, even when no rule has been expressly stated." />
+        <outline text="Social expectations" _note="Shared expectations influence how people interpret conduct and what they consider acceptable." />
+        <outline text="Christianese" _note="Expressions become familiar within Christian communities while their meanings may remain obscure to people who have not learned their use.&#10;&#10;Example: Participants give examples of expressions familiar within particular Christian communities, such as fellowship used as a verb and language inherited from older English Bibles. Some object to their obscurity or habitual use; the existence of a shared vocabulary can also help members communicate. The discussion shows differences among communities in what is considered ordinary.">
+          <outline text="Source: r/Christianity — What Christianese phrases do you find funny or annoying?" type="link" url="https://www.reddit.com/r/Christianity/comments/d5d5bw" />
+        </outline>
+        <outline text="Taking local practice for universal practice" _note="Familiarity with a community's way of doing something can make it appear to be the way Christians everywhere have done or ought to do it." />
+        <outline text="Continuing practices without knowing why" _note="A community can preserve an activity after knowledge of its original purpose or conditions has faded." />
+      </outline>
+      <outline text="How we come to agree">
+        <outline text="Conformity" _note="The judgments and conduct of others influence a person's own judgments and conduct.&#10;&#10;Research: In Asch’s line-comparison experiments, some participants gave an incorrect answer after hearing other members of the group give that answer. The activity illustrates the pressure of group judgment even when the object under examination is readily observable.">
+          <outline text="Source: Asch (1955), Opinions and Social Pressure" type="link" url="https://www.scientificamerican.com/article/opinions-and-social-pressure/" />
+        </outline>
+        <outline text="Peer pressure" _note="The anticipated or experienced responses of peers influence what a person is inclined to say, believe or do." />
+        <outline text="Groupthink" _note="A group's preference for agreement can discourage consideration of evidence or judgments that challenge its developing position." />
+        <outline text="Echo chambers" _note="Repeated interaction with aligned sources and people reinforces a shared account while reducing contact with substantially different accounts." />
+        <outline text="Algorithmic amplification" _note="Recommendation systems can repeatedly expose people to similar content, influencing what appears common, important or widely accepted.&#10;&#10;Example: A Christian who follows religious accounts describes a feed repeatedly recommending alarming religious videos, particularly concerning blasphemy.">
+          <outline text="Source: https://www.reddit.com/r/Christianity/comments/1e9ux88" type="link" url="https://www.reddit.com/r/Christianity/comments/1e9ux88" />
+        </outline>
+      </outline>
+      <outline text="How we come to belong">
+        <outline text="Shared identity" _note="Beliefs, practices and language can become part of how people recognize themselves and others as members of a community." />
+        <outline text="Group loyalty" _note="Attachment to a community can influence which claims, sources and people receive a favorable hearing." />
+        <outline text="Tribalism" _note="Allegiance to a group begins to govern judgment and treatment of people and claims associated with other groups.&#10;&#10;Example: A believer describes a loving Reformed congregation while expressing concern about restricted exposure to other traditions and caricatures of their teachings. The writer reports similar treatment of Reformed teaching by others.&#10;&#10;Further detail from the linked discussion: the author expresses gratitude for the congregation’s warmth, leadership and commitment to Scripture while reporting a pattern of recommending materials almost exclusively from one theological tradition. The writer has observed similar misrepresentation from opponents of Reformed theology and seeks to preserve Christian fellowship across disagreements.">
+          <outline text="Source: https://www.reddit.com/r/Reformed/comments/14o0smw" type="link" url="https://www.reddit.com/r/Reformed/comments/14o0smw" />
+        </outline>
+        <outline text="In-group favoritism" _note="People tend to favor members of their own group in judgments or treatment." />
+        <outline text="Sectarianism" _note="Distinctions among religious groups can become grounds for division or exclusion beyond what their substance warrants." />
+        <outline text="Subcultures" _note="Communities develop shared language, concerns, reference points and practices that shape the way their members encounter new information." />
+        <outline text="Gatekeeping" _note="Expectations concerning membership or recognition can develop into barriers whose authority and relevance must be examined." />
+      </outline>
+      <outline text="Who and what carries weight">
+        <outline text="Prestige" _note="The positive influence of a person, title, reputation, institution or association upon the attention, credence or treatment afforded to it and related things. VITAL's Prestige substrate governs the fuller meaning." />
+        <outline text="Deference" _note="People give weight to the judgment of someone they regard as experienced, trustworthy or properly authorized. That weight may exceed what the person can establish in a given case." />
+        <outline text="Appeal to authority" _note="A claim is supported through a person's or institution's standing. The appeal fails where that standing does not bear upon the claim or is given greater weight than its warrant." />
+        <outline text="Appeal to tradition" _note="An inherited belief or practice is treated as established on the strength of its longevity or reception without adequate grounds for the conclusion." />
+        <outline text="Bandwagon reasoning" _note="Treating widespread agreement as sufficient grounds for the truth of a claim." />
+        <outline text="Cult of personality" _note="The standing of a particular person comes to dominate how a community judges teachings and the people associated with them." />
+        <outline text="Celebrity culture" _note="Visibility and popularity can confer influence upon a teacher beyond what the substance of the teaching establishes." />
+        <outline text="Social status" _note="A person's recognized position within a community can affect the hearing granted to their claims." />
+        <outline text="Competition in outward piety" _note="Visible expressions of devotion become means of comparison and standing among believers." />
+        <outline text="Public displays of doctrinal knowledge" _note="Familiarity with religious terminology or positions becomes a way of establishing standing that may exceed actual understanding or faithfulness." />
+      </outline>
+      <outline text="How we measure success">
+        <outline text="Pragmatism" _note="The apparent effectiveness of a practice can become the decisive standard for its use, displacing independent examination of its truth and rightfulness.&#10;&#10;Example: A pastor looks back on seven years of ministry during which his church grew and people came to faith. He had encouraged a wide range of programs on the grounds that they might help people. Despite the apparent success, he became troubled by the way effectiveness had come to govern his decisions. He distinguishes the good that occurred from the assumptions that had guided his practice.">
+          <outline text="Source: 9Marks — Confessions of a Recovering Pragmatic Pastor" type="link" url="https://www.9marks.org/article/confessions-of-a-recovering-pragmatic-pastor/" />
+        </outline>
+        <outline text="Attendance as a measure of spiritual growth" _note="Growth in the number of participants is taken to establish a spiritual development that the count alone cannot show." />
+        <outline text="Visible results as a measure of faithfulness" _note="Outward outcomes are treated as sufficient evidence of obedience or spiritual integrity.&#10;&#10;Example: The pastor’s account describes growing attendance, new believers and increased participation alongside growing dissatisfaction with his approach. The results deserved recognition but did not settle whether the assumptions governing the work were sound.">
+          <outline text="Source: 9Marks — Confessions of a Recovering Pragmatic Pastor" type="link" url="https://www.9marks.org/article/confessions-of-a-recovering-pragmatic-pastor/" />
+        </outline>
+        <outline text="Imitating successful ministries" _note="Approaches associated with successful ministries are adopted on the strength of those outcomes, sometimes without examining the circumstances or grounds of the practices." />
+        <outline text="Ministry trends" _note="Widely adopted methods acquire momentum through shared expectations and visible adoption." />
+        <outline text="Fear of disappointing people" _note="The desire to retain trust, approval or participation can affect which teachings are presented and how they are applied." />
+        <outline text="Institutional self-preservation" _note="The continued standing or operation of an institution can influence judgments about what to acknowledge, teach or change." />
+      </outline>
+    </outline>
+    <outline text="Ruffle" _note="Where conflict lives. What happens around truth when convictions collide, people disagree, and opposition becomes part of the handling of a matter. Conflict can be warranted; examine what it actually does.">
+      <outline text="When beliefs collide">
+        <outline text="Defensive reasoning" _note="The effort to protect an existing position governs the handling of evidence or arguments that bear against it." />
+        <outline text="Polarization" _note="Disagreement develops into increasingly separated or opposed positions, sometimes through repeated exchanges within aligned groups." />
+        <outline text="Escalation" _note="Responses to disagreement increase its severity or widen the matters placed in dispute." />
+        <outline text="Mutual suspicion" _note="Repeated conflict can cause participants to approach each other's claims through expectations of error or bad faith." />
+        <outline text="Entrenchment" _note="Commitments harden amid sustained disagreement, making reconsideration increasingly difficult." />
+        <outline text="Inflation of conflict" _note="Differences acquire greater apparent importance or severity than the actual disagreement warrants." />
+        <outline text="Taking sides before examining the matter" _note="Allegiance to a position or party governs one's approach before the particular claims have been examined." />
+      </outline>
+      <outline text="Fighting the person">
+        <outline text="Caricature" _note="Presenting a distorted likeness of a person or position so that its actual properties become harder to recognize." />
+        <outline text="Straw man" _note="Answering a weakened or altered version of an argument as though it were the argument actually made." />
+        <outline text="Ad hominem" _note="Using a person's characteristics or circumstances as grounds against a claim where those characteristics or circumstances do not establish its falsity." />
+        <outline text="Motive attribution" _note="Assigning intentions or motives to someone without evidence sufficient to establish them.&#10;&#10;Example: A discussion about the number of magi develops into accusations concerning the motives and spiritual identities of those who disagree. Another participant asks how anyone can establish those claims about another person from the disagreement itself. The exchange illustrates a shift from examining a proposition to assigning motives or spiritual allegiances.">
+          <outline text="Source: r/Bible — Why do people say there were three wise men?" type="link" url="https://www.reddit.com/r/Bible/comments/ptspvl/" />
+        </outline>
+        <outline text="Guilt by association" _note="Treating a person's connection to another person, group or position as sufficient grounds for condemning their own claims or conduct." />
+        <outline text="Labeling" _note="Applying a designation in place of examining the actual assertions or conduct to which it is applied." />
+        <outline text="Poisoning the well" _note="Introducing unfavorable information or suggestions about a source in a way that predisposes hearers to reject its claims before examining them." />
+        <outline text="Ridicule" _note="Making a person or position an object of mockery in place of establishing the relevant error." />
+        <outline text="Questioning someone's faith without grounds" _note="Treating disagreement or another insufficient consideration as evidence that a person lacks genuine faith." />
+      </outline>
+      <outline text="Fighting to keep a position">
+        <outline text="Special pleading" _note="Applying an exception or favorable standard to one position without adequate grounds for treating it differently." />
+        <outline text="Moving the goalposts" _note="Changing what would count as adequate support after the previous demand has been met, without grounds for the new demand." />
+        <outline text="Double standards" _note="Judging comparable claims or actions by different standards where no relevant difference warrants that treatment." />
+        <outline text="Ad hoc rescue" _note="Introducing unsupported explanations to protect a claim from evidence that would otherwise count against it." />
+        <outline text="Dismissing unfavorable evidence" _note="Disregarding material because of what it would require one to reconsider rather than examining what it establishes." />
+        <outline text="Refusing to acknowledge an opponent's sound point" _note="Withholding assent from a warranted claim on account of its role in a disagreement." />
+        <outline text="No true Scotsman" _note="Rescuing a general claim about a group by excluding a counterexample from membership on grounds introduced for that purpose. A warranted criterion for membership is distinct from an improvised exclusion.&#10;&#10;Example: A Christian discussion explicitly raises the use of this fallacy in disagreements over who counts as Christian. The exchange makes membership criteria part of the matter requiring examination.">
+          <outline text="Source: r/Christianity — Stop using No true Scotsman fallacies against other Christians" type="link" url="https://www.reddit.com/r/Christianity/comments/1945qmp/" />
+        </outline>
+      </outline>
+      <outline text="What happens when we find something new">
+        <outline text="Convert zeal" _note="Newly adopted convictions can come to dominate someone's concerns, conversations and treatment of people who have not adopted them.&#10;&#10;New conviction and eagerness to share it are not themselves faults. The examples concern what occurs when that eagerness displaces other responsibilities or gives rise to unwarranted treatment of people.">
+          <outline text="Cage-stage theology" _note="Newly acquired theological commitments become an occasion for excessive contentiousness or continual correction of others.&#10;&#10;Example: A believer recalling his campus ministry describes becoming known for opposition to charismatic teaching after embracing Reformed theology. He spent considerable attention persuading fellow believers and watching videos criticizing teachers, damaged his relationship with a roommate, and recognized that a campus full of unbelievers also needed his attention. He reports greater peace and joy after he stopped repeatedly consuming that material. His concern about error remained; he came to see how his zeal had displaced love of neighbor, evangelism and growth in faith.">
+            <outline text="Source: https://puritanboard.com/threads/evangelism-at-false-churches.114313/" type="link" url="https://puritanboard.com/threads/evangelism-at-false-churches.114313/" />
+          </outline>
+          <outline text="Correcting everyone around us" _note="A recent change of conviction can produce persistent attempts to bring others to the same understanding regardless of their circumstances or readiness.&#10;&#10;Example: A writer describes expecting family members to grasp in short conversations theological matters that took him weeks or months to study.">
+            <outline text="Source: https://puritanboard.com/threads/new-beginnings-for-my-household.8817/" type="link" url="https://puritanboard.com/threads/new-beginnings-for-my-household.8817/" />
+          </outline>
+        </outline>
+        <outline text="Reactive theology" _note="Forming or emphasizing a teaching principally in response to a position one opposes, sometimes allowing the opposition to determine the teaching's reach." />
+        <outline text="Overcorrection" _note="Removing or diminishing a legitimate truth while correcting something wrongly attached to it." />
+        <outline text="Defining oneself against former beliefs" _note="Opposition to previously held beliefs can become part of one's identity and affect subsequent judgment of those beliefs and their adherents." />
+      </outline>
+      <outline text="Playing up the conflict" _note="Sensationalizing disagreement is also found under Shuffle &gt; Making too much or too little of things &gt; Turning up the volume &gt; Sensationalism. The placement there concerns the representation of the disagreement; the conflict itself belongs here.">
+        <outline text="Fearmongering" _note="Magnifying or presenting threats in a manner that arouses fear beyond what the grounds warrant.&#10;&#10;Fear can be stirred up through a real threat as well as an exaggerated one. Here the entry concerns using fear amid conflict; exaggerated presentation also falls under Shuffle &gt; Sensationalism." />
+        <outline text="Treating secondary disagreements as grounds for division" _note="Giving a difference sufficient weight to disrupt fellowship without establishing that its actual significance warrants that consequence." />
+      </outline>
+    </outline>
+    <outline text="Yokes" _note="What gets put on people: obligations, burdens, demands, expectations and responsibility. A rightly placed yoke can be good; examine who bears it, what authorizes it and where its reach ends.">
+      <outline text="Making things binding">
+        <outline text="Legalism" _note="Giving human requirements or human obedience a standing before God that Scripture does not establish for them. The presence of an actual command or obligation does not constitute legalism." />
+        <outline text="Conscience binding" _note="Treating a requirement as binding upon another believer's conscience where its divine authority or scope has not been established.&#10;&#10;Example: In a discussion of head coverings and worship songs, participants distinguish a church member voluntarily abstaining from a practice out of love for another believer from a church making that abstention compulsory for everyone. The exchange also asks how a person should respond when different members are uncomfortable with opposite choices. The participants disagree about application while recognizing that concern for another conscience cannot itself settle the extent of a divine obligation.">
+          <outline text="Universalizing personal convictions" _note="Extending a personal conviction or restriction into an obligation for other people without grounds sufficient for that extension." />
+          <outline text="Making voluntary sacrifices mandatory" _note="Requiring from others what was freely undertaken for a purpose that does not establish a universal duty." />
+          <outline text="Source: https://puritanboard.com/threads/holding-opinions-differring-from-your-local-church.47037/" type="link" url="https://puritanboard.com/threads/holding-opinions-differring-from-your-local-church.47037/" />
+        </outline>
+        <outline text="Confusing offense with causing someone to stumble" _note="Treating another person's displeasure as sufficient evidence that an action causes that person to sin or otherwise fall." />
+        <outline text="Cultural absolutization" _note="Treating a culturally situated form of a practice as though God universally requires that form." />
+      </outline>
+      <outline text="Speaking for God">
+        <outline text="Ascribing divine authority to human judgments" _note="Giving an interpretation, recommendation or decision the force of God's own instruction without the grounds for doing so." />
+        <outline text="Making personal revelation binding on others" _note="Treating one's reported communication from God as sufficient to establish another person's obligations. The report and the claimed obligation require their own examination.&#10;&#10;Example: A woman asks about a man who said God had revealed that she would become his wife. Another thread on the same subject describes someone introduced through a family Bible study, who had known the man for only a month and had never met him in person. She took dreams seriously while recognizing that a dream can be mistaken. The discussions ask what standing the man’s reported experience has for the other person’s choice.">
+          <outline text="Source: https://www.reddit.com/r/Christianmarriage/comments/17ikcdq" type="link" url="https://www.reddit.com/r/Christianmarriage/comments/17ikcdq" />
+          <outline text="Source: r/Christianmarriage — God showed me you will be my wife" type="link" url="https://www.reddit.com/r/Christianmarriage/comments/x137ps/" />
+        </outline>
+        <outline text="Treating disagreement with a leader as disagreement with God" _note="Making a person's authority or judgment function as divine authority beyond the grounds on which it stands." />
+        <outline text="Using prophecy to secure compliance" _note="Employing a reported prophetic message to establish what another person must do, without sufficient grounds for its truth or authority over that person." />
+      </outline>
+      <outline text="Making people carry the outcome">
+        <outline text="Victim blaming" _note="Assigning responsibility for harm to the person who endured it without establishing their responsibility for the wrongdoing." />
+        <outline text="Blaming unanswered prayer on insufficient faith" _note="Inferring from the absence of a desired outcome that the person who prayed lacked adequate faith, without sufficient grounds for that judgment.&#10;&#10;Example: A person with chronic illness describes a parent’s conviction that trusting God for healing means not pursuing treatment, and asks whether accepting the present condition would demonstrate a lack of faith or obstruct healing. The report shows the burden such an understanding can place on someone even when no one explicitly accuses them of unbelief.">
+          <outline text="Source: r/TrueChristian — I have an incurable chronic illness and I am conflicted when I pray" type="link" url="https://www.reddit.com/r/TrueChristian/comments/1uwelss/i_have_an_incurable_chronic_illness_and_i_am/" />
+        </outline>
+        <outline text="Attributing affliction to personal sin" _note="Treating suffering as evidence of the sufferer's wrongdoing without grounds linking the two in the particular case." />
+        <outline text="Making people responsible for another person's conduct" _note="Transferring an agent's responsibility for their own choices onto another person." />
+        <outline text="Promising outcomes God has not promised" _note="Making an expected result function as a divine guarantee beyond what Scripture establishes." />
+        <outline text="Treating undesirable outcomes as proof of disobedience" _note="Judging a person's faithfulness from an adverse result without grounds sufficient to establish that judgment." />
+      </outline>
+      <outline text="When the burden outlives its purpose">
+        <outline text="Continuing restrictions after their conditions change" _note="Carrying forward a restriction without examining whether its grounds still apply." />
+        <outline text="Persistent shame after repentance" _note="Continuing to bear or impose shame without attending to repentance, forgiveness and the person's present standing." />
+        <outline text="Carrying premarital prohibitions into marriage" _note="Retaining associations of wrongness around sexual intimacy after entering the relationship in which that intimacy is permitted and good.&#10;&#10;Example: A married couple describes deliberately restraining sexual intimacy while engaged, including stepping back from affection that stirred desire. After marrying, both wanted intimacy but found the earlier learned association between sexual desire and wrongdoing difficult to leave behind. The couple asks how to live differently now that the conditions governing their earlier restraint have changed.&#10;&#10;Example: A husband reports that his wife still experiences shame around physical intimacy nearly two years into marriage. Both had made commitments to sexual purity as teenagers and still value their marriage. The account illustrates how a learned association can persist after the circumstances for restraint change; it does not establish every cause of her experience.">
+          <outline text="Source: r/Christianmarriage — My husband and I stopped having sex and waited til marriage" type="link" url="https://www.reddit.com/r/Christianmarriage/comments/tbzoqk/" />
+          <outline text="Source: r/Christianity — My wife still feels shame about physical intimacy even after marriage" type="link" url="https://www.reddit.com/r/Christianity/comments/e2be0r/" />
+        </outline>
+        <outline text="Identifying people by forgiven sins" _note="Allowing a person's past wrongdoing to continue governing their identity or treatment beyond what the present circumstances warrant." />
+        <outline text="Preserving guilt through repeated reminders" _note="Continually invoking past wrongs in a way that sustains a burden without grounds for its continued imposition." />
+      </outline>
+      <outline text="Using truth to get something else done">
+        <outline text="Spiritual bypassing" _note="Employing spiritual teaching or practice to avoid dealing with another reality that requires attention. Prayer, forgiveness and trust in God retain their goodness while their application to a particular circumstance may displace necessary care.&#10;&#10;Example: A believer living with chronic illness reports feeling obliged to act healthy and repeatedly being told healing has already occurred. The person describes ongoing suffering and a desire to be heard. The account raises the question of how hope, prayer and faith can coexist with truthful recognition of present affliction.">
+          <outline text="Source: r/TrueChristian — Dealing with chronic illness" type="link" url="https://www.reddit.com/r/TrueChristian/comments/1tf5atp/dealing_with_chronic_illness/" />
+        </outline>
+        <outline text="Weaponizing Scripture" _note="Employing Scripture as a means of controlling, injuring or improperly condemning another person." />
+        <outline text="Emotional manipulation" _note="Using a person's emotions to secure assent or conduct without the grounds that would warrant the assent or conduct itself." />
+        <outline text="Shame-based teaching" _note="Using shame to obtain conformity in ways that misrepresent guilt, responsibility, repentance or the worth of the person." />
+        <outline text="Spiritual abuse" _note="Misusing spiritual authority or religious beliefs to control or harm another person." />
+        <outline text="Spiritual platitudes" _note="Applying familiar religious statements without attending to the particular reality of the person or circumstances they address.&#10;&#10;Example: Participants describe having received explanations of depression that treated it as sin or as something they could simply choose to stop experiencing.">
+          <outline text="Source: https://www.reddit.com/r/Christian/comments/vrnmfn" type="link" url="https://www.reddit.com/r/Christian/comments/vrnmfn" />
+        </outline>
+        <outline text="Teaching toward a desired outcome" _note="Shaping what is asserted to obtain a desired response beyond what the grounds of the teaching establish." />
+      </outline>
+    </outline>
+  </body>
+</opml>

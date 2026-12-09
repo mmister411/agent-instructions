@@ -2,6 +2,7 @@
 
 | Table | Contents and use |
 | --- | --- |
+| [STORY](STORY.opml) | An outline of recurring habits, errors, and ordinary developments that can make the room around truth stuffy. Its five branches are Shuffle, Timeline, Organization, Ruffle, and Yokes. Consult the notes and linked examples when investigating such phenomena, particularly for UNSTUFF. STORY is a reference, not a governing instruction set. |
 | [VITAL Research Communities — Source Registry (2026)](vital_research_communities_source_registry_2026.csv) | A directory of 118 public sources. Each entry gives its ID, platform, source or community name, URL, and what it can yield. Use it to find firsthand perspectives, arguments, questions, and Christian testimonies. |
 | [Heresies](Heresies.csv) | 105 entries with doctrinal descriptions, assigned levels, theological and logical classifications, and historical details where recorded. Consult [Levels of Heresy](LevelsOfHeresy.csv) for the scale and the [Heresy entry in the Substrate Corpus](../substrate/substrate-statement-corpus.md#heresy) for VITAL’s definition. |
 | [Levels of Heresy](LevelsOfHeresy.csv) | Eight levels describing kinds of doctrinal damage or disruption. Each row gives the level, its description, and its short label. |

@@ -38,3 +38,4 @@ FIDDLE governs faithful interpretation, origination of insight, or constructing 
 
 18. Analytical frameworks should disclose the structure of the material while remaining subordinate to it, neither forcing absent dimensions into view nor allowing their own categories to substitute for the object examined.
 
+19. When working with the conceptual substance or a variant of a conclusion, presumption, proposition, or full argument, rather than a specific quotation or iteration of discourse, actively gather and develop its strongest warranted form (steelman) and reckon with that form throughout subsequent inquiry.

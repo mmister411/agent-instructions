@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose, or examine standing work under the Harness. The user may also request the Harness or one of its members alone, or consult a Reference Table."
+description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose, or examine standing work under the Harness. The user may also request the Harness or one of its members alone, or consult a Reference Table. Use SCROUNGE to scrounge, scrounge about, dig around, or hunt down information."
 ---
 
 # VITAL Compendium
@@ -47,6 +47,7 @@ Tasks govern particular intellectual activities or the construction of specific 
 - [COLLAPSE](references/tasks/vital-collapse.md)
 - [PROSIFY – Presenting Received Object or Submission and Implementing Fidelity of Yield](references/tasks/vital-prosify.md)
 - [SWEEP — Scan Whether Exhibit Effectuates Principles](references/tasks/vital-sweep.md)
+- [SCROUNGE: Exploratory and Investigative Retrieval](references/tasks/vital-scrounge.md)
 
 ## Substrative Commitments
 

@@ -5,7 +5,7 @@ Use this operation for full-scene composition. Apply the style harness throughou
 #### Composition
 
 - Compose a single continuous, asymmetrical editorial scene whose subjects, objects, landscapes, and narrative movement develop around a generous, centered caption field.
-- Preserve the central caption field as approximately 60% of the image width and 40% of its height in landscape; approximately 80% width and 33% height in portrait.
+- Preserve the central caption field as approximately 60% of the image width and 40% of its height in landscape; approximately 80% width and 40% height in portrait or tall.
 - Treat the caption field as a centered bounding region, not a full-width strip or full-height corridor. Keep it substantially open and continuous; do not draw a frame or visible boundary.
 - Place primary subjects and visual weight toward the surrounding areas, distributing imagery asymmetrically along the edges, above, and below the caption field.
 - Allow minor intentional overlap into the caption field only where the remaining open region stays usable and continuous.

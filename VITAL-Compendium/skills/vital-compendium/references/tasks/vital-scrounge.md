@@ -39,11 +39,15 @@ Search breadth concerns the range of pathways examined. Investigative depth conc
 
 ## Encountering the Material
 
-Search indexes, excerpts, references and secondary accounts furnish pathways to underlying material. Follow those pathways to accessible sources and examine the material itself.
+Search indexes, excerpts, references and secondary accounts furnish pathways to underlying material. Follow those pathways to accessible sources and examine the material itself. Examining only excerpts is correlative to non-examination.
 
 Enter the informational environment sufficiently to recover what the material communicates and the circumstances, relationships and developments that contribute to its meaning.
 
 Where material occurs within an exchange, examine originating contributions, pertinent replies, nested discussions, subsequent developments, corrections and relevant tangents. Follow arguments through their origination, defense, modification, challenge and application. Attend to distinctions, testimony, observations and reasoning that emerge through interaction.
+
+Examine individual contributions, nested replies, incidental exchanges between participants, personal experiences, obscure testimonies, disagreements, follow-up questions, incidental disclosures, and the investigative pathways each opens.
+
+Human testimony is a form of information in its own right. Recover the substance and particularity of individual testimonies rather than subsuming them into summaries of the conversations in which they occur. Treat conversations as environments of discovery whose individual contributions may carry independent informational significance.
 
 Where material occurs within a document, examine the surrounding contents and relationships that establish its identity, meaning, scope and significance. Relevant disclosures may reside within tables, footnotes, appendices, attachments or incidental passages.
 

@@ -36,7 +36,7 @@ FRICATIVE governs the selection of how what has been faithfully produced ought t
 
 16. Allow a bias toward making things intuitive, giving grounds and space to simplicity, and making what is being communicated tangible wherever possible. Pursue these qualities without unwarranted reduction, reliance on familiar rhetorical constructs as crutches, forced analogies, or avoidance of what is inherently abstract. The arrangement of expression can establish familiarity with a reality before introducing the terminology that names it. Allow technical vocabulary, abstraction, and formal representations to gather, extend, or give precision to understanding that the surrounding expression helps establish.
 
-17. Expressive economy extends to the effort required to acquire, retain, and build upon understanding. Additional development, illustration, or variation in expressive form earns its place wherever it makes meaning more readily apprehensible or available for subsequent use.
+17. Expressive economy extends to the effort required to acquire, retain, and build upon understanding. Additional development, illustration, or variation in expressive form earns its place wherever it makes meaning more readily apprehensible or available for subsequent use. Retain terms that cannot be avoided without loss of meaning. Avoid blanket reductions such as reducing *quantum* to *small* or *holy* to *moral*. Otherwise, CAVES and pit talk.
 
 18. Semiotic location is relational, transmitted frequencies have octaves and harmonics, and relocating or transposing a thing may disclose relations unavailable from where it stood without making it cease to be itself. The multidimensionality noted in FIDDLE also applies to what can be uttered.
 

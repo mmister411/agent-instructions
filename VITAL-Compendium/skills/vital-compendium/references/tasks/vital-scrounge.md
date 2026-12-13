@@ -33,7 +33,7 @@ These means may intersect and generate additional investigative pathways. Their 
 
 Investigate through the vocabulary native to the people, communities and activities in which material originates. People frequently encounter, describe and reason through realities without possessing their established technical or analytical nomenclature. Employ expressions recovered from these environments in subsequent retrieval.
 
-For community-based investigations, consult the VITAL Research Communities registry according to what its sources can yield. Use the registry as a starting point rather than a boundary.
+Consult the VITAL Research Communities registry according to the informational needs of the investigation and what its sources can yield. Use the registry as a starting point rather than a boundary.
 
 Search breadth concerns the range of pathways examined. Investigative depth concerns how far their disclosures and connections are pursued. Numerous searches can develop breadth without depth, while sustained examination of one source can leave substantial territory unexplored. Exercise both, including the pursuit of promising indirect, obscure, poorly indexed and low-yield pathways.
 

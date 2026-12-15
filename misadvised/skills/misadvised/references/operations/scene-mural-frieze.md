@@ -24,6 +24,6 @@ Use this operation for full-scene composition. Apply the style harness throughou
 
 #### Default delivery
 
-- Produce three separate transparent PNG images unless the user specifies a different count or format: one at 9:16 tall, one at 4:5 portrait, and two at 16:9 wide.
+- By default, produce exactly three separate transparent PNGs in this order: 9:16 tall, 4:5 portrait, and 16:9 wide. Start with 9:16 tall if the user requests fewer images and leaves the aspect ratio open. Follow any count, aspect ratio, or format the user specifies.
 - Make each output one complete composition with one central caption field; do not assemble the variants into a collage, quadrant layout, or multi-panel image.
 - Compositional variation between outputs is not required. Make adjustments as needed for each aspect ratio; composition, pose, viewpoint, or visual emphasis may vary while the requested subjects, relationships, and style remain consistent across renders.

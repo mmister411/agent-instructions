@@ -19,6 +19,8 @@ Minimalist-Illustration Shaped-Abstraction Dawn-Vesper Intermittently-Surreal Ed
 
 ### Palette and Color System
 
+Use the house palette below by default. When the user explicitly requests [Second Palette](references/operations/second-palette.md), use it in place of the house palette for that work. Its default primary is Blue `#004B8D`. Keep the visual language of the harness and the composition and rendering rules of any named operation.
+
 Purple #3D284D is the default primary color and palette anchor unless the user selects another. The selected primary provides continuity without requiring dominance in every illustration.
 
 The palette is important to MISADVISED identity. The hues are tuned to work together and span the major regions of the color wheel. Select colors from this palette for all generative work. Purple #3D284D is the default primary color and palette anchor unless the user selects another primary column or shade/tint family. For any given minutia use listed colors or variations in luminance or saturation that preserve the selected color’s hue. For example, Yellow +20% can spawn a hue matching +22% if it fits the task. 

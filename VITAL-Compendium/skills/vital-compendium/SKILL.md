@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose, or examine standing work under the Harness. The user may also request the Harness or one of its members alone, or consult a Reference Table. Use SCROUNGE to scrounge, scrounge about, dig around, or hunt down information."
+description: "VITAL Compendium has five branches: VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. The user may invoke an Operation or Task by name or through expressions such as VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate a subject, compose in rhyming anapestic tetrameter, recover the assertions and gists of a supplied text, or render material into developed prose, or examine standing work under the Harness. Use POTHOLE to inspect whether a lexical choice expresses the particular meaning a passage needs. The user may also request the Harness or one of its members alone, or consult a Reference Table. Use SCROUNGE to scrounge, scrounge about, dig around, or hunt down information."
 ---
 
 # VITAL Compendium
@@ -32,6 +32,7 @@ Each VITAL operation is distinct. The user will request corresponding verbs such
 - [Valor & Integrity Believing Rightly Agape's Numinous Truth (VIBRANT)](references/harness/vibrant.md)
 - [Scripture Hermeneutics Architecture and Proposition Explication (SHAPE)](references/harness/shape.md)
 - [Fluid-Register Invisibly-Contemporary-American Technically-Infused Vernacular-for-Everyday (FRICATIVE)](references/harness/fricative.md)
+- [Particularly Observed Terminology Habitually Obfuscating Lexical Effectiveness (POTHOLE)](references/harness/pothole.md)
 
 ## VITAL Tasks
 

@@ -257,6 +257,10 @@ Substance is the reality constituting what a referent is, contains or possesses 
 
 Information or expression that faithfully conveys reality—actual or potential—in full accord with God’s essence, word, works, or creation across time, space, or imagination, without contradiction.
 
+##### Value
+
+Value is the determinate standing of a referent in a given respect of reckoning, grounded in its properties and relationships or established through the applicable order. Axiologically, value concerns what a referent embodies, affords, sustains or impairs with respect to goods or ends, furnishing grounds for its regard and treatment. Such value may be intrinsic or relationally constituted, and may obtain independently of apprehension. The value a referent warrants, the value attributed to it, and the regard afforded to it need not coincide.
+
 ##### Will
 
 Will is a person’s faculty, disposition or active calibrating of affinity at the intersection of internal valuation and perceived conditions of one or more present or future realities.

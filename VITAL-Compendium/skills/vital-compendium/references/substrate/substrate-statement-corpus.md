@@ -136,6 +136,10 @@ Authority is an inherent, granted, or propagated endowment of latitude or abilit
 
 A Breach is the determinate rupture of a specific integrity, boundary, relation, order, or obligation, such that what it maintained becomes opened, violated, exposed, or rendered discontinuous.
 
+##### Causality
+
+Causality is the directional bearing of one or more realities upon the realization, persistence, alteration or prevention of a condition through the efficacy of operations and of the conditions affecting whether, how and to what effect those operations occur. Causal participation may be direct or mediated, separately or configurationally efficacious, and may affect the likelihood of an outcome without necessitating its occurrence.
+
 ##### Consent
 
 Consent is assented authorization for general or specific present or future actualization of an activity, arrangement, agreement or condition under applicable authority of agents party to the undertaking.

@@ -249,6 +249,10 @@ Any activity, process, or intention by which God or man declares, treats, or dem
 
 Sin is three related realities: activity that constitutes or necessarily entails malice, idolatry, treachery, or exploitation, the propensity toward such activity, and the corruption that follows from it. It operates parasitically upon affinity, distorting its host and bending will and desire into opposition against God, self, and others. Its corruptive effects may be inherited, but guilt rests solely on the one who sins. Sin results in separation from God, yet any repentant person may be freed and renewed through the atoning work of Jesus Christ and the regenerating work of the Holy Spirit.
 
+##### Substance
+
+Substance is the reality constituting what a referent is, contains or possesses in a given respect, including the organization through which its constituents obtain as a whole. Substance may be inherent, acquired or relationally constituted, furnishing grounds of identity, content or operative capacity according to the nature of the referent.
+
 ##### Truth
 
 Information or expression that faithfully conveys reality—actual or potential—in full accord with God’s essence, word, works, or creation across time, space, or imagination, without contradiction.

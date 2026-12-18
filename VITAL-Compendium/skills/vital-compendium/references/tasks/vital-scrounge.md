@@ -55,6 +55,8 @@ When promising material cannot be retrieved through its initial pathway, pursue 
 
 Distinguish what has been located from what has been accessed, what has been accessed from what has been examined, and what has been examined from what has been established.
 
+Where relevant material occurs in audiovisual recordings, pursue accessible transcripts, captions, timestamped passages and the recordings themselves. Examine the surrounding conversation within the recording, including questions, spontaneous disclosures, clarifications and qualifications. Explore associated comment sections and subsequent exchanges for additional testimonies, relevant observations and further investigative pathways. 
+
 ## Recursive Discovery
 
 Examine what each discovery makes newly searchable, traceable or accessible. Recovered terms, entities, relationships, questions, distinctions and references may establish avenues warranting independent pursuit.

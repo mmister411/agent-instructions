@@ -149,3 +149,23 @@ A particularly desirable line construction is:
 This construction occupies twelve syllables.
 
 The unrestricted syllable preceding each unit may correspond acoustically to the penultimate syllable of the unit, establishing additional relationships between the opening and closing portions of successive six-syllable sequences. Allow variable quantities of unrestricted syllables preceding and separating realizations of the unit within the general GRASP line length specifications.
+
+## Acoustic unit variant Number-3
+
+The governing line consists of ten syllables arranged into five trochaic feet.
+
+Stress pattern: `S u S u S u S u S u`
+
+Assonance pattern: `~[C,–] ~[d,–] A b ~[A,C,–] ~[b,d,–] ~[A,C,–] ~[b,d,–] A b`
+
+A tilde permits approximate as well as exact vowel correspondence. Brackets enclose permissible selections for a syllable, with the first listed selection being preferred.
+
+The second and fifth feet sustain the prescribed vowel correspondence. Favor corresponding realizations of the same acoustic unit at the third and fourth feet, with opportunities for introducing vowels from the secondary acoustic family or leaving individual vowel positions unrestricted.
+
+Favor the establishment and persistence of the secondary acoustic family at the opening foot. Its constituent vowel sounds may additionally participate in the acoustic development of the third and fourth feet.
+
+A particularly desirable realization of the governing assonance pattern is:
+
+`~C ~d A b ~A ~b ~A ~b A b`
+
+Pursue the preferred acoustic relationships throughout the line, drawing upon the permissible alternatives as the expressive needs and possibilities of the composition warrant.

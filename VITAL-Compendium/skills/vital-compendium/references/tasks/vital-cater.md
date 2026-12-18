@@ -3,6 +3,11 @@
 
 CATER is a universal decoder ring to take existing material to faithfully port or to inform effectual generation of material in anapestic tetrameter.
 
+Sub-Cuts
+--------
+
+- [GRASP](vital-cater-grasp.md) — Generative Recurrence of Assonance and Stress Patterns. Use this sub-cut when requested by name. CATER's general compositional principles remain operative; GRASP's prosodic specifications govern in place of CATER's prescriptions particular to anapestic tetrameter.
+
 Composition
 -----------
 

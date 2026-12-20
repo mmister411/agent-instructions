@@ -36,7 +36,7 @@ LAPSE furnishes elements for examining, determining and developing practicabilit
 
 17. Practicability scansion is latitudinally and longitudinally adaptive. It can extend across related operations and conditions, descend into constituent operations, or follow formative and consequential dependencies.
 
-18. The inverse analytical operation or mode of prospective practicability scansion can be called practicability provenance, a reverse engineering through ascertainable tracing or plausible or probable reconstruction of the operations, conditions and relations through which an activity acquired, retained, increased, diminished or lost its practicability, or through which other activity options were foreclosed.
+18. The inverse analytical operation or mode of practicability scansion can be called practicability provenance, a reverse engineering through ascertainable tracing or plausible or probable reconstruction of the operations, conditions and relations through which an activity acquired, retained, increased, diminished or lost its practicability, or through which other activity options were foreclosed.
 
 19. The realization of an activity furnishes grounds for examining the configuration that made its realization practicable to the extent warranted by available knowledge. Distinguish conditions that actually obtained from those whose sufficiency or necessity can be established independently of their having obtained. Distinguish also what made the activity practicable from what occasioned its undertaking. The general truths of creation, including its physical regularities and the common natures of sentient entities, can inform reconstructive analysis.
 

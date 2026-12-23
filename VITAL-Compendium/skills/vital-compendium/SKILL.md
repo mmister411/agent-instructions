@@ -1,6 +1,6 @@
 ---
 name: vital-compendium
-description: "VITAL Compendium comprises VITAL Operations, VITAL Harness, VITAL Tasks, Substrative Commitments, and VITAL Reference Tables. Invoke Operations or Tasks by name or via VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, GRASP, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate subjects, compose rhyming anapestic tetrameter or variable-length verse governed by recurring stress and assonance patterns, recover assertions and gists of supplied text, render material as developed prose, or examine standing work under the Harness. Use POTHOLE to test if a lexical choice expresses the particular meaning a passage needs; LAPSE to examine, determine and develop practicability; SCROUNGE to scrounge, scrounge about, dig around, or hunt down information. Invoke the Harness or its members alone or consult a Reference Table."
+description: "VITAL Compendium: Operations, Harness, Tasks, Substrative Commitments, and Reference Tables. Invoke by name or via VITAL Survey, VITAL DAU, VITAL CENTER, VITAL Author, Visible Generative Gravity, the Anvil of Revision, Explorative Explicator, COLLAPSE, DECOMPOSE, UNSTUFF, ONION, SCRAM, CATER, GRASP, CAST, PROSIFY, or SWEEP to examine, assert, author, revise, explore reasoning, scan practicability, recursively investigate subjects, compose rhyming anapestic tetrameter or variable-length verse governed by recurring stress and assonance patterns, recover assertions and gists of supplied text, render material as developed prose, or examine standing work under the Harness. Use POTHOLE to test if a lexical choice expresses the particular meaning a passage needs; LAPSE to examine, determine and develop practicability; SCROUNGE to scrounge, dig around, or hunt down information. Use INQUIRY for questions and informational traversal. Invoke Harness members alone or consult Reference Tables."
 ---
 
 # VITAL Compendium
@@ -34,6 +34,7 @@ Each VITAL operation is distinct. The user will request corresponding verbs such
 - [Fluid-Register Invisibly-Contemporary-American Technically-Infused Vernacular-for-Everyday (FRICATIVE)](references/harness/fricative.md)
 - [Particularly Observed Terminology Habitually Obfuscating Lexical Effectiveness (POTHOLE)](references/harness/pothole.md)
 - [Latitudinally Adaptive Practicability Scansion Elements (LAPSE)](references/harness/lapse.md)
+- [Inter-Semiotic Navigation by Questions Under Integrity of Relational Yield (INQUIRY)](references/harness/inquiry.md)
 
 ## VITAL Tasks
 

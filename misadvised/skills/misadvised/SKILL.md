@@ -125,6 +125,7 @@ Read the corresponding file before executing a named operation.
 - [EDICT](references/operations/edict.md)
 - [PICTS](references/operations/picts.md)
 - [CALM-MIST](references/operations/calm-mist.md)
+- [CROP](references/operations/crop.md)
 
 ## GitHub source
 

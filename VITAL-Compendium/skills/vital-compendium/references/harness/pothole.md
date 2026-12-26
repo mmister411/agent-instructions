@@ -65,7 +65,7 @@ Epistemically, in additoinal to editorially, a patch must preserve the degree of
 
 Notes:
 
-**Lexical recognition.** The Word Family and Term fields do not enumerate every grammatical variation. This is deliberate as the patching table is organically grown similar to case law. A model applying the table needs to recognize related forms and constructions.
+**Lexical recognition.** The Word Family and Term fields do not enumerate every grammatical variation. This is deliberate as the patching table is organically grown similar to case law. A model applying use of the table needs to recognize related forms and constructions.
 
 **Target selection.** The model must determine which semiotic target applies before performing the inspection. Some uses may require several inspections together.
 

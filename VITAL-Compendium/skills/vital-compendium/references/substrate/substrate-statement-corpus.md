@@ -162,7 +162,8 @@ Faith is a trust-driven, conviction-oriented commitment to a body of truth-value
 
 ##### Forgiveness
 
-Forgiveness is the relinquishing of one’s personal requirement for justice to be paid, regardless of the offender’s ability, reciprocity or impenitence, while resolving not to allow the fact of having been wronged, in itself, to govern future decisions or attitudes, separate from upstream or downstream assessment of safety or reconciliation.
+
+Forgiveness is waiving your demand that they render action to you on account of what they did to you. Forgiveness is independent of the offender’s ability, reciprocity or impenitence, or status of relationship or orientation. The instance of offense exists in time. Forgiveness is to choose to not allow the fact of having been wronged, in itself, to drive future decisions or attitudes, separate from upstream or downstream assessment of safety or reconciliation.
 
 ##### Glory
 

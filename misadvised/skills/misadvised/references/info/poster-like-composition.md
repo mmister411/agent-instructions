@@ -45,7 +45,7 @@ Several of the following arrangements may operate within a single composition.
 | Interlocking | Textual and pictorial regions sharing contours, occupying openings in neighboring forms or participating in each other's divisions. |
 | Juxtaposed | Side-by-side arrangements, split compositions, paired panels or other shared fields for comparison, correspondence or contrast. |
 
-Grids and alignment can make relationships visible as well as provide order. Use shared margins or columns for related material, corresponding positions for comparisons and appropriate gutters to separate groups. An asymmetrical composition may retain strong underlying alignment. Any thought of or summoned guides cannot be allowed into the composition. 
+Grids and alignment can make relationships visible as well as provide order. Use shared margins or columns for related material, corresponding positions for comparisons and appropriate gutters to separate groups. An asymmetrical composition may retain strong underlying alignment. Grid lines, alignment guides and other layout construction aids must not appear in the finished composition.
 
 ### Spatial relationships as communication
 

@@ -28,7 +28,7 @@ PICTS letterform containers have clear spacing between them to avoid overlap.
 
 When requested, a PICTS composition may contain multiple pictorial words accompanied by smaller, non-pictorial lettering. Such lettering may precede, follow or occur between pictorial words. The selection of self-contained or continuous illustration remains independently applicable.
 
-Render the accompanying lettering at a substantially smaller scale, using a solid color corresponding to the pictorial letter frames without reproducing their material treatment. Leading and trailing lines of the same color may accompany centered text. Keep these lines within the lateral extent of the pictorial lettering.
+Render the accompanying lettering at a smaller scale, using a solid color corresponding to the pictorial letter frames without reproducing their material treatment. Leading and trailing lines of the same color may accompany centered text. Keep these lines within the lateral extent of the pictorial lettering.
 
 Where multiple pictorial words are stacked, adjust letterform width, proportions and spacing to bring the words into comparable overall widths without undue distortion or loss of legibility. Maintain narrow vertical spacing between successive lines of lettering.
 

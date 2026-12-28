@@ -127,6 +127,12 @@ Read the corresponding file before executing a named operation.
 - [CALM-MIST](references/operations/calm-mist.md)
 - [CROP](references/operations/crop.md)
 
+## Info
+
+Reference documentation containing additional scenario specific composition philosophy and other useful principles of guidance can be found in what is likely to be a growing list
+
+- [Posters and Social Media Graphic Posts, mostly likely for EDICT but can apply to base MISADVISED](references/info/poster-like-composition.md)
+
 ## GitHub source
 
 The source for this plugin is in [mmister411/agent-instructions/misadvised](https://github.com/mmister411/agent-instructions/tree/main/misadvised). Changes are published to this plugin through Plugin Creator.

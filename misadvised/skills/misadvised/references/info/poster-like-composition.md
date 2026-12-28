@@ -80,7 +80,7 @@ Within the text rules of the Harness and the requirements of the operation, avai
 
 Use size, weight, spacing, contrast and placement to distinguish levels of typographic hierarchy. A word or phrase within a passage may warrant greater prominence than its neighbors without constituting a separate heading. Where text needs to be read in a particular order, preserve a clear reading path through the arrangement. Group headings, captions and qualifiers with the content to which they belong.
 
-Preserve requested wording and meaning. Line breaks, scale, isolation and visual emphasis should keep qualifications connected to the statements they qualify. Fit the amount of text to the usable field through typesetting, redistribution or recomposition rather than reducing its readability or omitting content. For developed paragraphs, account for line length, leading, margins and separation from competing imagery. If a symbol intended to be text is illegible then it should not be present. 
+Preserve requested wording and meaning. Line breaks, scale, isolation and visual emphasis should keep qualifications connected to the statements they qualify. Fit the amount of text to the usable field through typesetting, redistribution or recomposition rather than reducing its readability or omitting content. For developed paragraphs, account for line length, leading, margins and separation from competing imagery. Render requested text legibly. Do not include pseudo-text or illegible decorative lettering.
 
 ## Relationships between writing and imagery
 

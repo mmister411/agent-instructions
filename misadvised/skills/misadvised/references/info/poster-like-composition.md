@@ -4,11 +4,10 @@ A reference for composing MISADVISED posters, social graphics and other digital 
 
 ## Governing orientation
 
-Let the substance of the undertaking supply its organizing conception. A comparison may suggest juxtaposition, an unfolding argument a sequence, or the shape of a subject the arrangement of text and surrounding forms. Develop imagery, space and written content together. Include visual constituents according to what they contribute.
+Let the substance of the undertaking supply its organizing conception. A comparison may suggest juxtaposition. An argument whose later claims depend upon understanding earlier ones may suggest a sequential arrangement. The contours and orientation of a depicted subject may furnish spaces for text or suggest directions along which surrounding imagery can be arranged. Develop imagery, space and written content together. Include visual constituents according to what they contribute.
 
 Select arrangements and techniques according to the content, the available field and the conditions under which the graphic will be encountered. These compositional possibilities may be combined, varied and extended.
 
-Develop conceptual or expressive objectives into specific visual arrangements for generation. For example, gravitas may be pursued through monumental scale, a restrained visual hierarchy or broad negative space, where those choices suit the subject. Use established visual terminology when it specifies the intended construction, and describe particular forms and placements directly where needed.
 
 ## Format and proportion
 
@@ -46,7 +45,7 @@ Several of the following arrangements may operate within a single composition.
 | Interlocking | Textual and pictorial regions sharing contours, occupying openings in neighboring forms or participating in each other's divisions. |
 | Juxtaposed | Side-by-side arrangements, split compositions, paired panels or other shared fields for comparison, correspondence or contrast. |
 
-Grids and alignment can make relationships visible as well as provide order. Use shared margins or columns for related material, corresponding positions for comparisons and appropriate gutters to separate groups. An asymmetrical composition may retain strong underlying alignment.
+Grids and alignment can make relationships visible as well as provide order. Use shared margins or columns for related material, corresponding positions for comparisons and appropriate gutters to separate groups. An asymmetrical composition may retain strong underlying alignment. Any thought of or summoned guides cannot be allowed into the composition. 
 
 ### Spatial relationships as communication
 
@@ -81,7 +80,7 @@ Within the text rules of the Harness and the requirements of the operation, avai
 
 Use size, weight, spacing, contrast and placement to distinguish levels of typographic hierarchy. A word or phrase within a passage may warrant greater prominence than its neighbors without constituting a separate heading. Where text needs to be read in a particular order, preserve a clear reading path through the arrangement. Group headings, captions and qualifiers with the content to which they belong.
 
-Preserve requested wording and meaning. Line breaks, scale, isolation and visual emphasis should keep qualifications connected to the statements they qualify. Fit the amount of text to the usable field through typesetting, redistribution or recomposition rather than reducing its readability or omitting content. For developed paragraphs, account for line length, leading, margins and separation from competing imagery.
+Preserve requested wording and meaning. Line breaks, scale, isolation and visual emphasis should keep qualifications connected to the statements they qualify. Fit the amount of text to the usable field through typesetting, redistribution or recomposition rather than reducing its readability or omitting content. For developed paragraphs, account for line length, leading, margins and separation from competing imagery. If a symbol intended to be text is illegible then it should not be present. 
 
 ## Relationships between writing and imagery
 
@@ -164,7 +163,3 @@ Across a sequence, preserve the information and qualifications needed to underst
 ## Reference use
 
 Consult this reference for EDICT. Other MISADVISED undertakings can draw upon it where they involve poster, social or other editorial composition. Apply the relevant possibilities and principles within the Harness and the governing operation.
-
-## Provenance
-
-This reference consolidates exploratory retrieval of digital and social compositions, including conceptual graphics from [Visualize Value](https://visualizevalue.com/visuals), informational graphics from [Beyond Words Studio](https://www.beyondwordsstudio.com/our-work/social-media-storytelling), [Social Set's fashion social media campaign](https://www.behance.net/gallery/85774585/Fashion-Social-Media-Campaign-Design), and [Public Records Socials](https://www.behance.net/gallery/249081745/Public-Records-Socials), alongside other documented campaigns in art, athletics, entertainment and research communication. The investigation included original online publications and professional portfolios documenting social media work; individual live social posts were not uniformly verified. The compositional possibilities and principles are a synthesis for use within MISADVISED.

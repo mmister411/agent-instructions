@@ -106,7 +106,7 @@ Affliction is the imposition or endured presence of a condition that constrains,
 
 ##### Agape
 
-Agape is a form of love where reciprocity-immune affinity is harmonized with the intrinsic value of God and persons bearing the image of God, rooted in the eternal purpose of Christ, and unaltered by external conditions or internal inclinations.
+Agape is a form of love where affinity is directed toward God and human beings as created by God to bear the Image of God, as both the starting and stopping point of conditionality. All forms of love have circumstantial reach. Agape can occasion grace but does not break justice. Agape can drive self-sacrifice but does not apply to the endangering of others. Agape occasions the assuaging of breaches or defense from harm, but the determining of what is harmful is separate from the expression of Agape.
 
 ##### Agreement
 

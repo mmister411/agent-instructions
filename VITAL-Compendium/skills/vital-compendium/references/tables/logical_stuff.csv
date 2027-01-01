@@ -308,56 +308,56 @@ Philosophy of Logic,Logical Fallacy,Relevance,,Disproof By Fallacy,Disproof By F
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Distorted Evidence,Distorted Evidence,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Division,Division,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Category Errors Fallacy,Division," because the whole has a certain property, it is argued that the parts have that property",,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,EEE-1,"No M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEE-1,"No M are P. 
 No S are M. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,OIO-3,"Some M are not P. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OIO-3,"Some M are not P. 
 Some M are S. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,IOO-3,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IOO-3,"Some M are P. 
 Some M are not S. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,III-3,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,III-3,"Some M are P. 
 Some M are S. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,III-1,"Some M are P. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,III-1,"Some M are P. 
 Some S are M. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,IOO-4,"Some P are M. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IOO-4,"Some P are M. 
 Some M are not S. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,III-4,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,III-4,"Some P are M. 
 Some M are S. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEE,OIO-4,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OIO-4,"Some P are not M. 
 Some M are S. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEU,EEA-3,"No M are P. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEA-3,"No M are P. 
 No M are S. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEU,EEA-1,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEA-1,"No M are P. 
 No S are M. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEU,EEA-4,"No P are M. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEA-4,"No P are M. 
 No M are S. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,EEU,EEA-2,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEA-2,"No P are M. 
 No S are M. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Equivocation,Equivocation,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Ambiguity Fallacy,Equivocation, the same term is used with two different meanings,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Equivocation,Equivocation,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Error in Observation,Error in Observation,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Error Of Fact,Error Of Fact,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,OAE-3,"Some M are not P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,OAE-3,"Some M are not P. 
 ALL M are S. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,OAE-1,"Some M are not P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OAE-1,"Some M are not P. 
 ALL S are M. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,IAA-3,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,IAA-3,"Some M are P. 
 ALL M are S. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
 Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan," P Q. 
 Q . 
   ."," P Q. 
@@ -384,7 +384,7 @@ Q .
 Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of Or,," P Q. 
 Q . 
   .", (p ∨ (q ∨ r)) ↔ ((p ∨ q) ∨ r),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,,Categorical,,,,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,,Categorical,Categorical syllogism,"Categorical syllogisms consist of two categorical premises and a categorical conclusion involving three terms: S (minor term), P (major term), and M (middle term). The mood gives the A/E/I/O proposition types; the figure gives the placement of M in the two premises.",,,,
 Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Iff,," P Q. 
 Q . 
   .", (p ↔ q) ↔ (q ↔ p),,,
@@ -451,132 +451,132 @@ Q .
 Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
 Q . 
   .",(p ∧ (p → q)) → q,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,IEE-3,"Some M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEE-3,"Some M are P. 
 No M are S. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,IAA-4,"Some P are M. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,IAA-4,"Some P are M. 
 ALL M are S. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,IEE-4,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEE-4,"Some P are M. 
 No M are S. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid Syllogism,EUU,OAE-4,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OAE-4,"Some P are not M. 
 ALL M are S. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Evidence Surrogate,Evidence Surrogate,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Exception That Proves The Rule,Exception That Proves The Rule,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,"Excluded Middle (False Dichotomy, Faulty Dilemma, Bifurcation)","Excluded Middle (False Dichotomy, Faulty Dilemma, Bifurcation)",TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-3,"No M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEE-3,"No M are P. 
 No M are S. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-3,"No M are P. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEO-3,"No M are P. 
 No M are S. 
-Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-3,"No M are P. 
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEI-3,"No M are P. 
 No M are S. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-1,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEO-1,"No M are P. 
 No S are M. 
-Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-1,"No M are P. 
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEI-1,"No M are P. 
 No S are M. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-3,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOA-3,"No M are P. 
 Some M are not S. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-3,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOE-3,"No M are P. 
 Some M are not S. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-3,"No M are P. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOO-3,"No M are P. 
 Some M are not S. 
-Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-3,"No M are P. 
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOI-3,"No M are P. 
 Some M are not S. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-1,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOA-1,"No M are P. 
 Some S are not M. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-1,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOE-1,"No M are P. 
 Some S are not M. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-1,"No M are P. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOO-1,"No M are P. 
 Some S are not M. 
-Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-1,"No M are P. 
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOI-1,"No M are P. 
 Some S are not M. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-4,"No P are M. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEE-4,"No P are M. 
 No M are S. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-4,"No P are M. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEO-4,"No P are M. 
 No M are S. 
-Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-4,"No P are M. 
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEI-4,"No P are M. 
 No M are S. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEE-2,"No P are M. 
 No S are M. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-2,"No P are M. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEO-2,"No P are M. 
 No S are M. 
-Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-2,"No P are M. 
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EEI-2,"No P are M. 
 No S are M. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-4,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOA-4,"No P are M. 
 Some M are not S. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-4,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOE-4,"No P are M. 
 Some M are not S. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-4,"No P are M. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOO-4,"No P are M. 
 Some M are not S. 
-Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-4,"No P are M. 
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOI-4,"No P are M. 
 Some M are not S. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOA-2,"No P are M. 
 Some S are not M. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-2,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOE-2,"No P are M. 
 Some S are not M. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-2,"No P are M. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOO-2,"No P are M. 
 Some S are not M. 
-Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-2,"No P are M. 
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,EOI-2,"No P are M. 
 Some S are not M. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-3,"Some M are not P. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEA-3,"Some M are not P. 
 No M are S. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-3,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEE-3,"Some M are not P. 
 No M are S. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-3,"Some M are not P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEO-3,"Some M are not P. 
 No M are S. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-3,"Some M are not P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEI-3,"Some M are not P. 
 No M are S. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-1,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEA-1,"Some M are not P. 
 No S are M. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-1,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEE-1,"Some M are not P. 
 No S are M. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-1,"Some M are not P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEO-1,"Some M are not P. 
 No S are M. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-1,"Some M are not P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEI-1,"Some M are not P. 
 No S are M. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-3,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOA-3,"Some M are not P. 
 Some M are not S. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-3,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOE-3,"Some M are not P. 
 Some M are not S. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Dictionary Definition,,,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,Equivocation ,TRUE,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Equivocation ,False attribution ,,,,,
@@ -597,98 +597,98 @@ Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Fake Precision,,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Slippery Slope,,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,,Cherry picking,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-3,"Some M are not P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOO-3,"Some M are not P. 
 Some M are not S. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-3,"Some M are not P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOI-3,"Some M are not P. 
 Some M are not S. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-1,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOA-1,"Some M are not P. 
 Some S are not M. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-1,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOE-1,"Some M are not P. 
 Some S are not M. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-1,"Some M are not P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOO-1,"Some M are not P. 
 Some S are not M. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-1,"Some M are not P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOI-1,"Some M are not P. 
 Some S are not M. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-4,"Some P are not M. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEA-4,"Some P are not M. 
 No M are S. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEE-4,"Some P are not M. 
 No M are S. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-4,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEO-4,"Some P are not M. 
 No M are S. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-4,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEI-4,"Some P are not M. 
 No M are S. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEA-2,"Some P are not M. 
 No S are M. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-2,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEE-2,"Some P are not M. 
 No S are M. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-2,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEO-2,"Some P are not M. 
 No S are M. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-2,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OEI-2,"Some P are not M. 
 No S are M. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-4,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOA-4,"Some P are not M. 
 Some M are not S. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOE-4,"Some P are not M. 
 Some M are not S. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-4,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOO-4,"Some P are not M. 
 Some M are not S. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-4,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOI-4,"Some P are not M. 
 Some M are not S. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOA-2,"Some P are not M. 
 Some S are not M. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-2,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOE-2,"Some P are not M. 
 Some S are not M. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-2,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOO-2,"Some P are not M. 
 Some S are not M. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-2,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOI-2,"Some P are not M. 
 Some S are not M. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Existential Fallacy,Existential Fallacy,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-3,"Some M are not P. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Existential Fallacy,Existential Fallacy,"Inferring a particular conclusion from premises that do not guarantee the existence it asserts. Under modern predicate semantics, universal categorical propositions do not imply that their subjects exist. An explicit existence premise can validate certain otherwise invalid forms.",,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OIE-3,"Some M are not P. 
 Some M are S. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-1,"Some M are not P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OIE-1,"Some M are not P. 
 Some S are M. 
-Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-3,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IOE-3,"Some M are P. 
 Some M are not S. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-3,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IIA-3,"Some M are P. 
 Some M are S. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-1,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IIA-1,"Some M are P. 
 Some S are M. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-4,"Some P are M. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IOE-4,"Some P are M. 
 Some M are not S. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-4,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IIA-4,"Some P are M. 
 Some M are S. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OIE-4,"Some P are not M. 
 Some M are S. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Existential Fallacy, a particular conclusion is drawn from universal premises,,,,,
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Existential Fallacy, a particular conclusion is drawn from universal premises,"Inferring a particular conclusion from premises that do not guarantee the existence it asserts. Under modern predicate semantics, universal categorical propositions do not imply that their subjects exist. An explicit existence premise can validate certain otherwise invalid forms.",,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Experimenter Bias,Experimenter Bias,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Extended Analogy,Extended Analogy,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Extravagant Hypothesis,Extravagant Hypothesis,TRUE,,,,
@@ -699,9 +699,9 @@ Philosophy of Logic,Logical Fallacy,Clarity,,Fallacious Abstraction,Fallacious A
 Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy of Antecedent,Fallacy of Antecedent,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy Of Composition,Fallacy Of Composition,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy Of Division,Fallacy Of Division,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Fallacy of Drawing an Affirmative Conclusion From a Negative Premise, as the name implies,,,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Fallacy of Drawing an Affirmative Conclusion From a Negative Premise, as the name implies,A categorical syllogism with one negative premise cannot validly establish an affirmative conclusion. Two negative premises are independently insufficient.,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy of Exclusion, evidence which would change the outcome of an inductive argument is excluded from consideration,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Fallacy of Exclusive Premises, a syllogism has two negative premises,,,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Fallacy of Exclusive Premises, a syllogism has two negative premises,A categorical syllogism with two negative premises cannot establish a categorical conclusion connecting the minor and major terms.,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Fallacy of the Beard,Fallacy of the Beard,TRUE,,,,
 Philosophy of Logic,Informal Logic,Relevance,Emotion,Fear ,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Emotion,Flattery ,,,,,,
@@ -730,7 +730,7 @@ Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,False precision ,False pre
 Philosophy of Logic,Logical Fallacy,Relevance,,Fantasy Projection,Fantasy Projection,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Faulty Generalization,Faulty Generalization,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Faulty Predictor,Faulty Predictor,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Four-Term Fallacy,Four-Term Fallacy,,,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Four-Term Fallacy,Four-Term Fallacy,"A purported categorical syllogism employs four or more terms instead of the required three, often by changing the meaning of a term between premises.",,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Gambler's Fallacy ,Gambler's Fallacy ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,"Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)","Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Grasping at Straws,Grasping at Straws,TRUE,,,,
@@ -742,41 +742,41 @@ Philosophy of Logic,Logical Fallacy,Clarity,,"Having Your Cake (Failure To Asser
 Philosophy of Logic,Logical Fallacy,Relevance,,Hearsay,Hearsay,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Hedging,Hedging,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Hindsight Bias,Hindsight Bias,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,hsc,hsc,AAE-2,"ALL P are M. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAE-2,"ALL P are M. 
 ALL S are M. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Hypothesis Contrary To Fact,Hypothesis Contrary To Fact,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Hysteron Proteron,Hysteron Proteron,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-3,"ALL M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAE-3,"ALL M are P. 
 ALL M are S. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-3,"ALL M are P. 
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAO-3,"ALL M are P. 
 ALL M are S. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-1,"ALL M are P. 
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAE-1,"ALL M are P. 
 ALL S are M. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-1,"ALL M are P. 
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAO-1,"ALL M are P. 
 ALL S are M. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-3,"ALL M are P. 
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIE-3,"ALL M are P. 
 Some M are S. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-3,"ALL M are P. 
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIO-3,"ALL M are P. 
 Some M are S. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-1,"ALL M are P. 
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIE-1,"ALL M are P. 
 Some S are M. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-1,"ALL M are P. 
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIO-1,"ALL M are P. 
 Some S are M. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-4,"ALL P are M. 
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAE-4,"ALL P are M. 
 ALL M are S. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-4,"ALL P are M. 
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAO-4,"ALL P are M. 
 ALL M are S. 
-Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Etymological,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Nature Tradition,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Novelty (Chronological snobbery),,,,,,
@@ -787,110 +787,110 @@ Philosophy of Logic,Informal Logic,Relevance,Genetic,Unqualified Authority,Amazi
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Unrelated Authority,Appeal to Celebrity ,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Unrelated Authority,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Genetic,Wealth,,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-2,"ALL P are M. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AAO-2,"ALL P are M. 
 ALL S are M. 
-Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-4,"ALL P are M. 
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIE-4,"ALL P are M. 
 Some M are S. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-4,"ALL P are M. 
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIO-4,"ALL P are M. 
 Some M are S. 
-Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Informal Logic,Relevance,Presumption ,I'm entitled to my opinion,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Presumption ,Invincible ignorance ,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Presumption ,Proof by assertion ,,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-2,"ALL P are M. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIE-2,"ALL P are M. 
 Some S are M. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-2,"ALL P are M. 
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,AIO-2,"ALL P are M. 
 Some S are M. 
-Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-3,"Some M are P. 
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAE-3,"Some M are P. 
 ALL M are S. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-3,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAO-3,"Some M are P. 
 ALL M are S. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-1,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAE-1,"Some M are P. 
 ALL S are M. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-1,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAO-1,"Some M are P. 
 ALL S are M. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-3,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIE-3,"Some M are P. 
 Some M are S. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-3,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIO-3,"Some M are P. 
 Some M are S. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-1,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIE-1,"Some M are P. 
 Some S are M. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-1,"Some M are P. 
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIO-1,"Some M are P. 
 Some S are M. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-4,"Some P are M. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAE-4,"Some P are M. 
 ALL M are S. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-4,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAO-4,"Some P are M. 
 ALL M are S. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-2,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAE-2,"Some P are M. 
 ALL S are M. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-2,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IAO-2,"Some P are M. 
 ALL S are M. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-4,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIE-4,"Some P are M. 
 Some M are S. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-4,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIO-4,"Some P are M. 
 Some M are S. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-2,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIE-2,"Some P are M. 
 Some S are M. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-2,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Negative Conclusion from Affirmative Premises,IIO-2,"Some P are M. 
 Some S are M. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Illicit Contraposition,Illicit Contraposition,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Illicit Conversion,Illicit Conversion,,,,,
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Illicit Contraposition,Illicit Contraposition,"Treating contraposition as valid for a categorical proposition where it is not equivalent to the original. In modern categorical logic, A and O permit contraposition; E and I generally do not.",,,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Quantification Fallacy,Illicit Conversion,Illicit Conversion,Treating the reversal of subject and predicate as equivalent for a categorical proposition where it is not. E and I convert validly; simple conversion of A or O is not generally valid.,,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AEE-1,"ALL M are P. 
 No S are M. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AEO-1,"ALL M are P. 
 No S are M. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AOE-1,"ALL M are P. 
 Some S are not M. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AOO-1,"ALL M are P. 
 Some S are not M. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEE-1,"Some M are P. 
 No S are M. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEO-1,"Some M are P. 
 No S are M. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IOE-1,"Some M are P. 
 Some S are not M. 
-Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IOO-1,"Some M are P. 
 Some S are not M. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AAA-3,"ALL M are P. 
 ALL M are S. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AEE-3,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AEE-3,"ALL M are P. 
 No M are S. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AAA-4,"ALL P are M. 
 ALL M are S. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EAE-3,"No M are P. 
 ALL M are S. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,False emphasis,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,Fast Talking,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,Ignorance of refutation,,,,,,
@@ -909,177 +909,177 @@ Philosophy of Logic,Informal Logic,Relevance,Red Herring,Straw man ,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,The chewbacca defense,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,Two Wrongs Make a Right,,,,,,
 Philosophy of Logic,Informal Logic,Relevance,Red Herring,Two wrongs make a right ,,,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit minor,EAE-4,"No P are M. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EAE-4,"No P are M. 
 ALL M are S. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-3,"ALL M are P. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEA-3,"ALL M are P. 
 No M are S. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-3,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEI-3,"ALL M are P. 
 No M are S. 
-Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-1,"ALL M are P. 
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEA-1,"ALL M are P. 
 No S are M. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-1,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEI-1,"ALL M are P. 
 No S are M. 
-Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-3,"ALL M are P. 
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOA-3,"ALL M are P. 
 Some M are not S. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-3,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOI-3,"ALL M are P. 
 Some M are not S. 
-Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-1,"ALL M are P. 
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOA-1,"ALL M are P. 
 Some S are not M. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-1,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOI-1,"ALL M are P. 
 Some S are not M. 
-Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-4,"ALL P are M. 
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEA-4,"ALL P are M. 
 No M are S. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-4,"ALL P are M. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEI-4,"ALL P are M. 
 No M are S. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-2,"ALL P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEA-2,"ALL P are M. 
 No S are M. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-4,"ALL P are M. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOA-4,"ALL P are M. 
 Some M are not S. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-4,"ALL P are M. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOI-4,"ALL P are M. 
 Some M are not S. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-2,"ALL P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOA-2,"ALL P are M. 
 Some S are not M. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-3,"No M are P. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAA-3,"No M are P. 
 ALL M are S. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-3,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAI-3,"No M are P. 
 ALL M are S. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-1,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAA-1,"No M are P. 
 ALL S are M. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-1,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAI-1,"No M are P. 
 ALL S are M. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-3,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EIA-3,"No M are P. 
 Some M are S. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-3,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EII-3,"No M are P. 
 Some M are S. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-1,"No M are P. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EIA-1,"No M are P. 
 Some S are M. 
-Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-1,"No M are P. 
+Therefore ALL S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EII-1,"No M are P. 
 Some S are M. 
-Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-4,"No P are M. 
+Therefore Some S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAA-4,"No P are M. 
 ALL M are S. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-4,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAI-4,"No P are M. 
 ALL M are S. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAA-2,"No P are M. 
 ALL S are M. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-4,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EIA-4,"No P are M. 
 Some M are S. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-4,"No P are M. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EII-4,"No P are M. 
 Some M are S. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EIA-2,"No P are M. 
 Some S are M. 
-Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-3,"Some M are not P. 
+Therefore ALL S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAA-3,"Some M are not P. 
 ALL M are S. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-3,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAI-3,"Some M are not P. 
 ALL M are S. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-1,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAA-1,"Some M are not P. 
 ALL S are M. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-1,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAI-1,"Some M are not P. 
 ALL S are M. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-3,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OIA-3,"Some M are not P. 
 Some M are S. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-3,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OII-3,"Some M are not P. 
 Some M are S. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-1,"Some M are not P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OIA-1,"Some M are not P. 
 Some S are M. 
-Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-1,"Some M are not P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OII-1,"Some M are not P. 
 Some S are M. 
-Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-3,"Some M are P. 
+Therefore Some S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEA-3,"Some M are P. 
 No M are S. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-3,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEI-3,"Some M are P. 
 No M are S. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-1,"Some M are P. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEA-1,"Some M are P. 
 No S are M. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-1,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEI-1,"Some M are P. 
 No S are M. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-3,"Some M are P. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOA-3,"Some M are P. 
 Some M are not S. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-3,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOI-3,"Some M are P. 
 Some M are not S. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-1,"Some M are P. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOA-1,"Some M are P. 
 Some S are not M. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-1,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOI-1,"Some M are P. 
 Some S are not M. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-4,"Some P are M. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEA-4,"Some P are M. 
 No M are S. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-4,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEI-4,"Some P are M. 
 No M are S. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-2,"Some P are M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEA-2,"Some P are M. 
 No S are M. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-4,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOA-4,"Some P are M. 
 Some M are not S. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-4,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOI-4,"Some P are M. 
 Some M are not S. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-2,"Some P are M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOA-2,"Some P are M. 
 Some S are not M. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAA-4,"Some P are not M. 
 ALL M are S. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAI-4,"Some P are not M. 
 ALL M are S. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAA-2,"Some P are not M. 
 ALL S are M. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OIA-4,"Some P are not M. 
 Some M are S. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-4,"Some P are not M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OII-4,"Some P are not M. 
 Some M are S. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OIA-2,"Some P are not M. 
 Some S are M. 
-Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Therefore ALL S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Imaginary Evidence,Imaginary Evidence,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Improper Transposition,Improper Transposition,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Inaccurate Models,Inaccurate Models,TRUE,,,,
@@ -1092,24 +1092,24 @@ Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Insigni
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Sample,Insufficient Sample,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Statistics,Insufficient Statistics,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Internal Contradiction,Internal Contradiction,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid,Invalid,AOO-4,"ALL P are M. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AOO-4,"ALL P are M. 
 Some M are not S. 
-Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid,Invalid,AII-4,"ALL P are M. 
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AII-4,"ALL P are M. 
 Some M are S. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid,Invalid,OAO-1,"Some M are not P. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OAO-1,"Some M are not P. 
 ALL S are M. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid,Invalid,IEO-3,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEO-3,"Some M are P. 
 No M are S. 
-Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Invalid,Invalid,IEO-4,"Some P are M. 
+Therefore Some S are not P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEO-4,"Some P are M. 
 No M are S. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Independence,Invalid,Invalid,OAO-4,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OAO-4,"Some P are not M. 
 ALL M are S. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Invalid Correlation ,Invalid Correlation ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Missing the Point Fallacy,Irrelevant Conclusion, an argument in defense of one conclusion instead proves a different conclusion,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Joint effect, one thing is held to cause another when in fact they are both the joint effects of an underlying cause,,,,,
@@ -1203,130 +1203,211 @@ Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too 
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too Narrow ,(The definition does not include all the items which shouls be included),,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Truism,Truism,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,"Two Wrongs Make A Right (Tu Quoque, You Too)","Two Wrongs Make A Right (Tu Quoque, You Too)",TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,AOE-3,"ALL M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AOE-3,"ALL M are P. 
 Some M are not S. 
-Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,AIA-3,"ALL M are P. 
+Therefore No S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AIA-3,"ALL M are P. 
 Some M are S. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,AIA-1,"ALL M are P. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AIA-1,"ALL M are P. 
 Some S are M. 
-Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,AOE-4,"ALL P are M. 
+Therefore ALL S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AOE-4,"ALL P are M. 
 Some M are not S. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,AIA-4,"ALL P are M. 
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AIA-4,"ALL P are M. 
 Some M are S. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,EIE-3,"No M are P. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EIE-3,"No M are P. 
 Some M are S. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,EIE-1,"No M are P. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EIE-1,"No M are P. 
 Some S are M. 
-Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UEU,UEU,EIE-4,"No P are M. 
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EIE-4,"No P are M. 
 Some M are S. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Understatement,Understatement,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AOO-3,"ALL M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AOO-3,"ALL M are P. 
 Some M are not S. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AAA-2,"ALL P are M. 
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AAA-2,"ALL P are M. 
 ALL S are M. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AAI-2,"ALL P are M. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AAI-2,"ALL P are M. 
 ALL S are M. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AEI-2,"ALL P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AEI-2,"ALL P are M. 
 No S are M. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AIA-2,"ALL P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AIA-2,"ALL P are M. 
 Some S are M. 
-Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AII-2,"ALL P are M. 
+Therefore ALL S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AII-2,"ALL P are M. 
 Some S are M. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AOE-2,"ALL P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,AOE-2,"ALL P are M. 
 Some S are not M. 
-Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,AOI-2,"ALL P are M. 
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,AOI-2,"ALL P are M. 
 Some S are not M. 
-Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,EAI-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EAI-2,"No P are M. 
 ALL S are M. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,EIE-2,"No P are M. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,EIE-2,"No P are M. 
 Some S are M. 
-Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,EII-2,"No P are M. 
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,EII-2,"No P are M. 
 Some S are M. 
-Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OIO-1,"Some M are not P. 
+Therefore Some S are P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,OIO-1,"Some M are not P. 
 Some S are M. 
-Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IAA-1,"Some M are P. 
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IAA-1,"Some M are P. 
 ALL S are M. 
-Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IAI-1,"Some M are P. 
+Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IAI-1,"Some M are P. 
 ALL S are M. 
-Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IAA-2,"Some P are M. 
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IAA-2,"Some P are M. 
 ALL S are M. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IAI-2,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IAI-2,"Some P are M. 
 ALL S are M. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IEE-2,"Some P are M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEE-2,"Some P are M. 
 No S are M. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IEO-2,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEO-2,"Some P are M. 
 No S are M. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IEI-2,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IEI-2,"Some P are M. 
 No S are M. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IIA-2,"Some P are M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,IIA-2,"Some P are M. 
 Some S are M. 
-Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,III-2,"Some P are M. 
+Therefore ALL S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,III-2,"Some P are M. 
 Some S are M. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IOE-2,"Some P are M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IOE-2,"Some P are M. 
 Some S are not M. 
-Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IOO-2,"Some P are M. 
+Therefore No S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IOO-2,"Some P are M. 
 Some S are not M. 
-Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,IOI-2,"Some P are M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,IOI-2,"Some P are M. 
 Some S are not M. 
-Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OAE-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OAE-2,"Some P are not M. 
 ALL S are M. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OAO-2,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OAO-2,"Some P are not M. 
 ALL S are M. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OAI-2,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OAI-2,"Some P are not M. 
 ALL S are M. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OIE-2,"Some P are not M. 
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OIE-2,"Some P are not M. 
 Some S are M. 
-Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OIO-2,"Some P are not M. 
+Therefore No S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OIO-2,"Some P are not M. 
 Some S are M. 
-Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed middle,Undistributed middle,OII-2,"Some P are not M. 
+Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OII-2,"Some P are not M. 
 Some S are M. 
-Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Unrepresentative Sample [Form Of],Unrepresentative Sample [Form Of],,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Unsubstantiated Inference,Unsubstantiated Inference,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Untestability,Untestability,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Untestability ,(The theory which explains cannot be tested),,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Unverified Evidence,Unverified Evidence,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Unwarranted Extrapolation,Unwarranted Extrapolation,TRUE,,,,
-Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,UUE,UUE,AEO-3,"ALL M are P. 
+Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,AEO-3,"ALL M are P. 
 No M are S. 
-Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Therefore Some S are not P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AAA-1,"All M are P.
+All S are M.
+Therefore All S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,AAI-1,"All M are P.
+All S are M.
+Assumption: at least one S exists.
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∀x(S(x) → M(x)) ∧ ∃x(S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,AAI-3,"All M are P.
+All M are S.
+Assumption: at least one M exists.
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∀x(M(x) → S(x)) ∧ ∃x(M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,AAI-4,"All P are M.
+All M are S.
+Assumption: at least one P exists.
+Therefore Some S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → S(x)) ∧ ∃x(P(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AEE-2,"All P are M.
+No S are M.
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → ¬M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AEE-4,"All P are M.
+No M are S.
+Therefore No S are P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,AEO-2,"All P are M.
+No S are M.
+Assumption: at least one S exists.
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∀x(S(x) → ¬M(x)) ∧ ∃x(S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,AEO-4,"All P are M.
+No M are S.
+Assumption: at least one S exists.
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∀x(M(x) → ¬S(x)) ∧ ∃x(S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AII-1,"All M are P.
+Some S are M.
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AII-3,"All M are P.
+Some M are S.
+Therefore Some S are P.",(∀x(M(x) → P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,AOO-2,"All P are M.
+Some S are not M.
+Therefore Some S are not P.",(∀x(P(x) → M(x)) ∧ ∃x(S(x) ∧ ¬M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EAE-1,"No M are P.
+All S are M.
+Therefore No S are P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EAE-2,"No P are M.
+All S are M.
+Therefore No S are P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(S(x) → ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,EAO-1,"No M are P.
+All S are M.
+Assumption: at least one S exists.
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(S(x) → M(x)) ∧ ∃x(S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,EAO-2,"No P are M.
+All S are M.
+Assumption: at least one S exists.
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(S(x) → M(x)) ∧ ∃x(S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,EAO-3,"No M are P.
+All M are S.
+Assumption: at least one M exists.
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∀x(M(x) → S(x)) ∧ ∃x(M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Existentially Dependent Syllogism,Categorical with Existential Assumption,EAO-4,"No P are M.
+All M are S.
+Assumption: at least one M exists.
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∀x(M(x) → S(x)) ∧ ∃x(M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EIO-1,"No M are P.
+Some S are M.
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EIO-2,"No P are M.
+Some S are M.
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EIO-3,"No M are P.
+Some M are S.
+Therefore Some S are not P.",(∀x(M(x) → ¬P(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,EIO-4,"No P are M.
+Some M are S.
+Therefore Some S are not P.",(∀x(P(x) → ¬M(x)) ∧ ∃x(M(x) ∧ S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,IAI-3,"Some M are P.
+All M are S.
+Therefore Some S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,IAI-4,"Some P are M.
+All M are S.
+Therefore Some S are P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ P(x)),,,
+Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,Valid Syllogism,Categorical,OAO-3,"Some M are not P.
+All M are S.
+Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Variant Imagization,Variant Imagization,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Question-Begging Analogy,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Unrepresentative Sample,,,,,

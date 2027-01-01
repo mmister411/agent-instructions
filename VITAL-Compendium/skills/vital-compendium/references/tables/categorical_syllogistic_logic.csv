@@ -1,0 +1,706 @@
+﻿System,Root,Trunk ,Rise,Branch_Name,Major_Form_General_Cat,Minor_Specific_Def_Form,Symbolic_Misc_EG,Topic_Subject_Target_Objective,SQOPE Statement Question Objection Position Expectation,ROCK Rebuke of an Objection Cricism Kick-Against
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,EEE-1,"No M are P. 
+No S are M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,OIO-3,"Some M are not P. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,IOO-3,"Some M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-3,"Some M are P. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-1,"Some M are P. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,IOO-4,"Some P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,III-4,"Some P are M. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEE,OIO-4,"Some P are not M. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-3,"No M are P. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-1,"No M are P. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-4,"No P are M. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed Middle,EEU,EEA-2,"No P are M. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-3,"Some M are not P. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-1,"Some M are not P. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IAA-3,"Some M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Categorical,,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IEE-3,"Some M are P. 
+No M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IAA-4,"Some P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,IEE-4,"Some P are M. 
+No M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid Syllogism,EUU,OAE-4,"Some P are not M. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-3,"No M are P. 
+No M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-3,"No M are P. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-3,"No M are P. 
+No M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-1,"No M are P. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-1,"No M are P. 
+No S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-3,"No M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-3,"No M are P. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-3,"No M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-3,"No M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-1,"No M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-1,"No M are P. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-1,"No M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-1,"No M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-4,"No P are M. 
+No M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-4,"No P are M. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-4,"No P are M. 
+No M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEE-2,"No P are M. 
+No S are M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEO-2,"No P are M. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EEI-2,"No P are M. 
+No S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-4,"No P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-4,"No P are M. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-4,"No P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-4,"No P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOA-2,"No P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOE-2,"No P are M. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOO-2,"No P are M. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,EOI-2,"No P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-3,"Some M are not P. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-3,"Some M are not P. 
+No M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-3,"Some M are not P. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-3,"Some M are not P. 
+No M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-1,"Some M are not P. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-1,"Some M are not P. 
+No S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-1,"Some M are not P. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-1,"Some M are not P. 
+No S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-3,"Some M are not P. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-3,"Some M are not P. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-3,"Some M are not P. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-3,"Some M are not P. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-1,"Some M are not P. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-1,"Some M are not P. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-1,"Some M are not P. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-1,"Some M are not P. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-4,"Some P are not M. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-4,"Some P are not M. 
+No M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-4,"Some P are not M. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-4,"Some P are not M. 
+No M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEA-2,"Some P are not M. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEE-2,"Some P are not M. 
+No S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEO-2,"Some P are not M. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OEI-2,"Some P are not M. 
+No S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-4,"Some P are not M. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-4,"Some P are not M. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-4,"Some P are not M. 
+Some M are not S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-4,"Some P are not M. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOA-2,"Some P are not M. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOE-2,"Some P are not M. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOO-2,"Some P are not M. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Exclusive Premise,Exclusive Premise,OOI-2,"Some P are not M. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Existential Fallacy,Existential Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-3,"Some M are not P. 
+Some M are S. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-1,"Some M are not P. 
+Some S are M. 
+Therefore No S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-3,"Some M are P. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-3,"Some M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-1,"Some M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IOE-4,"Some P are M. 
+Some M are not S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,IIA-4,"Some P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Existential Fallacy,Existential Fallacy,OIE-4,"Some P are not M. 
+Some M are S. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Existential Fallacy, a particular conclusion is drawn from universal premises,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy of Drawing an Affirmative Conclusion From a Negative Premise, as the name implies,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy of Exclusive Premises, a syllogism has two negative premises,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Four-Term Fallacy,Four-Term Fallacy,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,hsc,hsc,AAE-2,"ALL P are M. 
+ALL S are M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-3,"ALL M are P. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-3,"ALL M are P. 
+ALL M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-1,"ALL M are P. 
+ALL S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-1,"ALL M are P. 
+ALL S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-3,"ALL M are P. 
+Some M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-3,"ALL M are P. 
+Some M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-1,"ALL M are P. 
+Some S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-1,"ALL M are P. 
+Some S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAE-4,"ALL P are M. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-4,"ALL P are M. 
+ALL M are S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AAO-2,"ALL P are M. 
+ALL S are M. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-4,"ALL P are M. 
+Some M are S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-4,"ALL P are M. 
+Some M are S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIE-2,"ALL P are M. 
+Some S are M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,AIO-2,"ALL P are M. 
+Some S are M. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-3,"Some M are P. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-3,"Some M are P. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-1,"Some M are P. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-1,"Some M are P. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-3,"Some M are P. 
+Some M are S. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-3,"Some M are P. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-1,"Some M are P. 
+Some S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-1,"Some M are P. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-4,"Some P are M. 
+ALL M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-4,"Some P are M. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAE-2,"Some P are M. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IAO-2,"Some P are M. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-4,"Some P are M. 
+Some M are S. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-4,"Some P are M. 
+Some M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIE-2,"Some P are M. 
+Some S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Affirmative,IIO-2,"Some P are M. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Illicit Contraposition,Illicit Contraposition,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Quantification Fallacy,Illicit Conversion,Illicit Conversion,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AEE-1,"ALL M are P. 
+No S are M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AEO-1,"ALL M are P. 
+No S are M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AOE-1,"ALL M are P. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,AOO-1,"ALL M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IEE-1,"Some M are P. 
+No S are M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IEO-1,"Some M are P. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IOE-1,"Some M are P. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Major,IOO-1,"Some M are P. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AAA-3,"ALL M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AEE-3,"ALL M are P. 
+No M are S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,AAA-4,"ALL P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit Minor,EAE-3,"No M are P. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Illicit Process,Illicit minor,EAE-4,"No P are M. 
+ALL M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-3,"ALL M are P. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-3,"ALL M are P. 
+No M are S. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-1,"ALL M are P. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-1,"ALL M are P. 
+No S are M. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-3,"ALL M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-3,"ALL M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-1,"ALL M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-1,"ALL M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-4,"ALL P are M. 
+No M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEI-4,"ALL P are M. 
+No M are S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AEA-2,"ALL P are M. 
+No S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-4,"ALL P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOI-4,"ALL P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,AOA-2,"ALL P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-3,"No M are P. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-3,"No M are P. 
+ALL M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-1,"No M are P. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-1,"No M are P. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-3,"No M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-3,"No M are P. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-1,"No M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-1,"No M are P. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-4,"No P are M. 
+ALL M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAI-4,"No P are M. 
+ALL M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EAA-2,"No P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-4,"No P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EII-4,"No P are M. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,EIA-2,"No P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-3,"Some M are not P. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-3,"Some M are not P. 
+ALL M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-1,"Some M are not P. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-1,"Some M are not P. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-3,"Some M are not P. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-3,"Some M are not P. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-1,"Some M are not P. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-1,"Some M are not P. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-3,"Some M are P. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-3,"Some M are P. 
+No M are S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-1,"Some M are P. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-1,"Some M are P. 
+No S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-3,"Some M are P. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-3,"Some M are P. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-1,"Some M are P. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-1,"Some M are P. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-4,"Some P are M. 
+No M are S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEI-4,"Some P are M. 
+No M are S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IEA-2,"Some P are M. 
+No S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-4,"Some P are M. 
+Some M are not S. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOI-4,"Some P are M. 
+Some M are not S. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,IOA-2,"Some P are M. 
+Some S are not M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-4,"Some P are not M. 
+ALL M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAI-4,"Some P are not M. 
+ALL M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OAA-2,"Some P are not M. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-4,"Some P are not M. 
+Some M are S. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OII-4,"Some P are not M. 
+Some M are S. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Mismatched Conclusion,Illicit Negative,OIA-2,"Some P are not M. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,AOO-4,"ALL P are M. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,AII-4,"ALL P are M. 
+Some M are S. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,OAO-1,"Some M are not P. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,IEO-3,"Some M are P. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Invalid,Invalid,IEO-4,"Some P are M. 
+No M are S. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Independence,Invalid,Invalid,OAO-4,"Some P are not M. 
+ALL M are S. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Px → Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Relevance,Quantification Fallacy,Some Are/Some Are Not,Some Are/Some Are Not,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AOE-3,"ALL M are P. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-3,"ALL M are P. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-1,"ALL M are P. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Px → Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AOE-4,"ALL P are M. 
+Some M are not S. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Px → ¬Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,AIA-4,"ALL P are M. 
+Some M are S. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-3,"No M are P. 
+Some M are S. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-1,"No M are P. 
+Some S are M. 
+Therefore No S are P.",(∀x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UEU,UEU,EIE-4,"No P are M. 
+Some M are S. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Px → Rx)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOO-3,"ALL M are P. 
+Some M are not S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∃x(Px → ¬Rx)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AAA-2,"ALL P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AAI-2,"ALL P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AEI-2,"ALL P are M. 
+No S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AIA-2,"ALL P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AII-2,"ALL P are M. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOE-2,"ALL P are M. 
+Some S are not M. 
+Therefore No S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,AOI-2,"ALL P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∀x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EAI-2,"No P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EIE-2,"No P are M. 
+Some S are M. 
+Therefore No S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,EII-2,"No P are M. 
+Some S are M. 
+Therefore Some S are P.",(∀x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIO-1,"Some M are not P. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Px → ¬Qx) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAA-1,"Some M are P. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAI-1,"Some M are P. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Px → Qx) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAA-2,"Some P are M. 
+ALL S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IAI-2,"Some P are M. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEE-2,"Some P are M. 
+No S are M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEO-2,"Some P are M. 
+No S are M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IEI-2,"Some P are M. 
+No S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∀x(Rx → ¬Px) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IIA-2,"Some P are M. 
+Some S are M. 
+Therefore ALL S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,III-2,"Some P are M. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOE-2,"Some P are M. 
+Some S are not M. 
+Therefore No S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOO-2,"Some P are M. 
+Some S are not M. 
+Therefore Some S are not P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,IOI-2,"Some P are M. 
+Some S are not M. 
+Therefore Some S are P.",(∃x(Qx → Px) ∧ ∃x(Rx → ¬Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAE-2,"Some P are not M. 
+ALL S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAO-2,"Some P are not M. 
+ALL S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OAI-2,"Some P are not M. 
+ALL S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∀x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIE-2,"Some P are not M. 
+Some S are M. 
+Therefore No S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∀x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OIO-2,"Some P are not M. 
+Some S are M. 
+Therefore Some S are not P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → ¬Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Undistributed middle,Undistributed middle,OII-2,"Some P are not M. 
+Some S are M. 
+Therefore Some S are P.",(∃x(Qx → ¬Px) ∧ ∃x(Rx → Px)) ∴∃x(Rx → Qx),,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,UUE,UUE,AEO-3,"ALL M are P. 
+No M are S. 
+Therefore Some S are not P.",(∀x(Px → Qx) ∧ ∀x(Px → ¬Rx) ∴∃x(Rx → ¬Qx),,,

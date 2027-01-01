@@ -28,7 +28,7 @@ Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity ,Ambiguous Assertion,Ambig
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Amphibology ,Amphibology ,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Ambiguity Fallacy,Amphiboly, the structure of a sentence allows two different interpretations,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Amphiboly,Amphiboly,,,,,
-Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Anecdotal Evidence,Anecdotal Evidence,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Anecdotal Evidence,Treating isolated personal experiences as sufficient evidence for a general claim when their representativeness and the relevant alternatives have not been established. Anecdotes can establish that a particular event occurred without establishing how common it is.,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Animistic (Furtive) ,Animistic (Furtive) ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Anger ,Appeal to Anger ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Consequences,Negative,"If not x then y, and y is (un)desirably labeld as z.  Therefore X is necessarily true.  ",((¬p → q) ∧ (q ≔ r)) ∴x,,,
@@ -38,98 +38,38 @@ Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Appeal to Faith,Appeal
 Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Appeal to False Faith,Appeal to False Faith,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Fear ,Appeal to Fear ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Flattery,Brown Nosing ,,,,,
-Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of disjunction,," P Q. 
-Q . 
-  .", ¬(¬p ∧ ¬q) ↔ (p ∨ q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of equivalence,," P Q. 
-Q . 
-  .", ((¬p ∧ ¬q) ∨ (p ∧ q)) ↔ (p ↔ q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of implication,," P Q. 
-Q . 
-  .", (¬p ∨ q) ↔ (p → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",((p ∨ q) → r) → (p → r),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",((p → (q ∨ r)) ∧ (s → ¬r)) → ((p ∧ s) → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",((p → q) ∧ (r → s)) → ((p ∧ r) → (q ∧ s)),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",((p → q) ∨ (r → s)) → ((p ∨ r) → (q ∨ s)),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",((p ↔ (q ∧ r)) ∧ p) → q,,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",(p ∧ q) → (p ∨ q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",(p ∧ q) → q,,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",(p → (q ∧ r)) → (p → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",(p → q) → ((p ∧ r) → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",(p → q) → (p → (q ∨ r)),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",p → (¬p → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",p → (p ∨ q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,," P Q. 
-Q . 
-  .",q → (p → q),,,
-Philosophy of Logic,Formal Logic,Deduction,,Commutativity of And,," P Q. 
-Q . 
-  .", (p ∧ q) ↔ (q ∧ p),,,
-Philosophy of Logic,Formal Logic,Deduction,,Definition of F,," P Q. 
-Q . 
-  .", ((p ∨ F) ↔ p) ∧ ((p ∧ F) ↔ F),,,
-Philosophy of Logic,Formal Logic,Deduction,,Definition of T,," P Q. 
-Q . 
-  .", ((p ∨ T) ↔ T) ∧ ((p ∧ T) ↔ p),,,
-Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,," P or  Q
- (not) P. 
-Therefore Q.",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,," P or  Q
- (not) Q. 
-Therefore P.",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,,"Either  P or  Q
- P. 
-Therefore (not) Q.",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,,"Either  P or  Q
- Q. 
-Therefore (not) P.",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,,"IF P Is true then Q is true. 
-Q is true, then R Is True.. 
-Therefore If P is true then R is true..",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,,"IF P Is true then Q is true. 
-Q is true, then R Is True.. 
-Therefore If P is true then R is true..",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Mixed,,"IF P Is true then R is false. 
-If R is false then Q is false. 
-Therefore If P is true then Q is false..",,,,
-Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Pure,,"If it is the case that  P then it follows that  Q. 
-IF it is true that  Q then it folows that  R Is True.. 
-Therefore If P is true then R is true..",(P→Q)∧(Q→R)→(P→R),,,
-Philosophy of Logic,Formal Logic,Deduction,,Predicate,,,,,,
-Philosophy of Logic,Formal Logic,Deduction,,Propositional,,,,,,
-Philosophy of Logic,Formal Logic,Deduction,,Truth,," P Q. 
-Q . 
-  .", T ↔ ¬F,,,
-Philosophy of Logic,Formal Logic,Deduction,,,,"IF P Is true then Q is true. 
-P is true, then. 
-Therefore Q  is true..",((P→Q)∧P)→Q,,,
-Philosophy of Logic,Formal Logic,Deduction,,,,"IF P Is true then Q is true. 
-Q is false . 
-Therefore P  is false..",((P→Q)∧¬Q)→(¬P),,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of disjunction,Disjunction,At least one of p and q is true exactly when it is not the case that both are false.,¬(¬p ∧ ¬q) ↔ (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of equivalence,Biconditional,p and q have the same truth value exactly when both are true or both are false.,((¬p ∧ ¬q) ∨ (p ∧ q)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Alt Definition of implication,Material implication,p implies q exactly when p is false or q is true.,(¬p ∨ q) ↔ (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Disjunctive antecedent,"If p or q suffices for r, then p alone suffices for r.",((p ∨ q) → r) → (p → r),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Eliminating an alternative,"If p implies q or r, and s excludes r, then p together with s implies q.",((p → (q ∨ r)) ∧ (s → ¬r)) → ((p ∧ s) → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Conjunction of implications,"If p implies q and r implies s, then p together with r implies q together with s.",((p → q) ∧ (r → s)) → ((p ∧ r) → (q ∧ s)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Constructive dilemma,"If p implies q and r implies s, then p or r implies q or s.",((p → q) ∧ (r → s)) → ((p ∨ r) → (q ∨ s)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Biconditional elimination,"If p is equivalent to q and r together, and p is true, then q is true.",((p ↔ (q ∧ r)) ∧ p) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Conjunction entails disjunction,"If p and q are both true, at least one is true.",(p ∧ q) → (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Simplification,"If p and q are true, q is true.",(p ∧ q) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Consequent simplification,"If p implies q and r together, then p implies q.",(p → (q ∧ r)) → (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Strengthening the antecedent,"If p implies q, then p together with r implies q.",(p → q) → ((p ∧ r) → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Weakening the consequent,"If p implies q, then p implies q or r.",(p → q) → (p → (q ∨ r)),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Material implication with contradiction,"If p is true, the material implication from not-p to q is true. This does not establish a causal relationship between not-p and q.",p → (¬p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,Addition,"If p is true, p or q is true.",p → (p ∨ q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Common implication tautologies,True consequent,"If q is true, the material implication from p to q is true.",q → (p → q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Commutativity of And,Commutativity of conjunction,Reversing the operands of conjunction preserves its truth value.,(p ∧ q) ↔ (q ∧ p),,,
+Philosophy of Logic,Formal Logic,Deduction,,Definition of F,False constant,Disjoining p with false leaves p unchanged; conjoining p with false is false.,((p ∨ F) ↔ p) ∧ ((p ∧ F) ↔ F),,,
+Philosophy of Logic,Formal Logic,Deduction,,Definition of T,True constant,Disjoining p with true is true; conjoining p with true leaves p unchanged.,((p ∨ T) ↔ T) ∧ ((p ∧ T) ↔ p),,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,Inclusive disjunction; first alternative false,At least one of p and q is true. p is false. Therefore q is true.,((p ∨ q) ∧ ¬p) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,Inclusive disjunction; second alternative false,At least one of p and q is true. q is false. Therefore p is true.,((p ∨ q) ∧ ¬q) → p,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,Exclusive disjunction; first alternative true,Exactly one of p and q is true. p is true. Therefore q is false.,((p ∨ q) ∧ ¬(p ∧ q) ∧ p) → ¬q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Disjunctive Syllogism,Exclusive disjunction; second alternative true,Exactly one of p and q is true. q is true. Therefore p is false.,((p ∨ q) ∧ ¬(p ∧ q) ∧ q) → ¬p,,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,Hypothetical syllogism,"If p implies q and q implies r, then p implies r.",((p → q) ∧ (q → r)) → (p → r),,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical,Hypothetical syllogism,"If p implies q and q implies r, then p implies r.",((p → q) ∧ (q → r)) → (p → r),,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Mixed,Mixed hypothetical syllogism,"If p implies not-r, and not-r implies not-q, then p implies not-q.",((p → ¬r) ∧ (¬r → ¬q)) → (p → ¬q),,,
+Philosophy of Logic,Formal Logic,Deduction,,Hypothetical Syllogism Pure,Pure hypothetical syllogism,"If p implies q and q implies r, then p implies r.",((p → q) ∧ (q → r)) → (p → r),,,
+Philosophy of Logic,Formal Logic,Deduction,,Predicate,Predicate logic,"Studies inference using predicates, variables, quantifiers, and relations interpreted over a domain. Categorical syllogistic logic is separately classified in this table.",,,,
+Philosophy of Logic,Formal Logic,Deduction,,Propositional,Propositional logic,Studies inference using whole propositions and truth-functional connectives.,,,,
+Philosophy of Logic,Formal Logic,Deduction,,Truth,Truth constants,True is equivalent to not-false.,T ↔ ¬F,,,
+Philosophy of Logic,Formal Logic,Deduction,,Modus Ponens,Modus Ponens,"If p implies q and p is true, q is true.",((p → q) ∧ p) → q,,,
+Philosophy of Logic,Formal Logic,Deduction,,Modus Tollens,Modus Tollens,"If p implies q and q is false, p is false.",((p → q) ∧ ¬q) → ¬p,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Flattery,Snobbery ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Consequence,Appeal to Force,Vehemence ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Consequence,Appeal to Force,Volume,,,,,
@@ -144,7 +84,7 @@ Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to Na
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Appeal to nature,Appeal to nature,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to novelty,Appeal to novelty,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Emotion,Appeal to Pity,Appeal to Pity,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Appeal to Possibility,Appeal to Possibility,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Appeal to Possibility,Appeal to Possibility,"Inferring actuality, likelihood, or a warranted conclusion merely from the fact that something is possible.",,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Appeal to Poverty,Appeal to Poverty,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Interpretive,Appeal to the Moon,Analogy of Probability,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Appeal to the Unknown,Appeal to the Unknown,TRUE,,,,
@@ -172,7 +112,7 @@ Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Argument By Question,A
 Philosophy of Logic,Informal Logic,Grammatical Analogy Fallacy,,,,TRUE,,,,
 Philosophy of Logic,Informal Logic,Induction ,,Analogy,,,,,,
 Philosophy of Logic,Informal Logic,Induction ,,Authority,,,,,,
-Philosophy of Logic,Informal Logic,Induction ,,Causal,,,,,,
+Philosophy of Logic,Informal Logic,Induction ,,Causal,,"Inference about whether and how a factor produces an effect, based on evidence such as temporal order, alternatives, mechanisms, and comparisons that address confounding. Causal inference need not be deductively certain.",,,,
 Philosophy of Logic,Informal Logic,Induction ,,Generalization,,,,,,
 Philosophy of Logic,Informal Logic,Induction ,,Prediction,,,,,,
 Philosophy of Logic,Informal Logic,Induction ,,Sign,,,,,,
@@ -231,7 +171,7 @@ Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Authority ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Confirmation bias,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Counterinduction,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Faulty generalization,,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Hasty generalization,,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Hasty generalization,Generalizing from observations insufficient to support the scope of the conclusion.,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola fori,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola specus,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Genetic,Authority ,Idola tribus,,,,,
@@ -248,7 +188,7 @@ Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Peer
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Bandwagon Fallacy,Appeal To Common Practice,,,,,
 Philosophy of Logic,Logical Fallacy,Independence,,"Begging The Question (Assuming The Answer, Tautology)","Begging The Question (Assuming The Answer, Tautology)",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Beside the point,Beside the point,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,,Biased Sample,Biased Sample,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Biased Sample,Biased Sample,"Drawing a population inference from a sample selected, measured, or retained in a manner that systematically distorts the relevant population.",Example: surveying only customers who renewed to estimate the satisfaction of all customers.,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Bizarre Hypothesis,Bizarre Hypothesis,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Black-or-White Fallacy,Black-or-White Fallacy,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Blind Athority,Appeal To/Argument From Blind Authority),,,,,
@@ -260,13 +200,13 @@ Philosophy of Logic,Logical Fallacy,Relevance,,Broken Window,Broken Window,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Burden Of Proof,Burden Of Proof,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Presumption Fallacy,Canceling Hypotheses,Canceling Hypotheses,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Capturing the Naive,Capturing the Naive,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,,Causal Reductionism (Complex Cause),Causal Reductionism (Complex Cause),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Causal Reductionism (Complex Cause),Attributing an effect exclusively or primarily to one factor when evidence requires multiple material causal factors. This is distinct from isolating one factor for a suitably limited question.,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Chance, Luck, or Coincidence ","Chance, Luck, or Coincidence ",,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Changing the subject,Changing the subject,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,"Changing The Subject (Digression, Red Herring, Misdirection, False Emphasis)","Changing The Subject (Digression, Red Herring, Misdirection, False Emphasis)",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Cherishing the Zombie,Cherishing the Zombie," Touting the existence or effectiveness of an idea that has been dead for 
 a long time.",,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,,Cherry Picking,Cherry Picking,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,,Cherry Picking,Cherry Picking,Selecting evidence favorable to a conclusion while omitting relevant evidence that would materially alter the assessment.,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Circular Definition ,(The definition includes the term being defined as a part of the definition),,,,,
 Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Loaded Words,,,,,
 Philosophy of Logic,Logical Fallacy,Independence,Presumption Fallacy,Circularity,Question-Begging Analogy,,,,,
@@ -281,19 +221,19 @@ Philosophy of Logic,Logical Fallacy,Clarity,,Cliche Thinking,Cliche Thinking,TRU
 Philosophy of Logic,Logical Fallacy,Relevance,Red Herring,Clouding the issue,Clouding the issue,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Common Sense,Common Sense,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Non Sequitur,Commutation of Conditionals,Commutation of Conditionals,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Complex Cause, the cause identified is only a part of the entire cause of the effect,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Complex Cause, the cause identified is only a part of the entire cause of the effect,Attributing an effect to one cause alone when the effect depends on multiple material causes.,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Category Errors Fallacy,Composition," because the attributes of the parts of a whole have a certain property, it is argued that the whole has that property",,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Composition,Composition,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Confirmation Bias,Confirmation Bias,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Conflicting Conditions ,(The definition is self-contradictory),,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,,Confusing Correlation And Causation,Confusing Correlation And Causation,TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,,Confusing Correlation And Causation,"Inferring a causal relation from statistical association without evidence sufficient to distinguish causal direction, common causes, selection effects, or coincidence.",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Consensus ,Consensus ,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Interpretive Fallacy,Context Imposition,Context Imposition,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Continuum fallacy ,Continuum fallacy ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Contrarian Argument,Contrarian Argument,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Converse Accident , an exception is applied in circumstances where a generalization should apply,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Crucial Experiment,Crucial Experiment,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Cum Hoc, Ergo Propter Hoc","Cum Hoc, Ergo Propter Hoc",,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,"Cum Hoc, Ergo Propter Hoc","Cum Hoc, Ergo Propter Hoc",Inferring causation solely from things occurring together or being associated; association can support but does not establish a causal claim.,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Declaring Victory,Declaring Victory,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Circular Definition ,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Definition Fallacy ,Incongruity,,,,,
@@ -358,99 +298,35 @@ Therefore No S are P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(S(x) → M(x))) ∴ ∀x(
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Minor,IAA-3,"Some M are P. 
 ALL M are S. 
 Therefore ALL S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∀x(S(x) → P(x)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan," P Q. 
-Q . 
-  ."," P Q. 
-Q . 
-  .", ¬(p ∧ q) ↔ (¬p ∨ ¬q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan," P Q. 
-Q . 
-  ."," P Q. 
-Q . 
-  .", ¬(p ∨ q) ↔ (¬p ∧ ¬q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption," P Q. 
-Q . 
-  ."," P Q. 
-Q . 
-  .", (p ∧ (p ∨ q)) ↔ p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption," P Q. 
-Q . 
-  ."," P Q. 
-Q . 
-  .", (p ∨ (p ∧ q)) ↔ p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of And,," P Q. 
-Q . 
-  .", (p ∧ (q ∧ r)) ↔ ((p ∧ q) ∧ r),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of Or,," P Q. 
-Q . 
-  .", (p ∨ (q ∨ r)) ↔ ((p ∨ q) ∨ r),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan,Negation of conjunction,Not both p and q are true exactly when p is false or q is false.,¬(p ∧ q) ↔ (¬p ∨ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,A Law of De Morgan,Negation of disjunction,Neither p nor q is true exactly when both are false.,¬(p ∨ q) ↔ (¬p ∧ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption,Conjunctive absorption,p and (p or q) is equivalent to p.,(p ∧ (p ∨ q)) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Absorption,Disjunctive absorption,p or (p and q) is equivalent to p.,(p ∨ (p ∧ q)) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of And,Associativity of conjunction,Regrouping three conjuncts preserves the truth value.,(p ∧ (q ∧ r)) ↔ ((p ∧ q) ∧ r),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Associativity of Or,Associativity of disjunction,Regrouping three disjuncts preserves the truth value.,(p ∨ (q ∨ r)) ↔ ((p ∨ q) ∨ r),,,
 Philosophy of Logic,Categorical Syllogistic Logic,Laws of Inference,,Categorical,Categorical syllogism,"Categorical syllogisms consist of two categorical premises and a categorical conclusion involving three terms: S (minor term), P (major term), and M (middle term). The mood gives the A/E/I/O proposition types; the figure gives the placement of M in the two premises.",,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Iff,," P Q. 
-Q . 
-  .", (p ↔ q) ↔ (q ↔ p),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Or,," P Q. 
-Q . 
-  .", (p ∨ q) ↔ (q ∨ p),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Consistency,," P Q. 
-Q . 
-  .", (p ∧ ¬p) ↔ F,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Contrapositive,," P Q. 
-Q . 
-  .", (p → q) ↔ (¬q → ¬p),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,," P Q. 
-Q . 
-  .", p ∧ (q ∨ r) ↔ ((p ∧ q) ∨ (p ∧ r)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,," P Q. 
-Q . 
-  .", p ∨ (q ∧ r) ↔ ((p ∨ q) ∧ (p ∨ r)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Double Negative,," P Q. 
-Q . 
-  .", (¬¬p) ↔ p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,," P Q. 
-Q . 
-  .", (p ∧ p) ↔ p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,," P Q. 
-Q . 
-  .", (p ∨ p) ↔ p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,If-and-only-if-rule,," P Q. 
-Q . 
-  .", ((p → q) ∧ (¬p → ¬q)) ↔ (p ↔ q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Law of Excluded Middle,," P Q. 
-Q . 
-  .", (p ∨ ¬p) ↔ T,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
-Q . 
-  .",((p ∧ q) → r) ↔ ((p ∧ ¬r) → ¬q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
-Q . 
-  .",((p ∧ q) → r) ↔ (p → (q → r)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
-Q . 
-  .",((p → q) ∧ (q → p)) ↔ (p ↔ q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
-Q . 
-  .",(p → (q → r)) ↔ (p → (¬r → ¬q)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,," P Q. 
-Q . 
-  .",(p → (q ↔ r)) ↔ ((p ∧ q) ↔ (p ∧ r)),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,," P Q. 
-Q . 
-  .",(p ∧ q) ∨ ¬p ∨ ¬q,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,," P Q. 
-Q . 
-  .",p ∨ (p → q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,,"It is true that P If and only if it is true that Q. 
-Or it is true that P if and only if it is false that Q. 
-  .",(p ↔ q) ∨ (p ↔ ¬q),,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
-Q . 
-  .",((p ∨ q) ∧ (p → r) ∧ (q → r)) → r,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
-Q . 
-  .",(¬q ∧ (p → q)) → ¬p,,,
-Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,," P Q. 
-Q . 
-  .",(p ∧ (p → q)) → q,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Iff,Commutativity of biconditional,Reversing the operands of a biconditional preserves its truth value.,(p ↔ q) ↔ (q ↔ p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Commutativity of Or,Commutativity of disjunction,Reversing the operands of a disjunction preserves its truth value.,(p ∨ q) ↔ (q ∨ p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Consistency,Noncontradiction,p and not-p cannot both be true in classical propositional logic.,(p ∧ ¬p) ↔ F,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Contrapositive,Contraposition,p implies q exactly when not-q implies not-p.,(p → q) ↔ (¬q → ¬p),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,Conjunction distributes over disjunction,p and (q or r) is equivalent to (p and q) or (p and r).,p ∧ (q ∨ r) ↔ ((p ∧ q) ∨ (p ∧ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Distribution,Disjunction distributes over conjunction,p or (q and r) is equivalent to (p or q) and (p or r).,p ∨ (q ∧ r) ↔ ((p ∨ q) ∧ (p ∨ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Double Negative,Double negation,Not-not-p is equivalent to p in classical logic.,(¬¬p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,Conjunctive idempotence,p and p is equivalent to p.,(p ∧ p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Idempotence,Disjunctive idempotence,p or p is equivalent to p.,(p ∨ p) ↔ p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,If-and-only-if-rule,Biconditional introduction,p is equivalent to q exactly when p implies q and not-p implies not-q.,((p → q) ∧ (¬p → ¬q)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Law of Excluded Middle,Excluded middle,p or not-p is true in classical propositional logic.,(p ∨ ¬p) ↔ T,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,Conditional transposition,"If p and q jointly imply r, then p and not-r jointly imply not-q, and conversely.",((p ∧ q) → r) ↔ ((p ∧ ¬r) → ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,Exportation and importation,p and q imply r exactly when p implies that q implies r.,((p ∧ q) → r) ↔ (p → (q → r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,Biconditional as mutual implication,p is equivalent to q exactly when each implies the other.,((p → q) ∧ (q → p)) ↔ (p ↔ q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,Conditional contraposition,"Under p, q implies r exactly when not-r implies not-q.",(p → (q → r)) ↔ (p → (¬r → ¬q)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Logical Identities,Conditional equivalence,p implies the equivalence of q and r exactly when p-and-q is equivalent to p-and-r.,(p → (q ↔ r)) ↔ ((p ∧ q) ↔ (p ∧ r)),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,Excluded conjunction alternatives,Either p and q are both true or at least one of them is false.,(p ∧ q) ∨ ¬p ∨ ¬q,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,Material implication tautology,Either p is true or the material implication from p to q is true.,p ∨ (p → q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Other Tautologies,Biconditional alternatives,p either has the same truth value as q or the same truth value as not-q.,(p ↔ q) ∨ (p ↔ ¬q),,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,Proof by cases,"If p or q is true, and each alternative implies r, then r is true.",((p ∨ q) ∧ (p → r) ∧ (q → r)) → r,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,Modus Tollens,"If p implies q and q is false, p is false.",(¬q ∧ (p → q)) → ¬p,,,
+Philosophy of Logic,Formal Logic,Laws of Inference,,Proof Techniques,Modus Ponens,"If p implies q and p is true, q is true.",(p ∧ (p → q)) → q,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,IEE-3,"Some M are P. 
 No M are S. 
 Therefore No S are P.",(∃x(M(x) ∧ P(x)) ∧ ∀x(M(x) → ¬S(x))) ∴ ∀x(S(x) → ¬P(x)),,,
@@ -596,7 +472,7 @@ Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,Arg
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Suppressed Evidence ,,,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Fake Precision,,,,,
 Philosophy of Logic,Informal Logic,Presumption Fallacy,,Vagueness,Slippery Slope,,,,,
-Philosophy of Logic,Informal Logic,Presumption Fallacy,,,Cherry picking,,,,,
+Philosophy of Logic,Informal Logic,Presumption Fallacy,,,Cherry picking,Selecting evidence favorable to a conclusion while omitting relevant counterevidence.,,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Exclusive Premises,Exclusive Premises,OOO-3,"Some M are not P. 
 Some M are not S. 
 Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∃x(M(x) ∧ ¬S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
@@ -721,23 +597,23 @@ Philosophy of Logic,Logical Fallacy,Relevance,,Fallacy Of The Crucial Experiment
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Fallacy Of The General Rule,Fallacy Of The General Rule,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,False Appeal to Heaven,False Appeal to Heaven,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,False Cause,False Cause,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Correlation proves causation (Cum hoc ergo propter hoc) ,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Gambler's (inverse) ,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Post hoc ,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,False Cause,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Correlation proves causation (Cum hoc ergo propter hoc) ,"Inferring causation solely from statistical association, without evidence sufficient to establish it.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Probability Fallacy,Inverse Gambler's Fallacy,Inverse Gambler's Fallacy,"Inferring that an unusually rare observed outcome required many earlier trials, merely because such an outcome is more likely to occur at least once across many trials. The observation of a specified trial does not establish the number of earlier trials.","For independent trials of fixed probability p, P(rare event on a specified trial | n prior trials) = p; P(at least one rare event in n trials) = 1 − (1 − p)^n.",,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,Post hoc ,Inferring that an earlier event caused a later event merely because it preceded it.,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,False Cause,False Cause,"Identifying a purported cause without adequate evidence that it produced the effect, such as inferring causation from sequence or association alone.",,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,False Compromise,False Compromise,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,False precision ,False precision ,,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,False precision ,False precision ,"Presenting a quantitative estimate with more apparent precision than the data, measurement process, or model justifies.",,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Fantasy Projection,Fantasy Projection,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Faulty Generalization,Faulty Generalization,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Faulty Predictor,Faulty Predictor,TRUE,,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,,Four-Term Fallacy,Four-Term Fallacy,"A purported categorical syllogism employs four or more terms instead of the required three, often by changing the meaning of a term between premises.",,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Gambler's Fallacy ,Gambler's Fallacy ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Probability Fallacy,Gambler's Fallacy ,Gambler's Fallacy ,"Assuming an earlier outcome changes the probability of the next outcome solely to compensate for a streak, when trials are independent with fixed probabilities.","For independent events A and B with P(A)>0, P(B|A)=P(B).",,,
 Philosophy of Logic,Logical Fallacy,Relevance,,"Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)","Genetic Fallacy (Fallacy of Origins, Fallacy of Virtue)",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Grasping at Straws,Grasping at Straws,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Group Think,Group Think,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Conclusion [Form Of],Hasty Conclusion [Form Of],,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Availability heuristic,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Hasty Generalization ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Availability heuristic,Estimating frequency or likelihood from how readily examples come to mind rather than from evidence representative of the relevant events.,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Hasty Generalization ,Hasty Generalization ,"Generalizing beyond what the quantity, quality, or representativeness of the evidence supports.",,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,"Having Your Cake (Failure To Assert, or Diminished Claim)","Having Your Cake (Failure To Assert, or Diminished Claim)",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Hearsay,Hearsay,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Hedging,Hedging,TRUE,,,,
@@ -1088,9 +964,9 @@ Philosophy of Logic,Logical Fallacy,Relevance,Non Sequitur Fallacy,Inconsistency
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Inductive Generalization,Inductive Generalization,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Inflation Of Conflict,Inflation Of Conflict,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Inflation of Conflict,Inflation of Conflict,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Insignificant," one thing is held to cause another, and it does, but it is insignificant compared to other causes of the effect",,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Sample,Insufficient Sample,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Statistics,Insufficient Statistics,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Insignificant," one thing is held to cause another, and it does, but it is insignificant compared to other causes of the effect",Treating a causally relevant but comparatively minor factor as though it accounts for most of an effect.,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Sample,Insufficient Sample,"Drawing conclusions more precise or general than a sample can support given sample size, variability, sampling design, and intended inference. There is no universal minimum adequate sample size.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Insufficient Statistics,Insufficient Statistics,"Drawing a quantitative inference from statistics lacking sufficient coverage, precision, relevance, or methodological support for that inference.",,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Internal Contradiction,Internal Contradiction,TRUE,,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Undistributed Middle,Undistributed Middle,AOO-4,"ALL P are M. 
 Some M are not S. 
@@ -1110,9 +986,9 @@ Therefore Some S are not P.",(∃x(P(x) ∧ M(x)) ∧ ∀x(M(x) → ¬S(x))) ∴
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Illicit Process,Illicit Major,OAO-4,"Some P are not M. 
 ALL M are S. 
 Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Invalid Correlation ,Invalid Correlation ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Invalid Correlation ,Invalid Correlation ,"Claiming a statistical association that the data or analysis does not support, or treating an association created by a flawed measurement or sampling process as genuine.",,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Missing the Point Fallacy,Irrelevant Conclusion, an argument in defense of one conclusion instead proves a different conclusion,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Joint effect, one thing is held to cause another when in fact they are both the joint effects of an underlying cause,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Joint effect, one thing is held to cause another when in fact they are both the joint effects of an underlying cause,Mistaking association between two effects of a common cause for causation from one effect to the other.,C → A and C → B can generate association between A and B without A → B or B → A.,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Amazing Familiarity,FALSE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Because I Said So,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,Authority ,Just Because,Ipse dixit ,,,,,
@@ -1129,7 +1005,7 @@ Philosophy of Logic,Logical Fallacy,Sufficiency,,Masked Man Fallacy,Masked Man F
 Philosophy of Logic,Logical Fallacy,Clarity,,Meaningless Question,Meaningless Question,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Mind Reading,Mind Reading,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Misrepresenting the Facts,Misrepresenting the Facts,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Clarity,,Misunderstanding The Nature Of Statistics (Innumeracy),Misunderstanding The Nature Of Statistics (Innumeracy),TRUE,,,,
+Philosophy of Logic,Logical Fallacy,Clarity,,Misunderstanding The Nature Of Statistics (Innumeracy),"Misinterpreting numerical evidence, such as treating relative risk as absolute risk, a percentage as a count, or a sample estimate as an exact population value.",TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Modal.Fllcy,Modal Scope Fallacy,Modal Scope Fallacy,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Monopolizing the Question,Monopolizing the Question,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Needling,Needling,TRUE,,,,
@@ -1142,14 +1018,14 @@ Philosophy of Logic,Logical Fallacy,Relevance,,Outdated Information,Outdated Inf
 Philosophy of Logic,Logical Fallacy,Relevance,,Outdated Information,Outdated Information,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Over Generality,Over Generality,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Over Generalization,Over Generalization,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Oversimplification ,Oversimplification ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Oversimplification ,Oversimplification ,Explaining an effect with an excessively simplified account that omits factors material to the stated conclusion.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Perfectionist Fallacy,Perfectionist Fallacy,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Personal Incredulity,Personal Incredulity,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Personification,Personification,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Pious Fraud,Pious Fraud,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Poisoning The Wells,Poisoning The Wells,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,"Politician's ""We""","Politician's ""We""",TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Post Hoc Ergo Propter Hoc,Post Hoc Ergo Propter Hoc,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Post Hoc Ergo Propter Hoc,Post Hoc Ergo Propter Hoc,Inferring that an earlier event caused a later event merely because it preceded it.,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Pragmatism,Pragmatism,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Pretentious Antecedent,Pretentious Antecedent,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Pretentious Premise  ,Pretentious Premise  ,TRUE,,,,
@@ -1164,7 +1040,7 @@ Philosophy of Logic,Logical Fallacy,Clarity,,Quantum Physics Fallacy,Quantum Phy
 Philosophy of Logic,Logical Fallacy,Clarity,,Questionable Criteria,Questionable Criteria,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Quoting Out of Context,Quoting Out of Context,,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Reductio Ad Absurdum,Reductio Ad Absurdum,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Reductionism,Reductionism,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Reductionism,Reductionism,Reducing a multifactor phenomenon to an explanation that omits other factors needed to support the conclusion. Simplification itself is not necessarily fallacious.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Reductive Fallacy (Oversimplification),Reductive Fallacy (Oversimplification),TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Regression ,Regression ,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Reification,Reification,TRUE,,,,
@@ -1173,16 +1049,16 @@ Philosophy of Logic,Logical Fallacy,Clarity,,Self contradiction ,Self contradict
 Philosophy of Logic,Logical Fallacy,Clarity,,Self-Exclusion,Self-Exclusion,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Shoehorning,Shoehorning,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Short Term Versus Long Term,Short Term Versus Long Term,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Single cause ,Single cause ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Single cause ,Single cause ,Attributing a multifactor effect to one cause without sufficient grounds to exclude other material causes.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Slippery Slope,Slippery Slope,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Slippery slope,Slippery slope,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Slippery slope ,Slippery slope ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Slippery slope ,Slippery slope ,Claiming that one event necessarily or probably leads through a chain to a further outcome without adequate support for the links or absence of stopping conditions.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Slothful Induction, the conclusion of a strong inductive argument is denied despite the evidence to the contrary,,,,,
 Philosophy of Logic,Categorical Syllogistic Logic,Relevance,Quantification Fallacy,Some Are/Some Are Not,Some Are/Some Are Not,,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Ambiguity,Sorites paradox ,Sorites paradox ,,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Special Pleading (Stacking The Deck),Special Pleading (Stacking The Deck),TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Statement Of Conversion,Statement Of Conversion,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Statistics Of Small Numbers,Statistics Of Small Numbers,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Statistics Of Small Numbers,Statistics Of Small Numbers,Treating a small sample as reliably reflecting the population despite sampling variability or limitations in representativeness. Small samples can still support appropriately bounded conclusions.,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Stolen Concept,Stolen Concept,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Relevance,,Straw Man (Fallacy Of Extension),Straw Man (Fallacy Of Extension),TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Changing the Subject Fallacy,Style Over Substance, the manner in which an argument ,,,,,
@@ -1190,14 +1066,14 @@ Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Sub
 Philosophy of Logic,Logical Fallacy,Relevance,,Summary Dismissal,Summary Dismissal,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Superstitious Thinking,Superstitious Thinking,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Sweeping Generalization,Accident,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Texas sharpshooter ,Texas sharpshooter ,,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Base Rate Fallacy,The Base Rate Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Conjunction Fallacy,The Conjunction Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Gambler's Fallacy,The Gambler's Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Hot Hand Fallacy,The Hot Hand Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Probability Fallacy,The Multiple Comparisons Fallacy,The Multiple Comparisons Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,The Regression Fallacy,The Regression Fallacy,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Third-cause ,Third-cause ,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Texas sharpshooter ,Texas sharpshooter ,Finding an apparent pattern after examining data and treating that post hoc pattern as independently predicted or statistically compelling without accounting for the search process.,,,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Base Rate Fallacy,The Base Rate Fallacy,Neglecting the prior frequency of a condition when interpreting evidence whose diagnostic significance depends on that frequency.,"P(A|B)=P(B|A)P(A)/P(B), provided P(B)>0.",,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Conjunction Fallacy,The Conjunction Fallacy,Judging the probability of a conjunction to exceed the probability of one of its constituent events.,"P(A ∩ B) ≤ min(P(A), P(B)).",,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Gambler's Fallacy,The Gambler's Fallacy,"Assuming a random process with independent, fixed-probability trials compensates for prior outcomes by changing future trial probabilities.","For independent trials, previous outcomes do not change the probability of the next outcome.",,,
+Philosophy of Logic,Logical Fallacy,Relevance,Probability Fallacy,The Hot Hand Fallacy,The Hot Hand Fallacy,"Inferring that a recent streak makes another success more likely without adequate evidence of dependence, changing conditions, or predictive information. Actual persistence can occur; the error is the unsupported inference.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Probability Fallacy,The Multiple Comparisons Fallacy,The Multiple Comparisons Fallacy,"Interpreting a result found across many comparisons using the error rate of a single prespecified comparison, without accounting for the increased chance of finding an apparent effect.","For m independent tests under true null hypotheses at level α, P(at least one false rejection)=1−(1−α)^m.",,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,The Regression Fallacy,The Regression Fallacy,"Mistaking a return toward typical values following an unusually high or low observation for the effect of an intervention or cause, without adequately considering regression toward the mean.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Third-cause ,Third-cause ,Inferring causation between associated variables while overlooking a common cause that may explain their association.,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Thought-Terminating Cliche,Thought-Terminating Cliche,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too Broad ,(The definition includes items which should not be included),,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Definition Fallacy,Too Narrow ,(The definition does not include all the items which shouls be included),,,,,
@@ -1318,7 +1194,7 @@ Therefore Some S are not P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴
 Philosophy of Logic,Categorical Syllogistic Logic,Sufficiency,Mismatched Conclusion,Affirmative Conclusion from a Negative Premise,OII-2,"Some P are not M. 
 Some S are M. 
 Therefore Some S are P.",(∃x(P(x) ∧ ¬M(x)) ∧ ∃x(S(x) ∧ M(x))) ∴ ∃x(S(x) ∧ P(x)),,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Unrepresentative Sample [Form Of],Unrepresentative Sample [Form Of],,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Generalization Fallacy,Unrepresentative Sample [Form Of],Unrepresentative Sample [Form Of],Using a sample whose relevant distribution differs systematically from the target population to make an unsupported inference about that population.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Unsubstantiated Inference,Unsubstantiated Inference,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Untestability,Untestability,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,Fallacies of Explanation Fallacy,Untestability ,(The theory which explains cannot be tested),,,,,
@@ -1410,11 +1286,11 @@ All M are S.
 Therefore Some S are not P.",(∃x(M(x) ∧ ¬P(x)) ∧ ∀x(M(x) → S(x))) ∴ ∃x(S(x) ∧ ¬P(x)),,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Variant Imagization,Variant Imagization,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Question-Begging Analogy,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Unrepresentative Sample,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Analogy Fallacy,Weak Analogy,Unrepresentative Sample,Supporting an analogy or generalization using observations not representative of the relevant group.,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Weak Inference,Weak Inference,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Clarity,,Weasel Wording,Weasel Wording,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Wishful Thinking,Wishful Thinking,TRUE,,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,Worst Case Scenario Fallacy,Worst Case Scenario Fallacy,TRUE,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Wrong Direction, the direction between cause and effect is reversed,,,,,
-Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Wrong direction,Wrong direction,,,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causal Fallacies Fallacy,Wrong Direction, the direction between cause and effect is reversed,"Inferring A caused B when the causal direction is actually B caused A, or treating directional association as established without distinguishing the two directions.",,,,
+Philosophy of Logic,Logical Fallacy,Sufficiency,Causality Fallacy,Wrong direction,Wrong direction,"Inferring A caused B when B caused A, or failing to distinguish causal direction in an observed association.",,,,
 Philosophy of Logic,Logical Fallacy,Sufficiency,,,Overwhelming exception,,,,,

@@ -11,8 +11,13 @@
 | [Parables of Jesus](parablesjesus.csv) | 40 Synoptic parable entries and five separately labeled parabolic figures from John, with references by Gospel and a combined citation field. |
 | [Gospel and Acts Locations](gospelactslocations.csv) | 73 places and regions with passage references, historical and cultural notes, and geometry where supplied. Read the identification notes when using coordinates. |
 | [Verse Order and Paragraph Markers](rownum.csv) | 31,102 verse references in canonical order, with sequential row numbers and paragraph markers from Green’s Literal. Use for verse lookup, ordering, and edition-specific paragraph grouping. |
-| [Philosophy of Logic](logical_stuff.csv) | 749 rows across logical fallacies, formal logic, and informal logic. Use the categories, definitions, and examples as a reference when applying SLATE. The source does not define the meaning of the TRUE and FALSE values in the minor-form field. |
+| [Philosophy of Logic](logical_stuff.csv) | 508 rows covering noncategorical formal and informal logic, logical fallacies, statistical and probabilistic reasoning. Consult the relevant entries when applying SLATE. The source does not define the meaning of the TRUE and FALSE values in the minor-form field. |
+| [Categorical Syllogistic Logic](categorical_syllogistic_logic.csv) | 241 rows covering categorical mood and figure, related fallacies and categorical operations. Consult only when categorical propositions, syllogisms or related categorical inference are in view. Symbolic encodings and selected classifications remain under review. |
 | [Gospel Harmony](GospelHarmony-1.csv) | 125 event and scene rows across seven Incarnation arcs, plus 10 era headings for the broader harmony. Use it to find the passages the table associates with a narrative event or scene. |
+
+## Using the logic tables
+
+Choose the reference by the actual inference or question. Ordinary formal logic, probability, statistics, sampling and causal reasoning do not require loading the categorical syllogism catalogue. Consult it separately when the question concerns categorical propositions, mood and figure, term distribution, or categorical inference. A general logic entry that happens to use an illustrative categorical argument remains in its primary subject area. Do not infer that all categorical reasoning is invalid from a catalogue of fallacious forms, and distinguish validity under modern predicate logic from forms requiring existential assumptions.
 
 ## Using the Research Communities registry
 
